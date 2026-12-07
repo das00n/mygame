@@ -1,0 +1,86 @@
+"""레퍼런스 보드 만들기 — 전통 원전(그림) + 동시대 작품(링크) + 화풍 묶음을 한 페이지로.
+
+실행: python3 -I tools/art/refs/board.py <출력 폴더>
+  → <폴더>/index.html · thumb/<id>.jpg(작은 판) · img/<id>.jpg(긴 변 1600px 사본)
+입력: docs/research/style-refs/traditional.json · contemporary.md, docs/design/references/sources.json · bundles.json · traditional/
+"""
+import json
+import os
+import re
+import shutil
+import sys
+
+from PIL import Image
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
+REFS = os.path.join(ROOT, 'docs/design/references')
+HOLDER = [('LACMA', 'LACMA'), ('Metropolitan', '메트로폴리탄'), ('Cleveland', '클리블랜드'), ('국립중앙박물관', '국립중앙박물관'), ('국립민속박물관', '국립민속박물관'), ('British Library', '영국도서관')]
+
+
+def clean(s):
+    return re.sub(r'\*\*|<br\s*/?>', '', s).strip()
+
+
+def note(s):  # 조사 문서 안쪽을 가리키는 말은 보드에서 뺀다
+    s = re.sub(r'\s*내려받기는 §[\d.]+\s*방법', '', s or '')
+    s = re.sub(r'\s*\((?:11-card-art )?§[^)]*\)', '', s)
+    return re.sub(r'\((?:ink|paper|minhwa)\)', '', s).strip()
+
+
+def contemporary():
+    s = open(os.path.join(ROOT, 'docs/research/style-refs/contemporary.md'), encoding='utf-8').read()
+    meta = {}
+    for line in s.split('### 0.1 방향 요약')[1].split('### 0.2')[0].split('\n'):
+        c = [clean(x) for x in line.strip().strip('|').split(' | ')]
+        if len(c) == 8 and re.fullmatch(r'[A-G]', c[0]):
+            meta[c[0]] = dict(name=c[1], tone=c[3], read=c[4], small=c[5], risk=c[6], role=c[7])
+    dirs = []
+    for block in re.split(r'\n### ', s.split('\n## 1. 방향별 레퍼런스')[1].split('\n## 2. ')[0])[1:]:
+        k = block[0]
+        quote = next((l[2:] for l in block.split('\n') if l.startswith('> ')), '')
+        ws = []
+        for row in [l for l in block.split('\n') if l.startswith('| **')]:
+            c = [x.strip() for x in row.strip().strip('|').split(' | ')]
+            title = re.match(r'\*\*(.+?)\*\*', c[0]).group(1)
+            links = [dict(label=a, url=b) for a, b in re.findall(r'\[([^\]]+)\]\((https://[^)\s]+)\)', c[0])]
+            rest = re.sub(r'\[([^\]]+)\]\([^)]+\)', '', c[0][c[0].index('**', 2) + 2:])
+            rest = re.sub(r'(\s*·\s*)+$', '', re.sub(r'(\s*·\s*){2,}', ' · ', rest)).strip(' —·')
+            ws.append(dict(id=f'{k}{len(ws) + 1}', t=title, meta=clean(rest), links=links, look=clean(c[1]), borrow=clean(c[2]), avoid=clean(c[3]), use=clean(c[4]), fit=clean(c[5])))
+        dirs.append(dict(k=k, quote=quote, works=ws, **meta[k]))
+    return dirs
+
+
+def main():
+    out = sys.argv[1]
+    for d in ('thumb', 'img'):
+        os.makedirs(os.path.join(out, d), exist_ok=True)
+    src = json.load(open(os.path.join(ROOT, 'docs/research/style-refs/traditional.json'), encoding='utf-8'))
+    book = {f['id']: f for f in json.load(open(os.path.join(REFS, 'sources.json'), encoding='utf-8'))['files']}
+    trad, cats = [], []
+    for it in src['items']:
+        if it['id'] not in book:
+            continue
+        p = os.path.join(ROOT, book[it['id']]['path'])
+        im = Image.open(p).convert('RGB')
+        shutil.copyfile(p, os.path.join(out, 'img', it['id'] + '.jpg'))
+        im.thumbnail((480, 900), Image.LANCZOS)
+        im.save(os.path.join(out, 'thumb', it['id'] + '.jpg'), 'JPEG', quality=76, optimize=True)
+        if it['category'] not in cats:
+            cats.append(it['category'])
+        trad.append(dict(id=it['id'], t=it['title_ko'], en=it['title_en'], cat=it['category'], period=it['period'], medium=it.get('medium') or '',
+                         holder=it['holder'], holderShort=next((v for k, v in HOLDER if k in it['holder']), it['holder']), lic=it['license'],
+                         src=it['item_page_url'], attr=it['attribution'], desc=it.get('description') or '', notes=note(it.get('notes')),
+                         use=it.get('use_for') or [], star=it.get('shortlist_rank'), why=note(it.get('shortlist_reason')), w=im.width, h=im.height))
+    bundles = json.load(open(os.path.join(REFS, 'bundles.json'), encoding='utf-8'))['bundles']
+    data = dict(trad=trad, cats=cats, dirs=contemporary(), bundles=bundles)
+    tpl = open(os.path.join(os.path.dirname(__file__), 'board.template.html'), encoding='utf-8').read()
+    html = tpl.replace('/*__DATA__*/', json.dumps(data, ensure_ascii=False).replace('<', '\\u003c'))
+    open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)
+    files = {f'{d}/{n}': os.path.join(out, d, n) for d in ('thumb', 'img') for n in sorted(os.listdir(os.path.join(out, d)))}
+    json.dump(files, open(os.path.join(out, 'files.json'), 'w'), indent=0)
+    size = sum(os.path.getsize(v) for v in files.values())
+    print(f'전통 {len(trad)}점 · 동시대 {sum(len(d["works"]) for d in data["dirs"])}편 · 묶음 {len(bundles)}개 · 파일 {len(files)}개 {size / 1e6:.1f}MB · index.html {len(html.encode()) / 1e3:.0f}KB')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,416 @@
+<title>저승굿 레퍼런스 보드</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* 배치: 수장고 도록 — 회녹색 매트 보드 위에 그림을 낱장으로 늘어놓고, 고른 그림에는 붉은 낙관을 찍는다. */
+:root {
+  --bg: #e6eae5; --surface: #f5f7f3; --ink: #1c292c; --muted: #58676a; --rule: #c3cbc5;
+  --accent: #2a4a70; --seal: #b3352b; --seal-ink: #fff6ee; --mat: #d6dcd6;
+  --display: "Hahmlet", "Noto Serif KR", "Apple SD Gothic Neo", serif;
+  --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #131819; --surface: #1b2223; --ink: #e3e8e2; --muted: #95a3a1; --rule: #303b3c;
+  --accent: #93b6dd; --seal: #e15a4d; --seal-ink: #1a0c0a; --mat: #232c2d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #131819; --surface: #1b2223; --ink: #e3e8e2; --muted: #95a3a1; --rule: #303b3c;
+  --accent: #93b6dd; --seal: #e15a4d; --seal-ink: #1a0c0a; --mat: #232c2d; color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font: 400 15px/1.65 var(--body); word-break: keep-all; overflow-wrap: anywhere; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: var(--accent); text-underline-offset: 3px; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; text-wrap: balance; margin: 0; line-height: 1.25; }
+p { margin: 0; }
+
+.head { padding-block: 28px 14px; }
+.head h1 { font-size: clamp(26px, 4.4vw, 40px); letter-spacing: -0.01em; }
+.head p { max-width: 62ch; color: var(--muted); margin-top: 8px; }
+.head .how { color: var(--ink); }
+
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: var(--bg); border-bottom: 1px solid var(--rule); }
+.nav .wrap { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding-block: 8px; }
+.tab { border: 0; background: none; padding: 7px 12px; border-radius: 3px; cursor: pointer; color: var(--muted); font-weight: 500; }
+.tab[aria-current="page"] { background: var(--ink); color: var(--bg); }
+.tab .n { font-family: var(--mono); font-size: 12px; margin-left: 4px; }
+.tab.picks .n { color: var(--seal); }
+.tab.picks[aria-current="page"] .n { color: inherit; }
+.save { margin-left: auto; font-size: 12.5px; color: var(--muted); }
+
+main { padding-block: 22px 72px; }
+.view > .lead { max-width: 68ch; color: var(--muted); margin-bottom: 20px; }
+.view > .lead b { color: var(--ink); font-weight: 600; }
+
+/* 낙관(고르기) */
+.seal { width: 34px; height: 34px; border: 1.5px dashed var(--muted); border-radius: 3px; background: var(--surface); color: var(--muted);
+  font: 700 17px/1 var(--display); cursor: pointer; display: grid; place-items: center; padding: 0; flex: none; }
+.seal[aria-pressed="true"] { background: var(--seal); border: 1.5px solid var(--seal); color: var(--seal-ink); transform: rotate(-4deg); }
+@media (prefers-reduced-motion: no-preference) { .seal { transition: transform .12s, background-color .12s; } }
+
+/* 묶음 */
+.bundle { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); grid-template-areas: "head strip" "body strip"; grid-template-rows: auto 1fr; gap: 0 28px; padding-block: 26px; border-top: 1px solid var(--rule); }
+.bundle .bh { grid-area: head; } .bundle .bb { grid-area: body; } .bundle .strip { grid-area: strip; }
+.bundle:first-of-type { border-top: 0; padding-top: 4px; }
+.bundle h2 { font-size: 24px; }
+.bundle .tag { font-family: var(--display); font-weight: 500; color: var(--accent); margin-top: 2px; }
+.bundle .role { display: inline-block; margin-top: 10px; font-size: 12.5px; padding: 2px 8px; border: 1px solid var(--rule); border-radius: 2px; color: var(--muted); }
+.bundle .look { margin-top: 12px; }
+.pm { margin-top: 12px; display: grid; gap: 6px; font-size: 14px; }
+.pm div { display: grid; grid-template-columns: 3.2em minmax(0, 1fr); gap: 8px; }
+.pm dt, .lbl { font-size: 12px; font-weight: 600; letter-spacing: .04em; color: var(--muted); padding-top: 2px; }
+.bundle .also { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.bundle .also button { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.bundle .gem { margin-top: 12px; font-size: 13.5px; padding: 10px 12px; background: var(--mat); border-radius: 3px; }
+.bundle .all { margin-top: 14px; border: 1px solid var(--ink); background: none; padding: 7px 12px; border-radius: 3px; cursor: pointer; font-weight: 500; }
+.strip { display: flex; flex-wrap: wrap; gap: 10px; align-content: flex-start; min-width: 0; }
+.strip .cell { position: relative; height: 190px; flex: 0 1 auto; max-width: 100%; }
+.strip img { height: 100%; width: auto; max-width: 100%; object-fit: contain; display: block; background: var(--mat); cursor: zoom-in; border-radius: 2px; }
+.strip .seal, .card .seal { position: absolute; top: 6px; right: 6px; }
+.strip .id { position: absolute; left: 6px; bottom: 6px; font: 500 11px/1 var(--mono); background: var(--surface); color: var(--ink); padding: 3px 5px; border-radius: 2px; }
+
+/* 전통 원전 */
+.filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.chip { border: 1px solid var(--rule); background: none; border-radius: 99px; padding: 4px 12px; cursor: pointer; font-size: 13.5px; color: var(--muted); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.grid { columns: 5 210px; column-gap: 16px; }
+.card { break-inside: avoid; margin-bottom: 18px; position: relative; }
+.card .pic { display: block; width: 100%; border: 0; padding: 0; background: var(--mat); cursor: zoom-in; border-radius: 2px; overflow: hidden; }
+.card .pic img { display: block; width: 100%; height: auto; }
+.card .cap { padding-top: 7px; font-size: 13.5px; line-height: 1.45; }
+.card .cap .id { font: 500 11.5px var(--mono); color: var(--muted); }
+.card .cap .star { color: var(--seal); font-weight: 600; font-size: 12px; margin-left: 6px; }
+.card .cap .t { display: block; font-weight: 500; }
+.card .cap .m { display: block; color: var(--muted); font-size: 12.5px; }
+
+/* 동시대 작품 */
+.dir { padding-block: 24px; border-top: 1px solid var(--rule); }
+.dir:first-of-type { border-top: 0; padding-top: 4px; }
+.dir header { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; align-items: baseline; }
+.dir .k { font: 700 34px/1 var(--display); color: var(--accent); }
+.dir h2 { font-size: 21px; }
+.dir .q { grid-column: 2; color: var(--muted); max-width: 70ch; }
+.dir .sc { grid-column: 2; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--muted); margin-top: 4px; }
+.dir .sc b { color: var(--ink); font-family: var(--mono); font-weight: 500; }
+.dir .verdict { color: var(--seal); font-weight: 600; }
+.works { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; margin-top: 16px; }
+.work { background: var(--surface); border-radius: 3px; padding: 14px 14px 12px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.work .top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: start; }
+.work h3 { font-size: 16.5px; }
+.work .meta { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
+.work .look { font-size: 14px; }
+.work dl { margin: 0; display: grid; gap: 5px; font-size: 13.5px; }
+.work dl div { display: grid; grid-template-columns: 3.6em minmax(0, 1fr); gap: 8px; }
+.work dd { margin: 0; }
+.work .links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; }
+.work .fit { font: 500 12px var(--mono); color: var(--muted); }
+
+/* 고른 것 */
+.picked { display: grid; gap: 22px; max-width: 900px; }
+.picked h2 { font-size: 19px; }
+.picked ul { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.picked li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 6px 8px; background: var(--surface); border-radius: 3px; }
+.picked li img { width: 44px; height: 44px; object-fit: cover; border-radius: 2px; background: var(--mat); }
+.picked li .id { font: 500 11.5px var(--mono); color: var(--muted); display: block; }
+.picked li button { border: 0; background: none; color: var(--muted); cursor: pointer; padding: 4px 6px; }
+.picked textarea { width: 100%; min-height: 110px; margin-top: 8px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 3px; background: var(--surface); color: var(--ink); font: inherit; resize: vertical; }
+.picked .copy { border: 1px solid var(--ink); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 3px; cursor: pointer; font-weight: 500; }
+.picked pre { margin: 10px 0 0; padding: 12px; background: var(--surface); border-radius: 3px; white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.6 var(--mono); user-select: all; }
+.empty { color: var(--muted); padding: 14px 0; }
+
+/* 크게 보기 */
+dialog { border: 0; padding: 0; background: var(--bg); color: var(--ink); width: min(1180px, 96vw); max-height: 94vh; border-radius: 4px; }
+dialog::backdrop { background: rgb(10 14 15 / .78); }
+.lb { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); max-height: 94vh; }
+.lb .big { background: var(--mat); display: grid; place-items: center; min-height: 240px; }
+.lb .big img { max-width: 100%; max-height: 94vh; object-fit: contain; display: block; }
+.lb .info { padding: 20px 20px 18px; overflow: auto; display: grid; gap: 12px; align-content: start; }
+.lb .info .id { font: 500 12px var(--mono); color: var(--muted); }
+.lb h2 { font-size: 21px; }
+.lb .en { color: var(--muted); font-size: 13.5px; }
+.lb .row { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; }
+.lb .lic { font: 500 12px var(--mono); border: 1px solid var(--rule); padding: 2px 7px; border-radius: 2px; }
+.lb .note { padding: 10px 12px; background: var(--mat); border-radius: 3px; font-size: 14px; }
+.lb .attr { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
+.lb .ctl { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.lb .ctl button { border: 1px solid var(--rule); background: none; padding: 6px 12px; border-radius: 3px; cursor: pointer; }
+.foot { color: var(--muted); font-size: 12.5px; max-width: 78ch; margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--rule); }
+
+@media (max-width: 760px) {
+  .bundle { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "strip" "body"; grid-template-rows: auto; gap: 14px 0; }
+  .tab { padding: 6px 9px; } .tab .lg { display: none; }
+  .strip .cell { height: 150px; }
+  .grid { columns: 2 150px; column-gap: 12px; }
+  .lb { grid-template-columns: minmax(0, 1fr); overflow: auto; }
+  .lb .big img { max-height: 56vh; }
+  .lb .info { overflow: visible; }
+  .save { margin-left: 0; flex-basis: 100%; }
+}
+</style>
+
+<div class="wrap head">
+  <h1>저승굿 레퍼런스 보드</h1>
+  <p>화풍을 새로 그리기 전에, 손으로 그린 실제 그림부터 본다. 전통 원전은 자유 라이선스 그림만 모았고, 동시대 작품은 링크로 둔다.</p>
+  <p class="how">마음에 드는 그림의 <b>擇</b> 칸을 눌러 낙관을 찍는다. 찍은 그림이 Gemini 앱에 올릴 「화풍 참고 묶음」이 된다.</p>
+</div>
+<nav class="nav" aria-label="보기"><div class="wrap">
+  <button class="tab" data-view="bundles"><span class="lg">화풍 </span>묶음<span class="n" id="n-bundles"></span></button>
+  <button class="tab" data-view="traditional">전통<span class="lg"> 원전</span><span class="n" id="n-trad"></span></button>
+  <button class="tab" data-view="contemporary">동시대<span class="lg"> 작품</span><span class="n" id="n-cont"></span></button>
+  <button class="tab picks" data-view="picks">고른 것<span class="n" id="n-picks">0</span></button>
+  <span class="save" id="save" role="status"></span>
+</div></nav>
+<main class="wrap">
+  <section class="view" id="v-bundles">
+    <p class="lead">같은 그림 언어끼리 다섯 묶음으로 나눴다. 조사에서 나온 권고는 <b>담채 풍속화의 선 + 무신도 · 민화의 형태 + 종이 · 나무 공예의 재료</b>를 겹치는 것이다. 불화와 수묵은 저승 장면과 배경에 쓴다. 묶음을 통째로 고르거나, 그림을 눌러 크게 보고 낱장으로 고른다.</p>
+    <div id="bundles"></div>
+  </section>
+  <section class="view" id="v-traditional" hidden>
+    <p class="lead">박물관이 자유 이용으로 공개한 조선 · 고려 그림과 유물이다. 내려받기 직전에 소장 기관에서 라이선스를 다시 확인했다. <b>★</b>는 조사에서 먼저 올려 볼 그림으로 꼽은 것이다.</p>
+    <div class="filters" id="filters" role="group" aria-label="범주"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section class="view" id="v-contemporary" hidden>
+    <p class="lead">잘 만든 게임 · 애니메이션을 일곱 방향으로 나눴다. 그림은 저작권이 있어 싣지 않았다. 링크를 열어 직접 본다. 점수는 조사자의 판단이다(톤 · 전투 가독성 · 소규모 제작, 5점 만점).</p>
+    <div id="dirs"></div>
+  </section>
+  <section class="view" id="v-picks" hidden>
+    <div class="picked">
+      <div><h2>전통 원전</h2><ul id="p-trad"></ul></div>
+      <div><h2>동시대 작품</h2><ul id="p-cont"></ul></div>
+      <div><h2><label for="note">메모</label></h2>
+        <textarea id="note" placeholder="예: 선은 기산 풍속화처럼, 색은 무신도보다 가라앉게. 원귀는 넋전처럼 종이로."></textarea></div>
+      <div><button class="copy" id="copy" type="button">목록 복사</button>
+        <pre id="out" aria-label="고른 목록"></pre></div>
+    </div>
+  </section>
+  <p class="foot">전통 그림에서는 기법(선 · 색 · 재질 · 구도의 밀도)만 가져온다. 신의 얼굴과 도상, 실제 지역 탈, 실제 부적 문자는 베끼지 않는다. 출처 표시는 그림을 크게 열면 보인다. 여기서 만든 AI 시안은 내부 검토용이며 게임 빌드 · 상점 자료에 쓰지 않는다.</p>
+</main>
+
+<dialog id="lb" aria-label="크게 보기"><div class="lb">
+  <div class="big"><img id="lb-img" alt=""></div>
+  <div class="info">
+    <div class="row"><span class="id" id="lb-id"></span><span class="lic" id="lb-lic"></span><button class="seal" id="lb-seal" type="button" aria-pressed="false">擇</button></div>
+    <h2 id="lb-t"></h2>
+    <p class="en" id="lb-en"></p>
+    <p id="lb-m" class="attr"></p>
+    <p id="lb-desc"></p>
+    <p class="note" id="lb-note"></p>
+    <p id="lb-use" class="attr"></p>
+    <p class="attr" id="lb-attr"></p>
+    <p><a id="lb-src" target="_blank" rel="noopener">소장 기관 페이지 열기</a></p>
+    <div class="ctl"><button type="button" id="lb-prev">이전</button><button type="button" id="lb-next">다음</button><button type="button" id="lb-close">닫기</button></div>
+  </div>
+</div></dialog>
+
+<script type="application/json" id="data">/*__DATA__*/</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const trad = new Map(D.trad.map((x) => [x.id, x]));
+  const works = new Map(D.dirs.flatMap((d) => d.works.map((w) => [w.id, w])));
+  const known = (id) => trad.has(id) || works.has(id);
+  const LIC = { 'CC0': 'CC0', 'Public Domain': '퍼블릭 도메인', 'KOGL Type 1': '공공누리 제1유형', 'CC BY 4.0': 'CC BY 4.0' };
+  const USE = { 'card illustration': '카드 삽화', 'hero costume': '영웅 복식', 'colour palette': '색', 'mood': '분위기', 'ghost design': '원귀 디자인', 'UI pattern': 'UI 문양', 'background': '배경' };
+
+  // ---- 고른 것: 이 기기(localStorage) + 저장소(db, 있으면) ----
+  let picks = new Set(), note = '', db = null, saving = false, dirty = false, timer = 0;
+  try { const s = JSON.parse(localStorage.getItem('picks') || 'null'); if (s) { picks = new Set((s.ids || []).filter(known)); note = String(s.note || ''); } } catch (e) {}
+  const status = (t) => { $('save').textContent = t; };
+  async function push() {
+    if (!db) return;
+    if (saving) { dirty = true; return; }
+    saving = true; status('저장 중…');
+    try { await db.doc('picks/main').set({ ids: [...picks], note, updatedAt: new Date().toISOString() }); status('저장됨 · Claude가 읽을 수 있습니다'); }
+    catch (e) { status('저장하지 못했습니다 · 「고른 것」에서 목록을 복사해 주세요'); }
+    saving = false;
+    if (dirty) { dirty = false; push(); }
+  }
+  function changed(delay) {
+    try { localStorage.setItem('picks', JSON.stringify({ ids: [...picks], note })); } catch (e) {}
+    clearTimeout(timer); timer = setTimeout(push, delay || 500);
+    paint();
+  }
+  function toggle(id, on) { if (on == null) on = !picks.has(id); if (on) picks.add(id); else picks.delete(id); changed(); }
+  function sealBtn(id) {
+    const b = el('button', 'seal', '擇'); b.type = 'button'; b.dataset.pick = id;
+    b.addEventListener('click', (ev) => { ev.stopPropagation(); toggle(id); });
+    return b;
+  }
+  function paint() {
+    document.querySelectorAll('[data-pick]').forEach((b) => {
+      const on = picks.has(b.dataset.pick); b.setAttribute('aria-pressed', String(on));
+      const name = (trad.get(b.dataset.pick) || works.get(b.dataset.pick) || {}).t || '';
+      b.setAttribute('aria-label', name + (on ? ' — 고름, 누르면 뺀다' : ' — 고르기'));
+    });
+    $('n-picks').textContent = picks.size;
+    renderPicks();
+  }
+
+  // ---- 크게 보기 ----
+  let lbList = [], lbAt = 0;
+  function openLb(list, id) { lbList = list; lbAt = Math.max(0, list.indexOf(id)); showLb(); if (!$('lb').open) $('lb').showModal(); }
+  function showLb() {
+    const x = trad.get(lbList[lbAt]); if (!x) return;
+    $('lb-img').src = 'img/' + x.id + '.jpg'; $('lb-img').alt = x.t;
+    $('lb-id').textContent = x.id + (x.star ? ' · ★ ' + x.star : ''); $('lb-lic').textContent = LIC[x.lic] || x.lic;
+    $('lb-t').textContent = x.t; $('lb-en').textContent = x.en || '';
+    $('lb-m').textContent = [x.period, x.holder, x.medium].filter(Boolean).join(' · ');
+    $('lb-desc').textContent = x.desc || '';
+    const n = [x.why, x.notes].filter(Boolean).join(' / '); $('lb-note').textContent = n; $('lb-note').hidden = !n;
+    $('lb-use').textContent = x.use.length ? '쓰임: ' + x.use.map((u) => USE[u] || u).join(' · ') : '';
+    $('lb-attr').textContent = '출처 표시: ' + x.attr;
+    $('lb-src').href = x.src;
+    $('lb-seal').dataset.pick = x.id; paint();
+  }
+  $('lb-seal').addEventListener('click', () => toggle($('lb-seal').dataset.pick));
+  $('lb-prev').addEventListener('click', () => { lbAt = (lbAt + lbList.length - 1) % lbList.length; showLb(); });
+  $('lb-next').addEventListener('click', () => { lbAt = (lbAt + 1) % lbList.length; showLb(); });
+  $('lb-close').addEventListener('click', () => $('lb').close());
+  $('lb').addEventListener('click', (ev) => { if (ev.target === $('lb')) $('lb').close(); });
+  $('lb').addEventListener('keydown', (ev) => {
+    if (ev.target.tagName === 'TEXTAREA') return;
+    if (ev.key === 'ArrowLeft') $('lb-prev').click(); else if (ev.key === 'ArrowRight') $('lb-next').click();
+  });
+
+  // ---- 화풍 묶음 ----
+  function go(view) { location.hash = view; }
+  D.bundles.forEach((b) => {
+    const sec = el('section', 'bundle'), bh = el('div', 'bh'), txt = el('div', 'bb'), strip = el('div', 'strip');
+    bh.append(el('h2', '', b.name), el('p', 'tag', b.tagline), el('span', 'role', b.role));
+    txt.append(el('p', 'look', b.look));
+    const pm = el('dl', 'pm');
+    [['강점', b.strong], ['약점', b.weak]].forEach(([k, v]) => { const r = el('div'); r.append(el('dt', '', k), el('dd', '', v)); r.lastChild.style.margin = 0; pm.append(r); });
+    txt.append(pm);
+    const dir = D.dirs.find((d) => d.k === b.direction);
+    if (dir) {
+      const also = el('p', 'also'); also.append('같은 방향의 동시대 작품: ' + dir.works.slice(0, 4).map((w) => w.t).join(', ') + ' · ');
+      const j = el('button', '', dir.k + ' 방향 보기'); j.type = 'button';
+      j.addEventListener('click', () => { go('contemporary'); requestAnimationFrame(() => { const t = $('dir-' + dir.k); if (t) t.scrollIntoView(); }); });
+      also.append(j); txt.append(also);
+    }
+    txt.append(el('p', 'gem', 'Gemini에 넣을 때: ' + b.gemini));
+    const all = el('button', 'all', '이 묶음 통째로 고르기'); all.type = 'button';
+    all.addEventListener('click', () => { const every = b.traditional.every((i) => picks.has(i)); b.traditional.forEach((i) => { if (every) picks.delete(i); else picks.add(i); }); changed(); });
+    txt.append(all);
+    b.traditional.forEach((id) => {
+      const x = trad.get(id); if (!x) return;
+      const c = el('div', 'cell'), im = el('img');
+      im.src = 'thumb/' + id + '.jpg'; im.alt = x.t; im.loading = 'lazy'; im.width = x.w; im.height = x.h; im.tabIndex = 0; im.setAttribute('role', 'button');
+      const open = () => openLb(b.traditional, id);
+      im.addEventListener('click', open); im.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(); } });
+      c.append(im, el('span', 'id', id), sealBtn(id)); strip.append(c);
+    });
+    sec.append(bh, strip, txt); $('bundles').append(sec);
+  });
+  $('n-bundles').textContent = D.bundles.length;
+
+  // ---- 전통 원전 ----
+  let cat = '전체';
+  const cats = ['전체', '★ 먼저 볼 것', ...D.cats];
+  cats.forEach((c) => {
+    const b = el('button', 'chip', c); b.type = 'button'; b.setAttribute('aria-pressed', String(c === cat));
+    b.addEventListener('click', () => { cat = c; $('filters').querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); renderGrid(); });
+    $('filters').append(b);
+  });
+  function renderGrid() {
+    const list = D.trad.filter((x) => cat === '전체' || (cat === '★ 먼저 볼 것' ? x.star : x.cat === cat));
+    if (cat === '★ 먼저 볼 것') list.sort((a, b) => a.star - b.star);
+    const ids = list.map((x) => x.id);
+    $('grid').replaceChildren(...list.map((x) => {
+      const card = el('div', 'card'), pic = el('button', 'pic'), im = el('img');
+      pic.type = 'button'; pic.setAttribute('aria-label', x.t + ' 크게 보기');
+      im.src = 'thumb/' + x.id + '.jpg'; im.alt = ''; im.loading = 'lazy'; im.width = x.w; im.height = x.h;
+      pic.append(im); pic.addEventListener('click', () => openLb(ids, x.id));
+      const cap = el('div', 'cap'), idl = el('span', 'id', x.id);
+      cap.append(idl); if (x.star) cap.append(el('span', 'star', '★ ' + x.star));
+      cap.append(el('span', 't', x.t), el('span', 'm', [x.period, x.holderShort, LIC[x.lic] || x.lic].filter(Boolean).join(' · ')));
+      card.append(pic, sealBtn(x.id), cap); return card;
+    }));
+    paint();
+  }
+  $('n-trad').textContent = D.trad.length;
+
+  // ---- 동시대 작품 ----
+  D.dirs.forEach((d) => {
+    const sec = el('section', 'dir'); sec.id = 'dir-' + d.k;
+    const h = el('header'); h.append(el('span', 'k', d.k), el('h2', '', d.name), el('p', 'q', d.quote));
+    const sc = el('p', 'sc');
+    [['톤', d.tone], ['전투 가독성', d.read], ['소규모 제작', d.small], ['흉내로 보일 위험', d.risk]].forEach(([k, v]) => { const s = el('span', '', k + ' '); s.append(el('b', '', v)); sc.append(s); });
+    sc.append(el('span', 'verdict', d.role)); h.append(sc); sec.append(h);
+    const grid = el('div', 'works');
+    d.works.forEach((w) => {
+      const c = el('article', 'work'), top = el('div', 'top'), tt = el('div');
+      tt.append(el('h3', '', w.t), el('p', 'meta', w.meta)); top.append(tt, sealBtn(w.id)); c.append(top, el('p', 'look', w.look));
+      const dl = el('dl');
+      [['빌릴 것', w.borrow], ['피할 것', w.avoid], ['쓰임', w.use]].forEach(([k, v]) => { if (!v) return; const r = el('div'); r.append(el('dt', 'lbl', k), el('dd', '', v)); dl.append(r); });
+      c.append(dl);
+      const ln = el('p', 'links');
+      w.links.forEach((l) => { if (!/^https:\/\//.test(l.url)) return; const a = el('a', '', l.label); a.href = l.url; a.target = '_blank'; a.rel = 'noopener'; ln.append(a); });
+      c.append(ln, el('p', 'fit', '적합 ' + w.fit + '/5')); grid.append(c);
+    });
+    sec.append(grid); $('dirs').append(sec);
+  });
+  $('n-cont').textContent = works.size;
+
+  // ---- 고른 것 ----
+  function listText() {
+    const t = [...picks].filter((i) => trad.has(i)).sort(), c = [...picks].filter((i) => works.has(i)).sort();
+    return ['[저승굿 레퍼런스 — 고른 것]', '전통 원전 ' + t.length + '점: ' + (t.map((i) => i + ' ' + trad.get(i).t).join(', ') || '없음'),
+      '동시대 작품 ' + c.length + '편: ' + (c.map((i) => i + ' ' + works.get(i).t).join(', ') || '없음'), '메모: ' + (note.trim() || '없음')].join('\n');
+  }
+  function renderPicks() {
+    const row = (id, title, sub, img) => {
+      const li = el('li'), mid = el('span'), x = el('button', '', '빼기'); x.type = 'button';
+      if (img) { const im = el('img'); im.src = img; im.alt = ''; im.loading = 'lazy'; li.append(im); } else li.append(el('span', 'id', id));
+      mid.append(el('span', 'id', img ? id : sub), document.createTextNode(title)); x.addEventListener('click', () => toggle(id, false));
+      li.append(mid, x); return li;
+    };
+    const t = [...picks].filter((i) => trad.has(i)).sort(), c = [...picks].filter((i) => works.has(i)).sort();
+    $('p-trad').replaceChildren(...(t.length ? t.map((i) => row(i, trad.get(i).t, '', 'thumb/' + i + '.jpg')) : [el('li', 'empty', '아직 없습니다. 그림의 擇 칸을 눌러 고릅니다.')]));
+    $('p-cont').replaceChildren(...(c.length ? c.map((i) => row(i, works.get(i).t, i.charAt(0) + ' 방향')) : [el('li', 'empty', '아직 없습니다.')]));
+    $('out').textContent = listText();
+  }
+  $('note').value = note;
+  $('note').addEventListener('input', () => { note = $('note').value; changed(1200); });
+  $('copy').addEventListener('click', () => {
+    const done = () => { $('copy').textContent = '복사했습니다'; setTimeout(() => { $('copy').textContent = '목록 복사'; }, 1600); };
+    const fallback = () => { const r = document.createRange(); r.selectNodeContents($('out')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); $('copy').textContent = '아래 글을 복사해 주세요'; };
+    try { navigator.clipboard.writeText(listText()).then(done, fallback); } catch (e) { fallback(); }
+  });
+
+  // ---- 보기 전환(해시) ----
+  const VIEWS = ['bundles', 'traditional', 'contemporary', 'picks'];
+  function route() {
+    const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'bundles';
+    VIEWS.forEach((n) => { $('v-' + n).hidden = n !== v; });
+    document.querySelectorAll('.tab').forEach((t) => { if (t.dataset.view === v) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
+  }
+  document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => { go(t.dataset.view); window.scrollTo(0, 0); }));
+  addEventListener('hashchange', route);
+  renderGrid(); route();
+
+  // ---- 저장소 연결 ----
+  status('이 기기에 저장됩니다');
+  const use = window.claude && window.claude.use ? window.claude.use('db') : Promise.resolve(null);
+  Promise.resolve(use).then(async (ns) => {
+    if (!ns) return;
+    try {
+      const snap = await Promise.race([ns.doc('picks/main').get(), new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 10000))]);
+      db = ns;
+      if (snap.exists) {
+        const d = snap.data() || {};
+        picks = new Set((Array.isArray(d.ids) ? d.ids : []).map(String).filter(known)); note = typeof d.note === 'string' ? d.note : '';
+        $('note').value = note;
+        try { localStorage.setItem('picks', JSON.stringify({ ids: [...picks], note })); } catch (e) {}
+        paint(); status('저장됨 · Claude가 읽을 수 있습니다');
+      } else if (picks.size || note) push();
+      else status('고르면 저장됩니다 · Claude가 읽을 수 있습니다');
+    } catch (e) { status('이 기기에 저장됩니다 · 「고른 것」에서 목록을 복사해 주세요'); }
+  }, () => {});
+})();
+</script>

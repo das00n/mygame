@@ -1,0 +1,1507 @@
+{
+ "about": "전통 미술 레퍼런스 사본의 출처 장부. 자유 라이선스(CC0 · 퍼블릭 도메인 · CC BY · 공공누리 제1유형)만 둔다. 화풍 참고용이며 게임 빌드에는 쓰지 않는다. 목록·선정 이유는 docs/research/style-refs/traditional.md.",
+ "files": [
+  {
+   "id": "COS-01",
+   "path": "docs/design/references/traditional/COS-01.jpg",
+   "title": "풍속화첩 4면",
+   "title_en": "Genre Paintings (album of four leaves)",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/955314",
+   "attribution": "The Metropolitan Museum of Art, “Genre Paintings (album of four leaves)”, 2026.343a–d (CC0, Open Access)",
+   "original_px": [
+    3191,
+    3667
+   ],
+   "copy_px": [
+    1392,
+    1600
+   ]
+  },
+  {
+   "id": "COS-02",
+   "path": "docs/design/references/traditional/COS-02.jpg",
+   "title": "사명당 유정 진영",
+   "title_en": "Portrait of Priest Samyeongdang",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99510",
+   "attribution": "Los Angeles County Museum of Art, “Portrait of Priest Samyeongdang”, M.2000.15.8 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2872,
+    4096
+   ],
+   "copy_px": [
+    1122,
+    1600
+   ]
+  },
+  {
+   "id": "COS-03",
+   "path": "docs/design/references/traditional/COS-03.jpg",
+   "title": "서산대사 진영",
+   "title_en": "Portrait of the Great Master Seosan",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/39889",
+   "attribution": "The Metropolitan Museum of Art, “Portrait of the Great Master Seosan”, 59.19 (CC0, Open Access)",
+   "original_px": [
+    2391,
+    4000
+   ],
+   "copy_px": [
+    956,
+    1600
+   ]
+  },
+  {
+   "id": "COS-04",
+   "path": "docs/design/references/traditional/COS-04.jpg",
+   "title": "단령(관복)",
+   "title_en": "Dallyeong (Official's robe)",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/853921",
+   "attribution": "The Metropolitan Museum of Art, “Dallyeong (Official's robe)”, 2024.301.32 (CC0, Open Access)",
+   "original_px": [
+    3364,
+    4560
+   ],
+   "copy_px": [
+    1180,
+    1600
+   ]
+  },
+  {
+   "id": "COS-05",
+   "path": "docs/design/references/traditional/COS-05.jpg",
+   "title": "갓",
+   "title_en": "Man's hat (gat)",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/70995",
+   "attribution": "The Metropolitan Museum of Art, “Man's hat (gat)”, 1979.106.1a–c (CC0, Open Access)",
+   "original_px": [
+    3000,
+    4000
+   ],
+   "copy_px": [
+    1200,
+    1600
+   ]
+  },
+  {
+   "id": "COS-06",
+   "path": "docs/design/references/traditional/COS-06.jpg",
+   "title": "활옷(혼례복)",
+   "title_en": "Bridal Robe (Hwarot)",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1918.552",
+   "attribution": "The Cleveland Museum of Art, “Bridal Robe (Hwarot)”, 1918.552 (CC0, Open Access)",
+   "original_px": [
+    3400,
+    2545
+   ],
+   "copy_px": [
+    1600,
+    1198
+   ]
+  },
+  {
+   "id": "COS-07",
+   "path": "docs/design/references/traditional/COS-07.jpg",
+   "title": "쌍호 흉배(당상 무관)",
+   "title_en": "Rank Badge (Hyungbae) of the Upper Military Rank with Two Tigers",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99735",
+   "attribution": "Los Angeles County Museum of Art, “Rank Badge (Hyungbae) of the Upper Military Rank with Two Tigers”, M.2000.15.194 (Public Domain, www.lacma.org)",
+   "original_px": [
+    1944,
+    2109
+   ],
+   "copy_px": [
+    1475,
+    1600
+   ]
+  },
+  {
+   "id": "COS-08",
+   "path": "docs/design/references/traditional/COS-08.jpg",
+   "title": "관리 초상",
+   "title_en": "Portrait of an Official",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1999.45",
+   "attribution": "The Cleveland Museum of Art, “Portrait of an Official”, 1999.45 (CC0, Open Access)",
+   "original_px": [
+    1771,
+    3400
+   ],
+   "copy_px": [
+    833,
+    1600
+   ]
+  },
+  {
+   "id": "GAM-01",
+   "path": "docs/design/references/traditional/GAM-01.jpg",
+   "title": "감로도 (신수 2743)",
+   "title_en": "Gamnodo (Nectar Ritual Painting), Sinsu 2743",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100101100274300000",
+   "attribution": "국립중앙박물관 「감로도」(신수 2743), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    2251,
+    3000
+   ],
+   "copy_px": [
+    1201,
+    1600
+   ]
+  },
+  {
+   "id": "GAM-02",
+   "path": "docs/design/references/traditional/GAM-02.jpg",
+   "title": "감로도 (신수 13521)",
+   "title_en": "Gamnodo, Sinsu 13521",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100101101352100000",
+   "attribution": "국립중앙박물관 「감로도」(신수 13521), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2000
+   ],
+   "copy_px": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "id": "GAM-03",
+   "path": "docs/design/references/traditional/GAM-03.jpg",
+   "title": "감로도 (증 7551)",
+   "title_en": "Gamnodo, Jeung 7551",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100101700755100000",
+   "attribution": "국립중앙박물관 「감로도」(증 7551), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    2372,
+    3000
+   ],
+   "copy_px": [
+    1265,
+    1600
+   ]
+  },
+  {
+   "id": "GUT-02",
+   "path": "docs/design/references/traditional/GUT-02.jpg",
+   "title": "기산 김준근 「꼭두각시놀음」(100폭 풍속화첩)",
+   "title_en": "Kisan Kim Jun-geun, Korean puppet show (BL Or. 14344)",
+   "holder": "British Library / Wikimedia Commons",
+   "license": "CC0",
+   "license_terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "verified": "2026-12-07 · Commons API LicenseShortName=CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Korean_puppet_show_-_Album_of_100_genre_scenes_(late_19th_C)_-_BL_Or._14344.jpg",
+   "attribution": "Kisan (Kim Jun-geun), Korean puppet show, British Library Or. 14344 (CC0)",
+   "original_px": [
+    1280,
+    1906
+   ],
+   "copy_px": [
+    1075,
+    1600
+   ]
+  },
+  {
+   "id": "GUT-03",
+   "path": "docs/design/references/traditional/GUT-03.jpg",
+   "title": "기산 김준근 「판수경닉는모양」",
+   "title_en": "Kisan Kim Jun-geun, Blind shaman reciting scripture",
+   "holder": "국립민속박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100200100109718400000",
+   "attribution": "국립민속박물관 「판수경닉는모양」(민속 97184), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2000
+   ],
+   "copy_px": [
+    1548,
+    1160
+   ],
+   "crop": [
+    0.275,
+    0.203,
+    0.791,
+    0.783
+   ]
+  },
+  {
+   "id": "GUT-06-01",
+   "path": "docs/design/references/traditional/GUT-06-01.jpg",
+   "title": "기산풍속화첩 봄갈이",
+   "title_en": "Album of genre paintings by Kisan — Spring ploughing (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 1, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-02",
+   "path": "docs/design/references/traditional/GUT-06-02.jpg",
+   "title": "기산풍속화첩 「석도무약(釋徒舞躍)」 — 풍물과 춤",
+   "title_en": "Album of genre paintings by Kisan — Troupe dancing with drums and banner (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 2, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-03",
+   "path": "docs/design/references/traditional/GUT-06-03.jpg",
+   "title": "기산풍속화첩 병풍 두른 잔치",
+   "title_en": "Album of genre paintings by Kisan — Banquet within a folding screen (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 3, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-04",
+   "path": "docs/design/references/traditional/GUT-06-04.jpg",
+   "title": "기산풍속화첩 투호 놀이",
+   "title_en": "Album of genre paintings by Kisan — Pitch-pot game (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 4, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-10",
+   "path": "docs/design/references/traditional/GUT-06-10.jpg",
+   "title": "기산풍속화첩 「조관행상(朝官行喪)」 — 상여 행렬",
+   "title_en": "Album of genre paintings by Kisan — Official's funeral procession (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 10, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-07",
+   "path": "docs/design/references/traditional/GUT-07.jpg",
+   "title": "김준근필 풍속도 (구 10549)",
+   "title_en": "Genre painting by Kim Jun-geun (Gu 10549)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100101601054900000",
+   "attribution": "국립중앙박물관 「김준근필 풍속도」(구 10549), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    2000,
+    3000
+   ],
+   "copy_px": [
+    824,
+    1236
+   ],
+   "crop": [
+    0.3,
+    0.33,
+    0.712,
+    0.742
+   ]
+  },
+  {
+   "id": "GUT-08",
+   "path": "docs/design/references/traditional/GUT-08.jpg",
+   "title": "수렵도 병풍",
+   "title_en": "Hunting screen",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/853890",
+   "attribution": "The Metropolitan Museum of Art, “Hunting screen”, 2024.89.1 (CC0, Open Access)",
+   "original_px": [
+    4000,
+    1686
+   ],
+   "copy_px": [
+    2400,
+    1012
+   ]
+  },
+  {
+   "id": "GUT-09",
+   "path": "docs/design/references/traditional/GUT-09.jpg",
+   "title": "수렵도 병풍",
+   "title_en": "Hunting Scene",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1993.239",
+   "attribution": "The Cleveland Museum of Art, “Hunting Scene”, 1993.239 (CC0, Open Access)",
+   "original_px": [
+    3400,
+    1799
+   ],
+   "copy_px": [
+    1600,
+    847
+   ]
+  },
+  {
+   "id": "KKD-01",
+   "path": "docs/design/references/traditional/KKD-01.jpg",
+   "title": "저승사자 (상여 장식 목인)",
+   "title_en": "Underworld messenger, funeral-bier wooden figure",
+   "holder": "국립민속박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100200100101544300000",
+   "attribution": "국립민속박물관 「저승사자」(민속 15443), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    2106,
+    1665
+   ],
+   "copy_px": [
+    1600,
+    1265
+   ]
+  },
+  {
+   "id": "KKD-02",
+   "path": "docs/design/references/traditional/KKD-02.jpg",
+   "title": "목인, 꼭두 (민속 64021)",
+   "title_en": "Wooden funeral-bier figure (kkokdu)",
+   "holder": "국립민속박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100200100106402100000",
+   "attribution": "국립민속박물관 「목인, 꼭두」(민속 64021), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    2000,
+    3000
+   ],
+   "copy_px": [
+    1067,
+    1600
+   ]
+  },
+  {
+   "id": "KKD-03",
+   "path": "docs/design/references/traditional/KKD-03.jpg",
+   "title": "목우(木偶) (민속 106481)",
+   "title_en": "Wooden funeral-bier figure (mogu)",
+   "holder": "국립민속박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100200100110648100000",
+   "attribution": "국립민속박물관 「목우」(민속 106481), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    2400,
+    3000
+   ],
+   "copy_px": [
+    1280,
+    1600
+   ]
+  },
+  {
+   "id": "KKD-04",
+   "path": "docs/design/references/traditional/KKD-04.jpg",
+   "title": "목조 동자상",
+   "title_en": "Wooden Boy Attendant",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99684",
+   "attribution": "Los Angeles County Museum of Art, “Wooden Boy Attendant”, M.2000.15.138 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2428,
+    4096
+   ],
+   "copy_px": [
+    948,
+    1600
+   ]
+  },
+  {
+   "id": "KKD-05",
+   "path": "docs/design/references/traditional/KKD-05.jpg",
+   "title": "목조 동자상",
+   "title_en": "Wooden Boy Attendant",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99775",
+   "attribution": "Los Angeles County Museum of Art, “Wooden Boy Attendant”, M.2000.15.207 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2643,
+    4096
+   ],
+   "copy_px": [
+    1032,
+    1600
+   ]
+  },
+  {
+   "id": "KKD-06",
+   "path": "docs/design/references/traditional/KKD-06.jpg",
+   "title": "목조 봉황 한 쌍",
+   "title_en": "Wooden Phoenixes",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99687",
+   "attribution": "Los Angeles County Museum of Art, “Wooden Phoenixes”, M.2000.15.136a-b (Public Domain, www.lacma.org)",
+   "original_px": [
+    3572,
+    2292
+   ],
+   "copy_px": [
+    1600,
+    1027
+   ]
+  },
+  {
+   "id": "KKD-07",
+   "path": "docs/design/references/traditional/KKD-07.jpg",
+   "title": "목조 사자상",
+   "title_en": "Wooden Lion Statue",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99681",
+   "attribution": "Los Angeles County Museum of Art, “Wooden Lion Statue”, M.2000.15.142a-b (Public Domain, www.lacma.org)",
+   "original_px": [
+    3419,
+    2888
+   ],
+   "copy_px": [
+    1600,
+    1352
+   ]
+  },
+  {
+   "id": "MIN-01",
+   "path": "docs/design/references/traditional/MIN-01.jpg",
+   "title": "까치호랑이",
+   "title_en": "Tiger, Magpies and Pine",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99583",
+   "attribution": "Los Angeles County Museum of Art, “Tiger, Magpies and Pine”, M.2000.15.51 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2068,
+    4096
+   ],
+   "copy_px": [
+    808,
+    1600
+   ]
+  },
+  {
+   "id": "MIN-02",
+   "path": "docs/design/references/traditional/MIN-02.jpg",
+   "title": "까치호랑이",
+   "title_en": "Tiger, Magpies, and Pine",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99544",
+   "attribution": "Los Angeles County Museum of Art, “Tiger, Magpies, and Pine”, M.2000.15.49 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2479,
+    4096
+   ],
+   "copy_px": [
+    968,
+    1600
+   ]
+  },
+  {
+   "id": "MIN-03",
+   "path": "docs/design/references/traditional/MIN-03.jpg",
+   "title": "범과 표범",
+   "title_en": "Tigers and Leopard Frolicking",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1998.292",
+   "attribution": "The Cleveland Museum of Art, “Tigers and Leopard Frolicking”, 1998.292 (CC0, Open Access)",
+   "original_px": [
+    3400,
+    2252
+   ],
+   "copy_px": [
+    1600,
+    1060
+   ]
+  },
+  {
+   "id": "MIN-04",
+   "path": "docs/design/references/traditional/MIN-04.jpg",
+   "title": "감모여재도(사당도)",
+   "title_en": "Ancestral shrine painting (Gammo yeojae-do)",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/853894",
+   "attribution": "The Metropolitan Museum of Art, “Ancestral shrine painting (Gammo yeojae-do)”, 2022.267.1 (CC0, Open Access)",
+   "original_px": [
+    2616,
+    3886
+   ],
+   "copy_px": [
+    1077,
+    1600
+   ]
+  },
+  {
+   "id": "MIN-05",
+   "path": "docs/design/references/traditional/MIN-05.jpg",
+   "title": "문자도·책거리 병풍",
+   "title_en": "Munja-Chaekgeori Screen (Character-Books Screen)",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/2017.6",
+   "attribution": "The Cleveland Museum of Art, “Munja-Chaekgeori Screen (Character-Books Screen)”, 2017.6 (CC0, Open Access)",
+   "original_px": [
+    3400,
+    1593
+   ],
+   "copy_px": [
+    1600,
+    750
+   ]
+  },
+  {
+   "id": "MIN-06",
+   "path": "docs/design/references/traditional/MIN-06.jpg",
+   "title": "'虎' 글자 그림",
+   "title_en": "Painted Panel of Character \"Tiger\"",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1998.119.1",
+   "attribution": "The Cleveland Museum of Art, “Painted Panel of Character \"Tiger\"”, 1998.119.1 (CC0, Open Access)",
+   "original_px": [
+    1205,
+    3400
+   ],
+   "copy_px": [
+    851,
+    2400
+   ]
+  },
+  {
+   "id": "MIN-07",
+   "path": "docs/design/references/traditional/MIN-07.jpg",
+   "title": "용과 잉어",
+   "title_en": "Dragon and carp",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/853892",
+   "attribution": "The Metropolitan Museum of Art, “Dragon and carp”, 2024.89.3 (CC0, Open Access)",
+   "original_px": [
+    2562,
+    3814
+   ],
+   "copy_px": [
+    1075,
+    1600
+   ]
+  },
+  {
+   "id": "MIN-08",
+   "path": "docs/design/references/traditional/MIN-08.jpg",
+   "title": "화조 병풍",
+   "title_en": "Birds and Flowers",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/853895",
+   "attribution": "The Metropolitan Museum of Art, “Birds and Flowers”, 2024.89.5a,b (CC0, Open Access)",
+   "original_px": [
+    4000,
+    2987
+   ],
+   "copy_px": [
+    1600,
+    1195
+   ]
+  },
+  {
+   "id": "MIN-09",
+   "path": "docs/design/references/traditional/MIN-09.jpg",
+   "title": "연못의 잉어(연화어해도)",
+   "title_en": "Fish Carps in a Lotus Pond",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99514",
+   "attribution": "Los Angeles County Museum of Art, “Fish Carps in a Lotus Pond”, M.2000.15.48 (Public Domain, www.lacma.org)",
+   "original_px": [
+    1691,
+    4096
+   ],
+   "copy_px": [
+    991,
+    2400
+   ]
+  },
+  {
+   "id": "MIN-10",
+   "path": "docs/design/references/traditional/MIN-10.jpg",
+   "title": "연꽃·벌레·새",
+   "title_en": "Lotuses, Insects, and Birds",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1985.18",
+   "attribution": "The Cleveland Museum of Art, “Lotuses, Insects, and Birds”, 1985.18 (CC0, Open Access)",
+   "original_px": [
+    1712,
+    3400
+   ],
+   "copy_px": [
+    806,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-01",
+   "path": "docs/design/references/traditional/MSD-01.jpg",
+   "title": "귀부인 신령(바리공주 추정)과 시녀",
+   "title_en": "Spirit of a Noble Woman (Probably Princess Pari) and Attendant",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99569",
+   "attribution": "Los Angeles County Museum of Art, “Spirit of a Noble Woman (Probably Princess Pari) and Attendant”, M.2000.15.11 (Public Domain, www.lacma.org)",
+   "original_px": [
+    3015,
+    4096
+   ],
+   "copy_px": [
+    1178,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-02",
+   "path": "docs/design/references/traditional/MSD-02.jpg",
+   "title": "선비신",
+   "title_en": "Scholar Spirit (Seonbisin)",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99570",
+   "attribution": "Los Angeles County Museum of Art, “Scholar Spirit (Seonbisin)”, M.2000.15.14 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2185,
+    4096
+   ],
+   "copy_px": [
+    854,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-03",
+   "path": "docs/design/references/traditional/MSD-03.jpg",
+   "title": "산신",
+   "title_en": "Mountain Deity",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99553",
+   "attribution": "Los Angeles County Museum of Art, “Mountain Deity”, M.2000.15.13 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2644,
+    4096
+   ],
+   "copy_px": [
+    1033,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-04",
+   "path": "docs/design/references/traditional/MSD-04.jpg",
+   "title": "산신",
+   "title_en": "Mountain Deity",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99722",
+   "attribution": "Los Angeles County Museum of Art, “Mountain Deity”, M.2000.15.12 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2870,
+    4096
+   ],
+   "copy_px": [
+    1121,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-05",
+   "path": "docs/design/references/traditional/MSD-05.jpg",
+   "title": "남방염제",
+   "title_en": "Portrait of Yan Emperor of the South (Nambang Yeomje)",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99511",
+   "attribution": "Los Angeles County Museum of Art, “Portrait of Yan Emperor of the South (Nambang Yeomje)”, M.2000.15.10 (Public Domain, www.lacma.org)",
+   "original_px": [
+    3068,
+    4096
+   ],
+   "copy_px": [
+    1198,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-06",
+   "path": "docs/design/references/traditional/MSD-06.jpg",
+   "title": "범을 거느린 산신",
+   "title_en": "Mountain god with tiger",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/853891",
+   "attribution": "The Metropolitan Museum of Art, “Mountain god with tiger”, 2024.89.2 (CC0, Open Access)",
+   "original_px": [
+    3064,
+    2667
+   ],
+   "copy_px": [
+    1600,
+    1393
+   ]
+  },
+  {
+   "id": "MSD-07",
+   "path": "docs/design/references/traditional/MSD-07.jpg",
+   "title": "산신과 범, 동자",
+   "title_en": "Mountain God with Tiger and Attendants",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/676034",
+   "attribution": "The Metropolitan Museum of Art, “Mountain God with Tiger and Attendants”, 2015.253 (CC0, Open Access)",
+   "original_px": [
+    3002,
+    4000
+   ],
+   "copy_px": [
+    1201,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-08",
+   "path": "docs/design/references/traditional/MSD-08.jpg",
+   "title": "용과 인물",
+   "title_en": "Figures with dragons",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/853897",
+   "attribution": "The Metropolitan Museum of Art, “Figures with dragons”, 2024.89.7 (CC0, Open Access)",
+   "original_px": [
+    2868,
+    3499
+   ],
+   "copy_px": [
+    1311,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-09",
+   "path": "docs/design/references/traditional/MSD-09.jpg",
+   "title": "동방삭",
+   "title_en": "Dongbang Sak (Dongfang Shuo), one of the Eight Chinese Immortals",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99614",
+   "attribution": "Los Angeles County Museum of Art, “Dongbang Sak (Dongfang Shuo), one of the Eight Chinese Immortals”, M.2000.15.32 (Public Domain, www.lacma.org)",
+   "original_px": [
+    1900,
+    4096
+   ],
+   "copy_px": [
+    742,
+    1600
+   ]
+  },
+  {
+   "id": "MSD-10",
+   "path": "docs/design/references/traditional/MSD-10.jpg",
+   "title": "기린을 탄 신선과 두 시자",
+   "title_en": "Daoist Immortal on a Qilin and Two Attendants",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1915.221",
+   "attribution": "The Cleveland Museum of Art, “Daoist Immortal on a Qilin and Two Attendants”, 1915.221 (CC0, Open Access)",
+   "original_px": [
+    1878,
+    3400
+   ],
+   "copy_px": [
+    884,
+    1600
+   ]
+  },
+  {
+   "id": "OBJ-01",
+   "path": "docs/design/references/traditional/OBJ-01.jpg",
+   "title": "넋전",
+   "title_en": "Neokjeon (paper soul figure)",
+   "holder": "국립민속박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100200100100466100000",
+   "attribution": "국립민속박물관 「넋전」(민속 4661), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    1557,
+    1244
+   ],
+   "copy_px": [
+    1557,
+    1244
+   ]
+  },
+  {
+   "id": "OBJ-02",
+   "path": "docs/design/references/traditional/OBJ-02.jpg",
+   "title": "귀신(목판화)",
+   "title_en": "Demon",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/38633",
+   "attribution": "Los Angeles County Museum of Art, “Demon”, M.82.215.13 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2373,
+    3026
+   ],
+   "copy_px": [
+    1255,
+    1600
+   ]
+  },
+  {
+   "id": "OBJ-03",
+   "path": "docs/design/references/traditional/OBJ-03.jpg",
+   "title": "노인 탈(황해도 탈춤)",
+   "title_en": "Mask of an Elder",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1989.103",
+   "attribution": "The Cleveland Museum of Art, “Mask of an Elder”, 1989.103 (CC0, Open Access)",
+   "original_px": [
+    2427,
+    3400
+   ],
+   "copy_px": [
+    1142,
+    1600
+   ]
+  },
+  {
+   "id": "OBJ-04",
+   "path": "docs/design/references/traditional/OBJ-04.jpg",
+   "title": "부적 문양 면갑과 투구",
+   "title_en": "Fabric Armor and Helmet with Buddhist and Taoist symbols",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/24009",
+   "attribution": "The Metropolitan Museum of Art, “Fabric Armor and Helmet with Buddhist and Taoist symbols”, 36.25.10a–c (CC0, Open Access)",
+   "original_px": [
+    2892,
+    4000
+   ],
+   "copy_px": [
+    1157,
+    1600
+   ]
+  },
+  {
+   "id": "OBJ-05",
+   "path": "docs/design/references/traditional/OBJ-05.jpg",
+   "title": "교의(신주 의자)와 감실",
+   "title_en": "Altar High Chair (Kyo-Yi)",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1999.120.3",
+   "attribution": "The Cleveland Museum of Art, “Altar High Chair (Kyo-Yi)”, 1999.120.3 (CC0, Open Access)",
+   "original_px": [
+    2457,
+    3400
+   ],
+   "copy_px": [
+    1156,
+    1600
+   ]
+  },
+  {
+   "id": "OBJ-06",
+   "path": "docs/design/references/traditional/OBJ-06.jpg",
+   "title": "서유교 묘지석(8장 중 1)",
+   "title_en": "One of Eight Mortuary Tablets of So Yukyo (1755-1812)",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/197884",
+   "attribution": "Los Angeles County Museum of Art, “One of Eight Mortuary Tablets of So Yukyo (1755-1812)”, M.2002.183.1a (Public Domain, www.lacma.org)",
+   "original_px": [
+    3763,
+    4096
+   ],
+   "copy_px": [
+    1470,
+    1600
+   ]
+  },
+  {
+   "id": "SAN-01",
+   "path": "docs/design/references/traditional/SAN-01.jpg",
+   "title": "달밤의 뱃놀이",
+   "title_en": "Boating in Moonlight",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1989.87",
+   "attribution": "The Cleveland Museum of Art, “Boating in Moonlight”, 1989.87 (CC0, Open Access)",
+   "original_px": [
+    2979,
+    3400
+   ],
+   "copy_px": [
+    1402,
+    1600
+   ]
+  },
+  {
+   "id": "SAN-02",
+   "path": "docs/design/references/traditional/SAN-02.jpg",
+   "title": "달빛 아래 대나무",
+   "title_en": "Bamboo in Moonlight",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1987.186",
+   "attribution": "The Cleveland Museum of Art, “Bamboo in Moonlight”, 1987.186 (CC0, Open Access)",
+   "original_px": [
+    1379,
+    3400
+   ],
+   "copy_px": [
+    973,
+    2400
+   ]
+  },
+  {
+   "id": "SAN-03",
+   "path": "docs/design/references/traditional/SAN-03.jpg",
+   "title": "저녁 강마을",
+   "title_en": "River Village at Dusk",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99536",
+   "attribution": "Los Angeles County Museum of Art, “River Village at Dusk”, M.2000.15.25 (Public Domain, www.lacma.org)",
+   "original_px": [
+    4096,
+    2272
+   ],
+   "copy_px": [
+    1600,
+    888
+   ]
+  },
+  {
+   "id": "SAN-04",
+   "path": "docs/design/references/traditional/SAN-04.jpg",
+   "title": "김시 「한림제설도(설경 속 인물)」",
+   "title_en": "Kim Si, Snowscape with Figures",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1987.187",
+   "attribution": "The Cleveland Museum of Art, “Kim Si, Snowscape with Figures”, 1987.187 (CC0, Open Access)",
+   "original_px": [
+    3400,
+    2707
+   ],
+   "copy_px": [
+    1600,
+    1274
+   ]
+  },
+  {
+   "id": "SAN-05",
+   "path": "docs/design/references/traditional/SAN-05.jpg",
+   "title": "여설 「겨울 산수」",
+   "title_en": "Yeoseol, Winter Landscape",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1986.45",
+   "attribution": "The Cleveland Museum of Art, “Yeoseol, Winter Landscape”, 1986.45 (CC0, Open Access)",
+   "original_px": [
+    1954,
+    3400
+   ],
+   "copy_px": [
+    920,
+    1600
+   ]
+  },
+  {
+   "id": "SAN-06",
+   "path": "docs/design/references/traditional/SAN-06.jpg",
+   "title": "산시청람(안개 걷히는 산골 장)",
+   "title_en": "Mountain Market, Clear with Rising Mist",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/2015.517",
+   "attribution": "The Cleveland Museum of Art, “Mountain Market, Clear with Rising Mist”, 2015.517 (CC0, Open Access)",
+   "original_px": [
+    1795,
+    3400
+   ],
+   "copy_px": [
+    845,
+    1600
+   ]
+  },
+  {
+   "id": "SAN-07",
+   "path": "docs/design/references/traditional/SAN-07.jpg",
+   "title": "칠보산도",
+   "title_en": "Chilbosan (Seven Jeweled Mountain)",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/827268",
+   "attribution": "The Metropolitan Museum of Art, “Chilbosan (Seven Jeweled Mountain)”, 2020.118a–j (CC0, Open Access)",
+   "original_px": [
+    1013,
+    3938
+   ],
+   "copy_px": [
+    617,
+    2400
+   ]
+  },
+  {
+   "id": "SAN-08",
+   "path": "docs/design/references/traditional/SAN-08.jpg",
+   "title": "신학권 「내금강 전도」",
+   "title_en": "Sin Hak-gwon, General View of Inner Geumgang",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/748432",
+   "attribution": "The Metropolitan Museum of Art, “Sin Hak-gwon, General View of Inner Geumgang”, 2017.185 (CC0, Open Access)",
+   "original_px": [
+    4000,
+    915
+   ],
+   "copy_px": [
+    2400,
+    549
+   ]
+  },
+  {
+   "id": "SAN-09",
+   "path": "docs/design/references/traditional/SAN-09.jpg",
+   "title": "김수규 「비 오는 산수」",
+   "title_en": "Kim Su-gyu, Rainy Landscape",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/73188",
+   "attribution": "The Metropolitan Museum of Art, “Kim Su-gyu, Rainy Landscape”, 2006.104 (CC0, Open Access)",
+   "original_px": [
+    4000,
+    3000
+   ],
+   "copy_px": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "id": "SAN-10",
+   "path": "docs/design/references/traditional/SAN-10.jpg",
+   "title": "한운평 「구룡폭」",
+   "title_en": "Han Unpyeong, Nine-Dragon Falls",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/1915.215",
+   "attribution": "The Cleveland Museum of Art, “Han Unpyeong, Nine-Dragon Falls”, 1915.215 (CC0, Open Access)",
+   "original_px": [
+    1626,
+    3400
+   ],
+   "copy_px": [
+    765,
+    1600
+   ]
+  },
+  {
+   "id": "UW-01",
+   "path": "docs/design/references/traditional/UW-01.jpg",
+   "title": "제4 오관대왕(시왕도)",
+   "title_en": "The Fourth King of Hell",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/2019.224",
+   "attribution": "The Cleveland Museum of Art, “The Fourth King of Hell”, 2019.224 (CC0, Open Access)",
+   "original_px": [
+    2473,
+    3400
+   ],
+   "copy_px": [
+    1164,
+    1600
+   ]
+  },
+  {
+   "id": "UW-02",
+   "path": "docs/design/references/traditional/UW-02.jpg",
+   "title": "저승사자 중 감재사자",
+   "title_en": "Gamjae Saja (underworld messenger)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500241200002",
+   "attribution": "국립중앙박물관 「저승사자 중 감재사자」(덕수 2412-2), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    1663,
+    2546
+   ],
+   "copy_px": [
+    1045,
+    1600
+   ]
+  },
+  {
+   "id": "UW-03",
+   "path": "docs/design/references/traditional/UW-03.jpg",
+   "title": "저승사자 중 직부사자",
+   "title_en": "Jikbu Saja (underworld messenger)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500241200001",
+   "attribution": "국립중앙박물관 「저승사자 중 직부사자」(덕수 2412-1), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    1754,
+    2904
+   ],
+   "copy_px": [
+    966,
+    1600
+   ]
+  },
+  {
+   "id": "UW-04",
+   "path": "docs/design/references/traditional/UW-04.jpg",
+   "title": "업경대",
+   "title_en": "Karma Mirror on Lion-shaped Pedestal",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/99688",
+   "attribution": "Los Angeles County Museum of Art, “Karma Mirror on Lion-shaped Pedestal”, M.2000.15.143 (Public Domain, www.lacma.org)",
+   "original_px": [
+    2237,
+    3490
+   ],
+   "copy_px": [
+    1026,
+    1600
+   ]
+  },
+  {
+   "id": "UW-05",
+   "path": "docs/design/references/traditional/UW-05.jpg",
+   "title": "지장보살 입상",
+   "title_en": "Standing Ksitigarbha",
+   "holder": "Cleveland Museum of Art (클리블랜드)",
+   "license": "CC0",
+   "license_terms": "https://www.clevelandart.org/open-access",
+   "verified": "2026-12-07 · Cleveland Open Access API share_license_status=CC0",
+   "source": "https://www.clevelandart.org/art/2025.141",
+   "attribution": "The Cleveland Museum of Art, “Standing Ksitigarbha”, 2025.141 (CC0, Open Access)",
+   "original_px": [
+    1470,
+    3400
+   ],
+   "copy_px": [
+    1038,
+    2400
+   ]
+  },
+  {
+   "id": "UW-06",
+   "path": "docs/design/references/traditional/UW-06.jpg",
+   "title": "지장보살",
+   "title_en": "Kshitigarbha",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/39883",
+   "attribution": "The Metropolitan Museum of Art, “Kshitigarbha”, 29.160.32 (CC0, Open Access)",
+   "original_px": [
+    3001,
+    4000
+   ],
+   "copy_px": [
+    1200,
+    1600
+   ]
+  },
+  {
+   "id": "UW-07",
+   "path": "docs/design/references/traditional/UW-07.jpg",
+   "title": "아미타불과 지장보살",
+   "title_en": "Amitabha and Kshitigarba",
+   "holder": "The Metropolitan Museum of Art (뉴욕)",
+   "license": "CC0",
+   "license_terms": "https://www.metmuseum.org/hubs/open-access",
+   "verified": "2026-12-07 · Met Collection API isPublicDomain=true",
+   "source": "https://www.metmuseum.org/art/collection/search/39881",
+   "attribution": "The Metropolitan Museum of Art, “Amitabha and Kshitigarba”, 13.5 (CC0, Open Access)",
+   "original_px": [
+    2520,
+    4000
+   ],
+   "copy_px": [
+    1008,
+    1600
+   ]
+  },
+  {
+   "id": "UW-08",
+   "path": "docs/design/references/traditional/UW-08.jpg",
+   "title": "「지장보살본원경」 변상 판화",
+   "title_en": "Frontispiece of \"Original Vows of the Bodhisattva Kshitigarbha Sutra\"",
+   "holder": "Los Angeles County Museum of Art (LACMA)",
+   "license": "Public Domain",
+   "license_terms": "https://www.lacma.org/about/contact-us/terms-use",
+   "verified": "2026-12-07 · LACMA 작품 페이지 publicDomain:1",
+   "source": "https://collections.lacma.org/object/38627",
+   "attribution": "Los Angeles County Museum of Art, “Frontispiece of \"Original Vows of the Bodhisattva Kshitigarbha Sutra\"”, M.82.215.9 (Public Domain, www.lacma.org)",
+   "original_px": [
+    3412,
+    2579
+   ],
+   "copy_px": [
+    1600,
+    1209
+   ]
+  },
+  {
+   "id": "UW-10",
+   "path": "docs/design/references/traditional/UW-10.jpg",
+   "title": "시왕도 (제5 염라왕)",
+   "title_en": "Ten Kings of Hell: Fifth King Yama",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100101600747900000",
+   "attribution": "국립중앙박물관 「시왕도(제5염라왕)」(구 7479), 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    2000,
+    3000
+   ],
+   "copy_px": [
+    1067,
+    1600
+   ]
+  }
+ ]
+}
