@@ -85,7 +85,7 @@
 ### 2.3 비율과 해상도
 
 - **지원 비율**: 1:1, 3:2, 2:3, 3:4, 4:3, 4:5, 5:4, 9:16, 16:9, 21:9. 3.1 Flash 계열은 1:4, 4:1, 1:8, 8:1도 낸다 ([Google Cloud 안내](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana)). **16:10은 없다.**
-- **앱**: 비율은 프롬프트로 정한다. 공식 소개 페이지의 예는 "2:3 aspect ratio"다 ([Gemini 이미지 소개](https://gemini.google/overview/image-generation/)). 옛 모델에서는 프롬프트의 비율이 무시되고 1:1로 나왔다는 보고가 있으니, 결과 크기를 확인해야 한다 ⚠️ (Google AI 개발자 포럼, 검색 요약만).
+- **앱**: 비율은 프롬프트로 정한다. 공식 소개 페이지의 예는 "2:3 aspect ratio"다 ([Gemini 이미지 소개](https://gemini.google/overview/image-generation/)). 옛 모델에서는 비율이 무시되고 1:1로 나왔다는 보고가 있으니, 결과 크기를 확인해야 한다 ⚠️ ([Google AI 개발자 포럼, 2.5 Flash Image](https://discuss.ai.google.dev/t/gemini-2-5-flash-nano-banana-auto-aspect-ratio-issue-output-image-has-different-aspect-ratio/108225), 검색 요약만).
 - **Flow**: 이미지 설정에 "Image aspect ratio"와 "Number of outputs"가 있다. 기본 모델은 Nano Banana Pro다 ([Flow 도움말](https://support.google.com/flow/answer/16729550?hl=en)).
 - **카드(16:10)**: 16:9로 뽑아 **좌우를 5%씩 잘라 16:10**으로 만든다. 지금 생성기(`tools/art/stylelab/generate.py`의 `finish`)도 같은 방식이다. 카드 규칙의 초점 안전 영역(가로 10~90%)은 이 자르기에도 남는다([docs/11 §4.2](../../11-card-art.md)).
 - **인물 설정화(3:4)**: 3:4로 바로 뽑는다.
@@ -103,7 +103,7 @@
 - **일정(개인 계정, 만 18세 이상)**: 2026-11-17에 Gem이 읽기 전용이 되었고, **2026-12-17에 Gem과 그 파일이 사라진다.** Gem은 skill로 자동으로 옮겨진다. Gem에 넣어 둔 파일은 12-17 전에 내려받을 수 있다 ([Gem → skills 전환](https://support.google.com/gemini/answer/18560919?hl=en)). Workspace 계정은 2027년 3월·6월이다.
 - **skill이란**: 재사용할 지시문이다. 채팅창에 `/` + 이름으로 부른다(곧 `@`로 바뀐다). **여러 skill을 한 채팅에 겹쳐 쓸 수 있다.** 글·PDF·**이미지**를 참고 파일로 넣을 수 있고, 파일 상한은 100MB다. skill에서는 영상 만들기, 음악 만들기, Canvas, Deep Research, Guided Learning을 쓸 수 없다 ([전환 안내](https://support.google.com/gemini/answer/18560919?hl=en); [skills 발표 2026-09-30](https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/)).
 - **그림 만들기가 skill 안에서 되는지는 확인하지 못했다** ⚠️. 안 되는 기능 목록에 그림 만들기는 없다. 하지만 skill에 넣은 화풍 참고 이미지가 **그림 모델에 실제로 전달되는지**도 문서에 없다. 첫날 시험 항목이다(§7 단계 2).
-- skills는 "활동 기록(Keep Activity)"을 켜야 쓸 수 있다는 보도가 있다 ⚠️ (TechRepublic, 검색 요약만). 그렇다면 대화가 학습과 사람 검토에 쓰일 수 있다(§4.4).
+- skills는 "활동 기록(Keep Activity)"을 켜야 쓸 수 있다는 보도가 있다 ⚠️ ([TechRepublic](https://www.techrepublic.com/article/news-gemini-gems-skills-migration/), 검색 요약만). 그렇다면 대화가 학습과 사람 검토에 쓰일 수 있다(§4.4).
 - **쓸모.** 화풍 블록을 한 번 적어 두고 `/저승굿화풍`으로 붙인다. 카드마다 같은 문장이 정확히 들어가므로 **화풍이 흔들리는 원인 하나(문구가 조금씩 바뀌는 것)를 없앤다.** skill이 그림 생성을 못 부르면, skill이 최종 영어 프롬프트만 내고 디자이너가 그것을 이미지 만들기에 붙여 넣는 방식으로 쓴다(§8).
 
 ### 2.6 Flow는 Whisk를 흡수했고 구독에 들어 있다
@@ -111,7 +111,7 @@
 - **Whisk는 2026-04-30에 종료**되었고, 그 기능은 Flow로 옮겨졌다. 서랍에 남은 작업은 지워졌다 ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/03/whisk-is-moving-to-flow-on-april-30-2026.html)). Whisk의 "주제·장면·화풍" 세 칸 입력이 Flow의 어느 기능에 대응하는지는 공식 문서에 없다 ⚠️.
 - **Flow의 그림 기능** ([Flow 도움말: 이미지](https://support.google.com/flow/answer/16729550?hl=en)):
   - 모델 고르기(Nano Banana Pro / 2.1 / 2 Lite), 비율, 한 번에 뽑을 장수
-  - **재료(ingredients)**: 참고 그림을 끌어 넣거나 `@이름`으로 프로젝트 자산을 부른다. 최대 장수는 문서에 없다 ⚠️. 제3자 정리는 10장이라고 한다 ⚠️ (검색 요약만).
+  - **재료(ingredients)**: 참고 그림을 끌어 넣거나 `@이름`으로 프로젝트 자산을 부른다. 최대 장수는 문서에 없다 ⚠️ (첫날 확인 항목).
   - **캐릭터**: 그림 1~2장을 묶어 `@이름`으로 다시 부른다 ([Flow 프로젝트·캐릭터](https://support.google.com/flow/answer/16935308?hl=en))
   - **에이전트 모드**: "이 그림의 변형 20장을 조명만 바꿔서"처럼 여러 장을 한꺼번에 시킬 수 있다
   - 프로젝트·컬렉션, 자연어 검색, 타일에 프롬프트 표시, 생성 기록
@@ -134,7 +134,7 @@
 | 보이는 워터마크 (Gemini 반짝이) | 그림 구석의 표시 | **2026-08-14부터 설정 → Media Watermark에서 끌 수 있다.** 단 **인도·한국·베트남에서는 AI Ultra 구독자에게만** 이 설정이 보이고, 나머지는 자동으로 붙는다 ([워터마크 설정](https://support.google.com/gemini/answer/17405358?hl=en); [GIGAZINE 2026-08-17](https://gigazine.net/gsc_news/en/20260817-google-visible-watermarks/); [SEJ](https://searchenginejournal.com/google-lets-you-turn-off-visible-watermarks-in-gemini/586145)). 직장·학교 계정에는 이 설정이 없다(검색 요약만). |
 | Flow의 보이는 워터마크 | 그림·영상 표시 | 프로필 메뉴의 "Visible watermarking". 인도·한국·베트남에서는 **Ultra 20x가 아니면 자동** ([Flow 워터마크](https://support.google.com/flow/answer/16353333?hl=en)) |
 | **SynthID** | 화소 속에 넣는 보이지 않는 워터마크. Gemini 앱에서 만들거나 편집한 모든 매체에 들어간다 | 끌 수 없다 |
-| **C2PA 콘텐츠 자격 증명** | 출처 메타데이터. Nano Banana Pro는 2025-11-20 주부터 앱에서 넣었고, 지금은 설정 페이지가 모든 매체에 붙는다고 적는다 | 끌 수 없다. 다만 메타데이터라 다시 저장하면 빠질 수 있다(판단) |
+| **C2PA 콘텐츠 자격 증명** | 출처 메타데이터. Nano Banana Pro 그림에는 2025-11-20 주부터 앱에서 넣었다. 설정 페이지는 보이는 워터마크를 꺼도 C2PA가 남는다고 적는다 | 끌 수 없다. 다만 메타데이터라 다시 저장하면 빠질 수 있다(판단) |
 
 - **검증**: Gemini 앱에 그림을 올리고 "Google AI로 만든 것인가?"라고 물으면 SynthID를 확인한다 ([Google 블로그 2025-11-20](https://blog.google/technology/ai/ai-image-verification-gemini-app/)). C2PA 검증도 앱에 넣는 중이다 ([Nano Banana 2 발표](https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/)).
 - **SynthID의 견고함**: DeepMind는 필터, 색 변경, 손실 압축 뒤에도 남는다고 했다. 자르기에 얼마나 견디는지는 공식 수치가 없다 ⚠️ ([DeepMind 2023](https://deepmind.google/discover/blog/identifying-ai-generated-images-with-synthid/), 검색 요약만).
@@ -189,7 +189,7 @@
 
 **2026-01 개편.** 범주는 "게임용 콘텐츠를 AI로 생성"과 "플레이 중 AI 생성" 두 가지가 되었다. 코드 도우미 같은 **"AI 기반 도구"는 공시하지 않아도 된다** ([Game Developer 2026-01-16](https://www.gamedeveloper.com/business/valve-tweaks-and-clarifies-ai-disclosure-rules-for-steam); [VGC 2026-01-17](https://www.videogameschronicle.com/news/valve-has-significantly-rewritten-steams-rules-for-how-developers-much-disclose-ai-use)). 대상에는 "**상점 페이지 설명이나 마케팅 자료**"도 포함되고, 공시는 상점 페이지에 공개된다 ([Notebookcheck 2026-01-17](https://www.notebookcheck.net/Steam-updates-AI-disclosure-form-requiring-developers-to-report-visible-and-in-game-AI-but-not-background-tools.1206103.0.html)). 2026년 하반기의 추가 변경은 찾지 못했다(검색 요약만).
 
-**컨셉 아트.** Steamworks 문구는 컨셉 아트를 따로 언급하지 않는다. 제3자 해설은 "출시 전에 완전히 대체되는 컨셉·무드보드·임시 그림은 소비되지 않으므로 대상이 아니다"라고 본다 ⚠️ (검색 요약만). PC Gamer도 "공개할 생각이 없던 컨셉 아트에 생성형 채우기를 썼다면?"이라는 회색 지대를 짚었다 ⚠️ (기사 본문을 열지 못함).
+**컨셉 아트.** Steamworks 문구는 컨셉 아트를 따로 언급하지 않는다. 제3자 해설은 "출시 전에 완전히 대체되는 컨셉·무드보드·임시 그림은 소비되지 않으므로 대상이 아니다"라고 본다 ⚠️ ([finalboss.io](https://finalboss.io/valve-s-2026-ai-disclosure-update-actionable-guide), 검색 요약만). PC Gamer도 "공개할 생각이 없던 컨셉 아트에 생성형 채우기를 썼다면?"이라는 회색 지대를 짚었다 ⚠️ ([PC Gamer](https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/), 본문을 열지 못해 검색 요약만).
 
 **우리 경우의 판단:**
 
@@ -213,7 +213,7 @@
 |---|---|---|
 | **역할을 정한 여러 장 참고** | "Image 1 = 구도 스케치, Images 2–4 = 화풍"처럼 번호마다 할 일을 적는다 | [요령 7가지](https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/) · [Google Cloud 안내](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) |
 | **스케치는 구조로** | "첨부한 스케치를 구조로, 견본을 질감으로". 스케치를 덜 따르게 하려면 "영감만 받으라"고 쓴다. 우리는 반대로 "배치·자세·방향은 지키고 선의 모양은 버리라"고 쓴다 | 같은 곳 |
-| **인물 설정화** | 대표 그림 한 장 → 3/4 왼쪽·오른쪽 등 각도별로 후보 3~5장 → 가장 닮은 것을 모아 설정화를 만든다. 프롬프트에서는 "Image 1"로 부른다. 설정화에 없는 각도(정측면 등)는 일관성이 떨어진다 | [laozhang](https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/) ⚠️ 제3자 |
+| **인물 설정화** | 대표 그림 한 장 → 3/4 왼쪽·오른쪽 등 각도별로 후보 3~5장 → 가장 닮은 것을 모아 설정화를 만든다. 프롬프트에서는 "Image 1"로 부른다. 설정화에 없는 각도(정측면 등)는 일관성이 떨어진다 | [laozhang](https://blog.laozhang.ai/en/posts/nano-banana-pro-face-consistency-guide) ⚠️ 제3자 |
 | **이름 붙이기** | 인물·물체마다 고유 이름을 주고 프롬프트에서 그 이름을 쓴다 | [DeepMind 프롬프트 안내](https://deepmind.google/models/gemini-image/prompt-guide/) |
 | **고정 블록 + 바뀌는 블록** | 화풍·정체 블록은 글자 하나 바꾸지 않고, 장면 블록만 바꾼다. skill에 넣으면 저절로 지켜진다 | [laozhang](https://blog.laozhang.ai/en/posts/nano-banana-pro-face-consistency-guide) ⚠️ |
 | **한 번에 한 가지만 고치기** | "나머지는 그대로, X만 바꿔라" | [Google Cloud 안내](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) |
@@ -225,7 +225,7 @@
 - **화풍 흔들림**: 한 채팅이 길어지면 앞선 그림들이 맥락으로 섞인다(판단). **카드 묶음(영웅 1명 × 화풍 1개)마다 새 채팅**을 연다. 모델이 **사실풍으로 끌려가는** 경향도 보고되었다 ([minimaxir 2025-12-22](https://minimaxir.com/2025/12/nano-banana-pro/)). 그래서 "flat, no cast shadows, no photographic lighting"을 늘 넣는다.
 - **참고를 무시함**: 참고 그림을 17장까지 넣어도 원하는 모습이 안 나온 사례가 있다 ([minimaxir](https://minimaxir.com/2025/12/nano-banana-pro/)). 참고는 많이 넣는 것보다 잘 고르는 것이 중요하다.
 - **글자 흔적**: 작은 글자와 철자가 틀린다고 Google도 인정한다 ([요령 7가지](https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/)). 우리 그림은 **글자 금지**인데도 부적·경문·깃발에 가짜 한자나 범자가 끼기 쉽다(판단). 브리프 규칙(획은 가상, 실제 부적 문자 금지)을 프롬프트에 명시한다.
-- **얼굴·인물**: 편집을 거듭하면 인물 일관성이 흔들린다 ([요령 7가지](https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/)). 한 벤치마크는 세 장면 인물 일관성에서 Nano Banana Pro에 5점 만점에 3.89점을 주었다 ⚠️ (img.ly, 검색 요약만). 신령은 **얼굴 없이** 그리는 것이 우리 규칙이라, 이 규칙이 오히려 실패를 줄인다.
+- **얼굴·인물**: 편집을 거듭하면 인물 일관성이 흔들린다 ([요령 7가지](https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/)). 한 벤치마크는 세 장면 인물 일관성에서 Nano Banana Pro에 5점 만점에 3.89점을 주었다 ⚠️ ([img.ly](https://img.ly/ai-benchmarks/findings/consistency.md), 검색 요약만). 신령은 **얼굴 없이** 그리는 것이 우리 규칙이라, 이 규칙이 오히려 실패를 줄인다.
 - **한국 문화 고증**:
   - 생성 모델은 한복을 중국·일본 옷과 섞고, 배경 건축도 중국풍으로 그리는 경향이 보고되었다 ⚠️ ([CuRe, arXiv 2506.08071](https://arxiv.org/pdf/2506.08071); [AAAI IASEAI 문화 편향 평가](https://ojs.aaai.org/index.php/IASEAI/article/view/43063), 검색 요약만).
   - Adobe 생성 AI는 "한복"을 검색하면 일본풍 옷을 보여 줘 항의를 받았다 ⚠️ ([아시아경제 2025-09-04](https://www.asiae.co.kr/en/article/2025090410535234830), 검색 요약만).
