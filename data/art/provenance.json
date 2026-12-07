@@ -1,0 +1,5 @@
+{
+  "about": "게임에 들어가는 래스터 그림(web/src · web/slice 안의 .png/.jpg/.jpeg/.webp/.gif)의 출처 장부. 출시 픽셀은 사람이 그린다(docs/14-graphics-pipeline-research.md §6.3 P1). 그림 파일을 넣으면 여기에 한 줄씩 적어야 npm test 의 AI 시안 격리 시험을 통과한다.",
+  "fields": { "path": "레포 기준 경로", "author": "그린 사람 또는 스튜디오(계약 이름)", "source": "원본 레이어 파일·납품 위치", "date": "납품일", "license": "사용권(웹 빌드 포함)" },
+  "files": []
+}

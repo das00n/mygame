@@ -1,0 +1,76 @@
+{
+  "about": "단계 0 화풍 실험실(docs/14-graphics-pipeline-research.md §6.1). 코드 스케치 + 삽화 지시서를 이미지 모델로 여러 화풍으로 렌더한 내부 검토용 AI 시안. 결과는 docs/design/ai-lab/ 에 「AI 시안 · 출시 금지」 표시를 박아 둔다 — 게임 빌드·상점 자료에 쓰지 않는다(tests/ai-lab.test.ts).",
+  "variants": 2,
+  "models": [
+    { "role": "flash", "prefer": ["gemini-3.1-flash-image", "gemini-2.5-flash-image"] },
+    { "role": "pro", "prefer": ["gemini-3-pro-image"] }
+  ],
+  "styles": [
+    {
+      "id": "minhwa",
+      "name": "민화·무신도 평면 채색 (밤)",
+      "prompt": "Korean folk painting (minhwa) and shaman-ritual painting idiom, but solemn and nocturnal: flat opaque mineral pigments on aged hanji paper, fine dark ink outlines of even weight, frontal hieratic figures with small rosy cheek dots, decorative stylised clouds, waves and rocks drawn as patterns, muted obangsaek (red, blue, yellow, white, black) used sparingly on cloth bands and flags only, no cast shadows, no gradients, visible paper fibre and slight pigment wear, deep indigo night palette, mournful mood."
+    },
+    {
+      "id": "ink",
+      "name": "굵은 먹선 (한국 붓)",
+      "prompt": "Korean ink-brush graphic illustration: bold dry-brush black ink strokes with visible bristle texture, entry and exit marks of the brush, ink-wash greys, hatching in shadow areas, aged hanji paper, a single accent of deep cinnabar red, folk-horror atmosphere that is restrained and mournful, never gory. Distinctly Korean brushwork, not Japanese ukiyo-e and not Western gothic woodcut."
+    },
+    {
+      "id": "shadow",
+      "name": "색 그림자극 (만석중놀이)",
+      "prompt": "Korean coloured shadow-puppet theatre (manseokjung-nori): figures are cut-paper and leather silhouette puppets with visible joints and control rods, pressed against a glowing hanji screen backlit by a warm oil lamp; colour comes only from translucent coloured paper inlays in the cut-outs; far layers softly blurred; warm amber light with deep shadow at the edges; ritual and mournful."
+    },
+    {
+      "id": "paper",
+      "name": "넋전·종이 공예 디오라마",
+      "prompt": "Handmade Korean ritual papercraft miniature: figures and props cut and folded from hanji paper (like neokjeon soul-paper figures and jihwa paper flowers), visible paper thickness, torn fibre edges and creases, standing in a small diorama photographed with real soft shadows, warm lamp light from the left and cool moonlight from the right, dark and solemn palette, not cute, not toy-like."
+    },
+    {
+      "id": "damchae",
+      "name": "수묵 담채",
+      "prompt": "Traditional Korean sumuk-damchae painting: expressive ink brushwork with light transparent colour washes, wet-on-wet bleeding on hanji, generous empty space, misty and quiet atmosphere, painterly and hand-made, figures readable as clear silhouettes."
+    },
+    {
+      "id": "cardrule",
+      "name": "카드 규칙 (갈색 먹선 + 담채 + 강조색 하나)",
+      "prompt": "Hand-painted card illustration on warm hanji paper (#efe5ca): brownish ink brush linework (#2b2219) of nearly even weight with dry-brush ends, two light washes (#ddd0b0 and #b9a983), and exactly one strong accent colour covering at most a quarter of the image; flat frontal or profile figures like Korean shaman paintings and kkokdu wooden funeral figures, depth by layered flat planes; silhouette reads first; painterly texture, clearly drawn by hand."
+    }
+  ],
+  "common": "Repaint the attached rough sketch as a finished illustration in the style described. Keep the sketch's composition: positions, poses, facing directions, scale and framing of every figure and object. Do not keep the sketch's flat vector look; redraw everything by hand in the style. Heroes face right. Ghosts are grieving souls drawn as hanji paper cut-out figures (neokjeon) with hollow eyes, pitiable rather than demonic.",
+  "avoid": "No text, letters, numbers, signatures or watermarks. No frame or border. No blood, wounds or gore. Do not depict the faces of real deities or copy real shaman deity paintings (spirits appear only as light, empty space or garment silhouettes). No Japanese or Chinese ritual iconography.",
+  "targets": [
+    { "id": "c-close", "card": "manshin.buchae_makgi", "aspect": "16:9" },
+    { "id": "c-medium", "card": "manshin.gongsu", "aspect": "16:9" },
+    { "id": "c-wide", "card": "seungnyeo.gori_sori", "aspect": "16:9" },
+    { "id": "c-insert", "card": "manshin.yeoldu_bangul", "aspect": "16:9" },
+    { "id": "c-emblem", "card": "common.curse_wonmang", "aspect": "16:9" },
+    { "id": "c-duo", "card": "duo.gildakkeum_yeombul", "aspect": "16:9" },
+    {
+      "id": "hero-manshin",
+      "crop": { "src": "docs/design/slice/boss-1920x1080.png", "box": [290, 280, 530, 556] },
+      "aspect": "3:4",
+      "brief": {
+        "subject": "만신(무당) 한 사람의 전신 — 캐릭터 설정화",
+        "action": "오른쪽을 보고 서서 오른손에 오방색 띠 부채를 펴 들고 왼손에 방울 다발을 든다",
+        "composition": "전신, 발끝까지, 화면 가운데, 단색 한지 바탕(배경 없음)",
+        "costume": "쪽진 머리에 붉은 띠, 넓은 소매의 붉은 무복(홍철릭)과 푸른 치마",
+        "props": "무선(부채) — 오방색 띠만, 신령 그림 없음 · 방울 — 놋쇠 방울 다발",
+        "mood": "차분하고 처연한 의례의 얼굴, 볼의 붉은 점"
+      }
+    },
+    {
+      "id": "boss-baetsagong",
+      "crop": { "src": "docs/design/slice/boss-1920x1080.png", "box": [1160, 170, 1600, 556] },
+      "aspect": "3:4",
+      "brief": {
+        "subject": "삯 못 받은 뱃사공 — 1막 보스 원귀",
+        "action": "밤 나루의 나룻배 위에 서서 긴 노를 치켜들고, 다른 손은 빈 손바닥을 내밀어 뱃삯을 청한다",
+        "composition": "배와 인물 전신, 인물이 화면 높이의 3/4",
+        "costume": "삿갓과 짚 도롱이, 얼굴은 삿갓 그늘 속 — 빈 눈빛만",
+        "props": "긴 노, 작은 나룻배, 물 위의 달빛",
+        "mood": "무섭지만 풀어 줄 넋 — 처연함, 악마나 괴물이 아니다"
+      }
+    }
+  ]
+}
