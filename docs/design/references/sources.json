@@ -372,6 +372,58 @@
    ]
   },
   {
+   "id": "GUT-06-07",
+   "path": "docs/design/references/traditional/GUT-06-07.jpg",
+   "title": "기산풍속화첩 「기일상례(朞日喪禮)」 — 제상 앞의 상주들",
+   "title_en": "Album of genre paintings by Kisan — Mourners before the offering table (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 7, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-08",
+   "path": "docs/design/references/traditional/GUT-06-08.jpg",
+   "title": "기산풍속화첩 「무녀신축(巫女神祝)」 — 무당굿",
+   "title_en": "Album of genre paintings by Kisan — Shaman performing a rite (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 8, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
    "id": "GUT-06-10",
    "path": "docs/design/references/traditional/GUT-06-10.jpg",
    "title": "기산풍속화첩 「조관행상(朝官行喪)」 — 상여 행렬",
@@ -382,6 +434,84 @@
    "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
    "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
    "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 10, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-12",
+   "path": "docs/design/references/traditional/GUT-06-12.jpg",
+   "title": "기산풍속화첩 「창우보색(倡優步索)」 — 줄타기",
+   "title_en": "Album of genre paintings by Kisan — Tightrope walker (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 12, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-13",
+   "path": "docs/design/references/traditional/GUT-06-13.jpg",
+   "title": "기산풍속화첩 「가객창장(歌客唱場)」 — 소리판",
+   "title_en": "Album of genre paintings by Kisan — Singer and drummer (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 13, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-22",
+   "path": "docs/design/references/traditional/GUT-06-22.jpg",
+   "title": "기산풍속화첩 「풍류검무(風流劍舞)」 — 칼춤",
+   "title_en": "Album of genre paintings by Kisan — Sword dance with musicians (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 22, 공공누리 제1유형, www.emuseum.go.kr",
    "original_px": [
     3000,
     2251

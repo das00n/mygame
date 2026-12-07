@@ -64,7 +64,7 @@
    ],
    "description": "위에 여래들이 줄지어 서고, 가운데 재단 아래로 아귀·망자·생전 장면 군상이 화면을 빽빽이 메운 대형 감로탱. 녹색 장황",
    "notes": "해원 의례·군상·원귀 무리의 정본 참고. 내려받기는 §0.3 방법",
-   "shortlist_rank": 2,
+   "shortlist_rank": 4,
    "shortlist_reason": "감로탱 정본. 아귀·망자 군상과 여래의 구원이 한 화면 — 원귀 무리·해원 장면의 구도와 밀도"
   },
   {
@@ -240,7 +240,7 @@
    ],
    "description": "해·달 원반과 휘장 아래 화관을 쓰고 홍·녹 겹옷을 입은 여신이 정면으로 앉고, 왼쪽에 작은 시녀. 테두리에 주황 문양 띠",
    "notes": "망자를 저승으로 인도하는 바리공주 = 만신·진오귀굿 세계관과 직결. 얼굴·도상은 베끼지 않는다",
-   "shortlist_rank": 1,
+   "shortlist_rank": 3,
    "shortlist_reason": "저승 인도 여신 바리공주 — 만신·진오귀굿 세계와 주제·화풍이 동시에 맞는다. 평면 채색·정면성·테두리 문양"
   },
   {
@@ -300,7 +300,7 @@
    ],
    "description": "붉은 옷의 흰 수염 산신이 소나무 아래 앉고 얼룩무늬 범이 몸을 감싼다. 굵은 윤곽과 거친 붓, 바랜 면 바탕",
    "notes": "민화·무신도 평면 채색(minhwa)에 가장 가까운 결",
-   "shortlist_rank": 4,
+   "shortlist_rank": 6,
    "shortlist_reason": "굵은 윤곽·거친 붓·바랜 면 바탕 — '손으로 만든 결'이 가장 강한 무신도"
   },
   {
@@ -587,7 +587,7 @@
    ],
    "description": "격자 털무늬의 익살스러운 범이 소나무 아래 웅크리고 까치가 내려다보는 전형적 까치호랑이. 흰 바탕·노랑 테두리",
    "notes": "과장된 눈·무늬 = 짐승형 원귀 형태 문법",
-   "shortlist_rank": 5,
+   "shortlist_rank": 7,
    "shortlist_reason": "까치호랑이 — 과장된 눈과 격자 무늬. 짐승형 원귀의 형태 문법과 민화 평면색"
   },
   {
@@ -675,7 +675,7 @@
    ],
    "description": "'感慕如在圖' 현판 아래 사당 건물과 위패 자리, 제기·꽃병을 정면 대칭으로 그리고 둘레를 색 문양 띠로 감쌌다",
    "notes": "제사 대신 걸던 '사당 그림' — 추모·애도의 직접 도상. 테두리는 카드 프레임 참고",
-   "shortlist_rank": 6,
+   "shortlist_rank": 8,
    "shortlist_reason": "감모여재도 — 추모의 직접 도상. 문양 띠 테두리는 카드·UI 프레임"
   },
   {
@@ -960,7 +960,7 @@
    ],
    "description": "쌍상투를 튼 동자가 두 손으로 무언가를 받쳐 든 채색 목조상. 녹·주홍 옷, 닳은 칠, 검은 배경 사진",
    "notes": "꼭두가 아닌 사찰(명부전 계열) 동자상이지만 2~4등신 채색 목인이라 꼭두 컷아웃의 비례·칠 참고(판단)",
-   "shortlist_rank": 10,
+   "shortlist_rank": 12,
    "shortlist_reason": "채색 목조 동자 — 2~4등신 목인의 비례·닳은 칠 → 꼭두 컷아웃"
   },
   {
@@ -1224,6 +1224,190 @@
    "shortlist_rank": null
   },
   {
+   "id": "GUT-06-08",
+   "title_ko": "기산풍속화첩 「무녀신축(巫女神祝)」 — 무당굿",
+   "title_en": "Album of genre paintings by Kisan — Shaman performing a rite (album plate)",
+   "category": "굿·풍속화",
+   "period": "19세기 말~20세기 초",
+   "medium": "비단에 채색, 31.5×39cm, 도판 63장",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_basis": "e뮤지엄 작품 페이지에 '제 1유형 : 출처표시' 표시 확인",
+   "license_terms_url": "https://www.kogl.or.kr/info/licenseType1.do",
+   "status": "ok",
+   "item_page_url": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "image_url": null,
+   "image_kind": "e뮤지엄 세션 토큰(/IMG/...) — 고정 URL 없음",
+   "image_check": "브라우저로 도판 8 3000×2251 JPEG 내려받기 성공, 그림 확인(2026-12-07). 사본은 그림 부분만 잘랐다",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 8, 공공누리 제1유형, www.emuseum.go.kr",
+   "use_for": [
+    "hero costume",
+    "card illustration",
+    "mood",
+    "UI pattern"
+   ],
+   "stylelab": [
+    "damchae"
+   ],
+   "description": "푸른 쾌자에 노란 끈 머리띠를 한 무당이 부채와 오색 천을 들고 춤춘다. 여인들이 장구 둘과 제금을 치고, 앞에는 잔을 올린 굿상 · 떡 소쿠리 · 작은 깃발 · 짚으로 만든 말 · 작은 칼이 놓였다. 구경하는 여인과 아이들",
+   "notes": "굿판의 직접 원전 — 만신의 차림과 무구, 잽이의 자리, 굿상 차림이 한 장에 있다. 조사에서 자유 라이선스로 못 찾던 기산의 무당굿 장면",
+   "shortlist_rank": 1,
+   "plate": 8,
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ],
+   "shortlist_reason": "굿판 그 자체 — 만신 · 잽이 · 굿상이 한 화면. 「선 + 담채」 화풍의 기준이자 영웅 복식의 원전"
+  },
+  {
+   "id": "GUT-06-07",
+   "title_ko": "기산풍속화첩 「기일상례(朞日喪禮)」 — 제상 앞의 상주들",
+   "title_en": "Album of genre paintings by Kisan — Mourners before the offering table (album plate)",
+   "category": "굿·풍속화",
+   "period": "19세기 말~20세기 초",
+   "medium": "비단에 채색, 31.5×39cm, 도판 63장",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_basis": "e뮤지엄 작품 페이지에 '제 1유형 : 출처표시' 표시 확인",
+   "license_terms_url": "https://www.kogl.or.kr/info/licenseType1.do",
+   "status": "ok",
+   "item_page_url": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "image_url": null,
+   "image_kind": "e뮤지엄 세션 토큰(/IMG/...) — 고정 URL 없음",
+   "image_check": "브라우저로 도판 7 3000×2251 JPEG 내려받기 성공, 그림 확인(2026-12-07). 사본은 그림 부분만 잘랐다",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 7, 공공누리 제1유형, www.emuseum.go.kr",
+   "use_for": [
+    "card illustration",
+    "hero costume",
+    "mood",
+    "colour palette"
+   ],
+   "stylelab": [
+    "damchae"
+   ],
+   "description": "누런 삼베 상복에 굴건을 쓴 상주들이 병풍을 두른 제상 앞에 모였다. 상 위에 촛대와 층층이 괸 제물, 병풍 안에 빈 의자(교의), 붉은 향상",
+   "notes": "애도 장면의 원전 — 상복 · 제상 · 교의 · 병풍. 노란 삼베색 한 가지로 무리를 묶는 배색",
+   "shortlist_rank": null,
+   "plate": 7,
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ],
+   "shortlist_reason": null
+  },
+  {
+   "id": "GUT-06-22",
+   "title_ko": "기산풍속화첩 「풍류검무(風流劍舞)」 — 칼춤",
+   "title_en": "Album of genre paintings by Kisan — Sword dance with musicians (album plate)",
+   "category": "굿·풍속화",
+   "period": "19세기 말~20세기 초",
+   "medium": "비단에 채색, 31.5×39cm, 도판 63장",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_basis": "e뮤지엄 작품 페이지에 '제 1유형 : 출처표시' 표시 확인",
+   "license_terms_url": "https://www.kogl.or.kr/info/licenseType1.do",
+   "status": "ok",
+   "item_page_url": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "image_url": null,
+   "image_kind": "e뮤지엄 세션 토큰(/IMG/...) — 고정 URL 없음",
+   "image_check": "브라우저로 도판 22 3000×2251 JPEG 내려받기 성공, 그림 확인(2026-12-07). 사본은 그림 부분만 잘랐다",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 22, 공공누리 제1유형, www.emuseum.go.kr",
+   "use_for": [
+    "hero costume",
+    "card illustration"
+   ],
+   "stylelab": [
+    "damchae"
+   ],
+   "description": "전립을 쓴 두 무희가 짧은 칼을 양손에 들고 마주 돌며 춤춘다. 둘레에 북 · 장구 · 피리 · 해금을 잡은 악사와 구경꾼",
+   "notes": "작두박수 · 탈꾼의 칼춤 동작과 휘도는 옷자락. 악사가 둘러앉은 둥근 판",
+   "shortlist_rank": null,
+   "plate": 22,
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ],
+   "shortlist_reason": null
+  },
+  {
+   "id": "GUT-06-12",
+   "title_ko": "기산풍속화첩 「창우보색(倡優步索)」 — 줄타기",
+   "title_en": "Album of genre paintings by Kisan — Tightrope walker (album plate)",
+   "category": "굿·풍속화",
+   "period": "19세기 말~20세기 초",
+   "medium": "비단에 채색, 31.5×39cm, 도판 63장",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_basis": "e뮤지엄 작품 페이지에 '제 1유형 : 출처표시' 표시 확인",
+   "license_terms_url": "https://www.kogl.or.kr/info/licenseType1.do",
+   "status": "ok",
+   "item_page_url": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "image_url": null,
+   "image_kind": "e뮤지엄 세션 토큰(/IMG/...) — 고정 URL 없음",
+   "image_check": "브라우저로 도판 12 3000×2251 JPEG 내려받기 성공, 그림 확인(2026-12-07). 사본은 그림 부분만 잘랐다",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 12, 공공누리 제1유형, www.emuseum.go.kr",
+   "use_for": [
+    "card illustration",
+    "hero costume"
+   ],
+   "stylelab": [
+    "damchae"
+   ],
+   "description": "세 갈래 장대 사이에 맨 줄 위에서 부채를 든 광대가 소매를 날리며 걷는다. 아래에는 악사와 재담꾼, 둘러앉은 구경꾼",
+   "notes": "탈꾼 영웅의 놀이판. 공중의 인물과 아래 무리를 빈 바탕에 띄우는 구도",
+   "shortlist_rank": null,
+   "plate": 12,
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ],
+   "shortlist_reason": null
+  },
+  {
+   "id": "GUT-06-13",
+   "title_ko": "기산풍속화첩 「가객창장(歌客唱場)」 — 소리판",
+   "title_en": "Album of genre paintings by Kisan — Singer and drummer (album plate)",
+   "category": "굿·풍속화",
+   "period": "19세기 말~20세기 초",
+   "medium": "비단에 채색, 31.5×39cm, 도판 63장",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_basis": "e뮤지엄 작품 페이지에 '제 1유형 : 출처표시' 표시 확인",
+   "license_terms_url": "https://www.kogl.or.kr/info/licenseType1.do",
+   "status": "ok",
+   "item_page_url": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "image_url": null,
+   "image_kind": "e뮤지엄 세션 토큰(/IMG/...) — 고정 URL 없음",
+   "image_check": "브라우저로 도판 13 3000×2251 JPEG 내려받기 성공, 그림 확인(2026-12-07). 사본은 그림 부분만 잘랐다",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 13, 공공누리 제1유형, www.emuseum.go.kr",
+   "use_for": [
+    "card illustration",
+    "hero costume"
+   ],
+   "stylelab": [
+    "damchae"
+   ],
+   "description": "가운데 선 소리꾼이 부채를 들고 소리하고, 앞에 앉은 고수가 북을 친다. 갓 쓴 사람들이 둥글게 둘러앉아 듣는다",
+   "notes": "잽이 영웅과 받는소리의 장면. 한 사람을 가운데 세우고 무리를 둥글게 두르는 배치",
+   "shortlist_rank": null,
+   "plate": 13,
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ],
+   "shortlist_reason": null
+  },
+  {
    "id": "GUT-06-10",
    "title_ko": "기산풍속화첩 「조관행상(朝官行喪)」 — 상여 행렬",
    "title_en": "Album of genre paintings by Kisan — Official's funeral procession (album plate)",
@@ -1251,7 +1435,7 @@
    ],
    "description": "벼슬아치의 상여 행렬. 맨 앞에서 눈이 넷인 방상시 탈을 쓴 두 사람이 칼을 들고 길을 열고, 붉은 명정과 작은 가마, 푸른 휘장을 두른 상여가 뒤따른다. 가는 먹선에 맑은 담채, 빈 비단 바탕",
    "notes": "장례 행렬의 직접 원전 — 방상시 · 명정 · 상여 · 상두꾼의 차림과 순서. 「선 + 담채」 화풍의 가장 좋은 기준",
-   "shortlist_rank": null,
+   "shortlist_rank": 2,
    "plate": 10,
    "crop": [
     0.185,
@@ -1259,7 +1443,7 @@
     0.84,
     0.83
    ],
-   "shortlist_reason": null
+   "shortlist_reason": "장례 행렬 그 자체 — 방상시 · 명정 · 상여. 저승길을 여는 장면의 원전"
   },
   {
    "id": "GUT-06-02",
@@ -1634,7 +1818,7 @@
    ],
    "description": "눈을 부릅뜬 왕이 책상 뒤에 앉고 판관이 곁에 서며, 아래에서는 옥졸이 죄인을 끓는 솥에 넣는 고려 시왕도. 짙은 갈색 비단에 붉은 불꽃",
    "notes": "게임 안에서 재판정·판관 구도는 쓰지 않는다(11-card-art §4.3 jeoseung_pangyeol). 아래쪽 지옥 장면의 불꽃·색만 참고",
-   "shortlist_rank": 7,
+   "shortlist_rank": 9,
    "shortlist_reason": "고려 시왕도의 지옥 장면 색(어두운 비단 + 붉은 불꽃). 재판 구도는 빼고 색과 불꽃만"
   },
   {
@@ -1665,7 +1849,7 @@
    ],
    "description": "흰 말 앞에 붉은 갑옷·녹색 띠의 사자가 깃 달린 창을 메고 선다. 적갈색 바탕, 위쪽 붉은 깃발 장식",
    "notes": "차사 영웅 정본(군졸 차림 사자, 말). 짝: UW-03. 얼굴은 베끼지 않는다",
-   "shortlist_rank": 3,
+   "shortlist_rank": 5,
    "shortlist_reason": "차사 영웅 정본(군졸 차림 사자 + 말). 적갈색 바탕은 '적갈색 벙거지' 브리프와 맞는다. 짝 UW-03도 함께"
   },
   {
@@ -1922,7 +2106,7 @@
    ],
    "description": "절벽 아래 강에 작은 배 한 척, 희미한 달과 비스듬한 새 떼. 진한 먹 바위와 텅 빈 수면의 대비",
    "notes": "밤 강·나룻배 = 저승길 강 건너기 배경",
-   "shortlist_rank": 11,
+   "shortlist_rank": 13,
    "shortlist_reason": "달밤 강 위 나룻배 — 저승 강 건너기 밤 배경"
   },
   {
@@ -2008,7 +2192,7 @@
    ],
    "description": "어둑한 갈색 비단 위로 눈 덮인 봉우리가 넓은 빈 물을 감싸고, 왼쪽 아래 겨울나무 사이 집 몇 채, 물 위에 작은 배 한 척. 왼쪽 위 「萬曆甲申」 관지",
    "notes": "차갑고 고요한 저승 초입 배경 톤. 넓은 여백 = UI를 얹을 자리",
-   "shortlist_rank": 12,
+   "shortlist_rank": 14,
    "shortlist_reason": "어둑한 비단의 설경과 넓은 빈 물 — 저승 초입의 차갑고 고요한 배경 톤, 여백에 UI를 얹기 좋다"
   },
   {
@@ -2203,7 +2387,7 @@
    ],
    "description": "흰 종이를 오려 머리·팔·길게 늘어진 옷자락을 만든 넋전 여러 장을 끈으로 엮은 것. 연보라 배경 사진",
    "notes": "원귀·넋 형상과 '종이 공예(paper)' 갈래의 정본",
-   "shortlist_rank": 9,
+   "shortlist_rank": 11,
    "shortlist_reason": "넋전 — 종이 넋 형상. '종이 공예' 갈래와 원귀 실루엣"
   },
   {
@@ -2234,7 +2418,7 @@
    ],
    "description": "주홍 종이에 검은 먹으로 찍은, 휘날리는 띠를 두르고 무기를 든 귀신(신장) 판화. 붉은 인장 둘",
    "notes": "부적 종이색 + 굵은 판각선 — 원귀 카드·저주 상태 아이콘에 바로 쓰이는 결. 실제 부적 문자는 쓰지 않는다",
-   "shortlist_rank": 8,
+   "shortlist_rank": 10,
    "shortlist_reason": "주홍 종이에 먹 판화 귀신 — 부적 같은 원귀 카드의 결"
   },
   {
@@ -2294,7 +2478,7 @@
    ],
    "description": "누런 무명을 겹친 조끼형 갑옷과 두건형 투구에 범자·도교 부적 도장을 큼직하게 찍었다",
    "notes": "포수·차사의 '부적을 두른 천 갑옷'. 실제 부적 문자는 가상 획으로",
-   "shortlist_rank": 15,
+   "shortlist_rank": 17,
    "shortlist_reason": "부적 도장을 찍은 무명 갑옷 — 포수·차사 의상의 재질과 문양"
   },
   {
@@ -2407,7 +2591,7 @@
    ],
    "description": "쓰개치마·장옷을 덮어쓴 여인 무리, 전모 쓴 기녀, 연회 장면 등 네 면. 녹색 치마·주홍 고름의 절제된 담채",
    "notes": "2026년 새 수장품. 여성 영웅(만신) 일상복·쓰개 참고",
-   "shortlist_rank": 13,
+   "shortlist_rank": 15,
    "shortlist_reason": "19세기 여인 복식 군상의 절제된 담채 — 만신 일상복·쓰개"
   },
   {
@@ -2436,7 +2620,7 @@
    ],
    "description": "흰 수염의 승병장 사명대사가 검은 장삼에 붉은 가사를 걸치고 불자를 들고 의자에 앉은 진영",
    "notes": "승려 영웅(전투하는 스님) 복식·자세",
-   "shortlist_rank": 14,
+   "shortlist_rank": 16,
    "shortlist_reason": "사명대사 진영 — 승병장 승려 영웅의 복식·자세"
   },
   {
@@ -2629,76 +2813,86 @@
  "shortlist": [
   {
    "rank": 1,
+   "id": "GUT-06-08",
+   "reason": "굿판 그 자체 — 만신 · 잽이 · 굿상이 한 화면. 「선 + 담채」 화풍의 기준이자 영웅 복식의 원전"
+  },
+  {
+   "rank": 2,
+   "id": "GUT-06-10",
+   "reason": "장례 행렬 그 자체 — 방상시 · 명정 · 상여. 저승길을 여는 장면의 원전"
+  },
+  {
+   "rank": 3,
    "id": "MSD-01",
    "reason": "저승 인도 여신 바리공주 — 만신·진오귀굿 세계와 주제·화풍이 동시에 맞는다. 평면 채색·정면성·테두리 문양"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "id": "GAM-01",
    "reason": "감로탱 정본. 아귀·망자 군상과 여래의 구원이 한 화면 — 원귀 무리·해원 장면의 구도와 밀도"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "id": "UW-02",
    "reason": "차사 영웅 정본(군졸 차림 사자 + 말). 적갈색 바탕은 '적갈색 벙거지' 브리프와 맞는다. 짝 UW-03도 함께"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "id": "MSD-03",
    "reason": "굵은 윤곽·거친 붓·바랜 면 바탕 — '손으로 만든 결'이 가장 강한 무신도"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "id": "MIN-01",
    "reason": "까치호랑이 — 과장된 눈과 격자 무늬. 짐승형 원귀의 형태 문법과 민화 평면색"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "id": "MIN-04",
    "reason": "감모여재도 — 추모의 직접 도상. 문양 띠 테두리는 카드·UI 프레임"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "id": "UW-01",
    "reason": "고려 시왕도의 지옥 장면 색(어두운 비단 + 붉은 불꽃). 재판 구도는 빼고 색과 불꽃만"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "id": "OBJ-02",
    "reason": "주홍 종이에 먹 판화 귀신 — 부적 같은 원귀 카드의 결"
   },
   {
-   "rank": 9,
+   "rank": 11,
    "id": "OBJ-01",
    "reason": "넋전 — 종이 넋 형상. '종이 공예' 갈래와 원귀 실루엣"
   },
   {
-   "rank": 10,
+   "rank": 12,
    "id": "KKD-04",
    "reason": "채색 목조 동자 — 2~4등신 목인의 비례·닳은 칠 → 꼭두 컷아웃"
   },
   {
-   "rank": 11,
+   "rank": 13,
    "id": "SAN-01",
    "reason": "달밤 강 위 나룻배 — 저승 강 건너기 밤 배경"
   },
   {
-   "rank": 12,
+   "rank": 14,
    "id": "SAN-04",
    "reason": "어둑한 비단의 설경과 넓은 빈 물 — 저승 초입의 차갑고 고요한 배경 톤, 여백에 UI를 얹기 좋다"
   },
   {
-   "rank": 13,
+   "rank": 15,
    "id": "COS-01",
    "reason": "19세기 여인 복식 군상의 절제된 담채 — 만신 일상복·쓰개"
   },
   {
-   "rank": 14,
+   "rank": 16,
    "id": "COS-02",
    "reason": "사명대사 진영 — 승병장 승려 영웅의 복식·자세"
   },
   {
-   "rank": 15,
+   "rank": 17,
    "id": "OBJ-04",
    "reason": "부적 도장을 찍은 무명 갑옷 — 포수·차사 의상의 재질과 문양"
   }
