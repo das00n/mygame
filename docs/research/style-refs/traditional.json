@@ -1407,6 +1407,116 @@
    "shortlist_reason": null
   },
   {
+   "id": "GUT-06-27",
+   "title_ko": "기산풍속화첩 「범궁무악(梵宮舞樂)」 — 승려의 바라춤과 법고",
+   "title_en": "Album of genre paintings by Kisan — Monks dancing with cymbals and a great drum (album plate)",
+   "category": "굿·풍속화",
+   "period": "19세기 말~20세기 초",
+   "medium": "비단에 채색, 31.5×39cm, 도판 63장",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_basis": "e뮤지엄 작품 페이지에 '제 1유형 : 출처표시' 표시 확인",
+   "license_terms_url": "https://www.kogl.or.kr/info/licenseType1.do",
+   "status": "ok",
+   "item_page_url": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "image_url": null,
+   "image_kind": "e뮤지엄 세션 토큰(/IMG/...) — 고정 URL 없음",
+   "image_check": "브라우저로 도판 27 3000×2251 JPEG 내려받기 성공, 그림 확인(2026-12-07). 사본은 그림 부분만 잘랐다",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 27, 공공누리 제1유형, www.emuseum.go.kr",
+   "use_for": [
+    "hero costume",
+    "card illustration",
+    "mood"
+   ],
+   "stylelab": [
+    "damchae"
+   ],
+   "description": "누런 장삼의 승려가 바라를 들고 춤추고, 다른 승려는 받침대에 올린 큰 북을 친다. 호적을 부는 승려와 잿빛 장삼의 노승, 고깔 쓴 동자와 구경하는 아이들",
+   "notes": "승려 영웅의 직접 원전 — 장삼 · 바라 · 법고 · 고깔. 큰 북의 소용돌이 무늬와 휘날리는 소매",
+   "shortlist_rank": null,
+   "plate": 27,
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ],
+   "shortlist_reason": null
+  },
+  {
+   "id": "GUT-06-25",
+   "title_ko": "기산풍속화첩 「사당걸전(耶黨乞錢)」 — 놀이패와 모닥불",
+   "title_en": "Album of genre paintings by Kisan — Itinerant troupe collecting coins by a fire (album plate)",
+   "category": "굿·풍속화",
+   "period": "19세기 말~20세기 초",
+   "medium": "비단에 채색, 31.5×39cm, 도판 63장",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_basis": "e뮤지엄 작품 페이지에 '제 1유형 : 출처표시' 표시 확인",
+   "license_terms_url": "https://www.kogl.or.kr/info/licenseType1.do",
+   "status": "ok",
+   "item_page_url": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "image_url": null,
+   "image_kind": "e뮤지엄 세션 토큰(/IMG/...) — 고정 URL 없음",
+   "image_check": "브라우저로 도판 25 3000×2251 JPEG 내려받기 성공, 그림 확인(2026-12-07). 사본은 그림 부분만 잘랐다",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 25, 공공누리 제1유형, www.emuseum.go.kr",
+   "use_for": [
+    "card illustration",
+    "hero costume",
+    "mood"
+   ],
+   "stylelab": [
+    "damchae"
+   ],
+   "description": "갓 쓴 구경꾼들이 둘러선 가운데 치마를 잡고 춤추는 여인들과 소고 치는 사내들. 앞쪽에 붉은 모닥불과 땔나무, 깔개에 앉은 여인들",
+   "notes": "탈꾼 · 잽이의 놀이판 구성. 빈 바탕에 불을 붉은 담채와 옅은 먹 연기로 그리는 법",
+   "shortlist_rank": null,
+   "plate": 25,
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ],
+   "shortlist_reason": null
+  },
+  {
+   "id": "GUT-06-30",
+   "title_ko": "기산풍속화첩 단오 그네와 소나무",
+   "title_en": "Album of genre paintings by Kisan — Swinging under pine trees at Dano (album plate)",
+   "category": "굿·풍속화",
+   "period": "19세기 말~20세기 초",
+   "medium": "비단에 채색, 31.5×39cm, 도판 63장",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_basis": "e뮤지엄 작품 페이지에 '제 1유형 : 출처표시' 표시 확인",
+   "license_terms_url": "https://www.kogl.or.kr/info/licenseType1.do",
+   "status": "ok",
+   "item_page_url": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "image_url": null,
+   "image_kind": "e뮤지엄 세션 토큰(/IMG/...) — 고정 URL 없음",
+   "image_check": "브라우저로 도판 30 3000×2251 JPEG 내려받기 성공, 그림 확인(2026-12-07). 사본은 그림 부분만 잘랐다",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 30, 공공누리 제1유형, www.emuseum.go.kr",
+   "use_for": [
+    "background",
+    "colour palette"
+   ],
+   "stylelab": [
+    "damchae"
+   ],
+   "description": "굽은 소나무 두 그루에 맨 그네를 타는 여인과 둘러선 사람들. 소나무는 갈색 줄기에 녹색 솔잎, 땅은 옅은 푸른 물감으로 번지게 칠했다",
+   "notes": "이 화풍으로 나무 · 땅을 그리는 법 — 배경을 인물과 같은 선 + 담채로 맞출 때의 기준",
+   "shortlist_rank": null,
+   "plate": 30,
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ],
+   "shortlist_reason": null
+  },
+  {
    "id": "GUT-07",
    "title_ko": "김준근필 풍속도 (구 10549)",
    "title_en": "Genre painting by Kim Jun-geun (Gu 10549)",

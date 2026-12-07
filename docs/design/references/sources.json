@@ -398,6 +398,84 @@
    ]
   },
   {
+   "id": "GUT-06-25",
+   "path": "docs/design/references/traditional/GUT-06-25.jpg",
+   "title": "기산풍속화첩 「사당걸전(耶黨乞錢)」 — 놀이패와 모닥불",
+   "title_en": "Album of genre paintings by Kisan — Itinerant troupe collecting coins by a fire (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 25, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-27",
+   "path": "docs/design/references/traditional/GUT-06-27.jpg",
+   "title": "기산풍속화첩 「범궁무악(梵宮舞樂)」 — 승려의 바라춤과 법고",
+   "title_en": "Album of genre paintings by Kisan — Monks dancing with cymbals and a great drum (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 27, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
+   "id": "GUT-06-30",
+   "path": "docs/design/references/traditional/GUT-06-30.jpg",
+   "title": "기산풍속화첩 단오 그네와 소나무",
+   "title_en": "Album of genre paintings by Kisan — Swinging under pine trees at Dano (album plate)",
+   "holder": "국립중앙박물관 (e뮤지엄)",
+   "license": "KOGL Type 1",
+   "license_terms": "https://www.kogl.or.kr/info/licenseType1.do",
+   "verified": "2026-12-07 · e뮤지엄 작품 페이지 '제 1유형 : 출처표시'",
+   "source": "https://www.emuseum.go.kr/detail?relicId=PS0100100102400369400000",
+   "attribution": "국립중앙박물관 「기산풍속화첩」(건희 3694) 도판 30, 공공누리 제1유형, www.emuseum.go.kr",
+   "original_px": [
+    3000,
+    2251
+   ],
+   "copy_px": [
+    1600,
+    1282
+   ],
+   "crop": [
+    0.185,
+    0.13,
+    0.84,
+    0.83
+   ]
+  },
+  {
    "id": "GUT-07",
    "path": "docs/design/references/traditional/GUT-07.jpg",
    "title": "김준근필 풍속도 (구 10549)",
