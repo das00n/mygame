@@ -38,7 +38,7 @@ API = 'https://generativelanguage.googleapis.com/v1beta'
 FONT = '/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc'
 MARK = 'AI 시안 · 출시 금지'
 # 장당 예상 비용(USD) — docs/14-graphics-pipeline-research.md 의 공식 가격 인용값. 실제 청구는 Google 콘솔에서 본다.
-COST = {'flash': 0.039, 'pro': 0.134}
+COST = {'flash': 0.045, 'pro': 0.134}
 
 ctx = ssl.create_default_context(cafile=os.environ.get('SSL_CERT_FILE') or '/root/.ccr/ca-bundle.crt')
 lock = threading.Lock()
