@@ -1,7 +1,7 @@
 """단계 0 화풍 실험실 — Gemini 이미지 모델로 입력 스케치를 화풍별로 렌더한다(내부 검토용 AI 시안).
 
-키는 이 스크립트가 다루지 않는다. 환경의 네트워크 비밀(호스트 generativelanguage.googleapis.com,
-헤더 x-goog-api-key)이 프록시에서 요청에 붙는다.
+키: 환경의 네트워크 비밀(호스트 generativelanguage.googleapis.com,
+헤더 x-goog-api-key)이 프록시에서 요청에 붙는다. 대안으로 환경 변수 GEMINI_API_KEY 가 있으면 그 값을 헤더로 보낸다.
 
 실행 (먼저 node --import tsx tools/art/stylelab/prepare.mjs 로 입력 스케치를 만든다):
   python3 tools/art/stylelab/generate.py --models          # 쓸 수 있는 이미지 모델과 고를 모델만 본다(생성 없음)
@@ -47,7 +47,10 @@ lock = threading.Lock()
 def call(method, path, body=None, tries=5):
     data = json.dumps(body).encode() if body is not None else None
     for i in range(tries):
-        req = urllib.request.Request(API + path, data=data, method=method, headers={'Content-Type': 'application/json'})
+        headers = {'Content-Type': 'application/json'}
+        if os.environ.get('GEMINI_API_KEY'):  # 대안 경로: 네트워크 비밀 대신 환경 변수로 넣은 경우
+            headers['x-goog-api-key'] = os.environ['GEMINI_API_KEY']
+        req = urllib.request.Request(API + path, data=data, method=method, headers=headers)
         try:
             with urllib.request.urlopen(req, context=ctx, timeout=180) as r:
                 return json.loads(r.read())
