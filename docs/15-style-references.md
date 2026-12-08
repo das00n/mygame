@@ -2,7 +2,7 @@
 
 > 작성 2026-12-07 · 상태: **레퍼런스 수집 완료 — 디자이너가 묶음 · 낱장을 고르기를 기다린다**
 > 계기: 코드 시안 10종이 모두 물렸고(「손으로 만든 결이 없다」), Google AI Studio API 경로는 선불 크레딧 문제로 접었다. 디자이너 결정: **Gemini 구독(앱)과 Claude로 풀되, 화풍을 그리지 말고 레퍼런스부터 찾는다.**
-> 관계: [전통 원전 목록](research/style-refs/traditional.md)(93항목 · 라이선스 근거) · [동시대 작품 목록](research/style-refs/contemporary.md)(7방향 36편, 링크) · [Gemini 앱 작업 흐름](research/style-refs/gemini-workflow.md) · [화풍 연구](13-style-study.md) · [그래픽 제작 경로 조사](14-graphics-pipeline-research.md)
+> 관계: [전통 원전 목록](research/style-refs/traditional.md)(93항목 · 라이선스 근거) · [동시대 작품 목록](research/style-refs/contemporary.md)(7방향 36편, 링크) · [동시대 그림 주소 목록](research/style-refs/contemporary-images.json)(작품마다 2장) · [Gemini 앱 작업 흐름](research/style-refs/gemini-workflow.md) · [화풍 연구](13-style-study.md) · [그래픽 제작 경로 조사](14-graphics-pipeline-research.md)
 > 그림으로 보는 판: **레퍼런스 보드** <https://claude.ai/artifact/Qn1Py92oBSiisWVfRaDQhU> (비공개 링크 — 그림을 크게 열어 보고 낙관(擇)으로 고른다)
 
 ---
@@ -12,7 +12,7 @@
 | 갈래 | 수 | 어디 있나 | 저장소에 그림을 두는가 |
 |---|---:|---|---|
 | 전통 원전 — 자유 라이선스 그림 · 유물 | 81점(목록은 93항목) | [docs/design/references/traditional/](design/references/traditional/) · 출처 장부 [sources.json](design/references/sources.json) | **둔다.** CC0 · 퍼블릭 도메인 · 공공누리 제1유형만. 긴 변 1600px 사본 |
-| 동시대 작품 — 게임 · 애니메이션 | 36편, 7방향 | [contemporary.md](research/style-refs/contemporary.md) | **두지 않는다.** 저작권이 있어 링크만 |
+| 동시대 작품 — 게임 · 애니메이션 | 36편, 7방향 · 그림 72장 | [contemporary.md](research/style-refs/contemporary.md) · 그림 주소 [contemporary-images.json](research/style-refs/contemporary-images.json) | **두지 않는다.** 저작권이 있어 저장소에는 링크와 그림 주소만 둔다. 그림은 보드에만 작품마다 2장(긴 변 1280px) 싣는다 |
 | 화풍 묶음 — 위 둘을 같은 그림 언어끼리 | 5개 | [bundles.json](design/references/bundles.json) | — |
 
 전통 원전의 소장처: LACMA 20 · 국립중앙박물관 20(기산풍속화첩 도판 13 포함) · 클리블랜드 18 · 메트로폴리탄 17 · 국립민속박물관 5 · 영국도서관 1.
@@ -20,6 +20,8 @@
 **라이선스는 받기 직전에 다시 확인했다.** [`tools/art/refs/fetch.py`](../tools/art/refs/fetch.py)가 항목마다 소장 기관에 묻는다 — Met API `isPublicDomain` · Cleveland API `CC0` · LACMA 페이지 `publicDomain:1` · e뮤지엄 페이지 「제 1유형 : 출처표시」 · Commons API 라이선스 틀. 확인이 안 되면 받지 않는다. 받은 그림은 한 장씩 눈으로 내용을 확인했다.
 
 출처 표시 문구는 그림마다 `sources.json`의 `attribution`에 있다. 공공누리 제1유형은 출처 표시가 의무다.
+
+**동시대 작품의 그림**은 디자이너 요청(2026-12-08 「동시대 칸에 그림을 두 장 정도씩」)으로 보드에 넣었다. 게임 24편은 Steam 상점 화면, 영화 · 애니메이션 12편은 공식 사이트 · 공식 배포 장면 사진 · 공식 채널 영상 장면 · 작품 페이지 · 기사 그림에서 골랐다. 후보를 눈으로 보고 화풍이 잘 드러나는 두 장을 골랐고, 장마다 무엇이 보이는지 · 권리자 · 출처를 적었다. 모두 각 제작사의 저작물이다.
 
 ## 2. 화풍 묶음 5개
 
@@ -67,6 +69,7 @@
 - **차사는 군졸 차림이다.** 감재 · 직부사자가 원전이다. 상여 꼭두 저승사자(KKD-01)는 검은 갓 차림이라 재질과 칠만 참고한다.
 - **AI 시안은 내부 검토용이다.** 게임 빌드 · 상점 자료 · 작가 브리프에 넣지 않는다([14 §6](14-graphics-pipeline-research.md), `tests/ai-lab.test.ts`).
 - **Google 생성물로 AI 모델을 학습시키지 않는다**(약관).
+- **동시대 작품의 그림은 보드 안에서만 본다.** 저장소 · 게임 빌드 · 상점 · 밖으로 나가는 자료에 넣지 않는다. 보드를 여러 사람에게 공개로 돌릴 때는 이 그림들을 빼고 다시 만든다(`board.py`에 그림 폴더를 주지 않으면 링크만 남는다). Gemini에 화풍 참고로 올리는 그림은 전통 원전으로 한다 — 동시대 작품은 방향을 정하는 데 쓴다(권고).
 - 이 폴더의 사본은 참고 자료다. 게임에 들어가는 그림은 사람이 그리고 [provenance.json](../data/art/provenance.json)에 적는다.
 
 ## 5. 도구
@@ -74,10 +77,12 @@
 | 도구 | 하는 일 |
 |---|---|
 | `python3 -I tools/art/refs/fetch.py --raw <임시 폴더>` | 목록의 ✅ 항목을 라이선스 재확인 후 받아 1600px 사본과 출처 장부를 만든다. `--local <폴더>`는 브라우저로 미리 받은 e뮤지엄 도판을 쓴다 |
-| `python3 -I tools/art/refs/board.py <출력 폴더>` | 레퍼런스 보드(index.html + thumb/ + img/)를 만든다 |
+| `python3 -I tools/art/refs/fetch_contemporary.py <저장소 밖 폴더>` | 동시대 작품 그림 72장을 주소 목록대로 받아 1280px 사본으로 둔다. 저장소 안 폴더는 거부한다 |
+| `python3 -I tools/art/refs/board.py <출력 폴더> [동시대 그림 폴더]` | 레퍼런스 보드(index.html + thumb/ + img/)를 만든다. 그림 폴더를 주면 cthumb/ + cimg/도 만든다 |
 
 ## 6. 변경 기록
 
 | 날짜 | 변경 |
 |---|---|
+| 2026-12-08 | 동시대 작품 36편에 그림 2장씩(72장)을 보드에 실었다. 저장소에는 그림 주소 목록만 둔다. 「오늘이」 화풍은 감독 공식 영상 장면으로 처음 확인했다 |
 | 2026-12-07 | 첫 판. 전통 원전 81점 사본 · 출처 장부, 동시대 36편, 묶음 5개, 레퍼런스 보드 게시. 기산풍속화첩 도판 13장(무당굿 · 상여 행렬 · 제상 · 승려 바라춤 등) |

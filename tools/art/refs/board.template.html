@@ -95,8 +95,12 @@ main { padding-block: 22px 72px; }
 .dir .sc { grid-column: 2; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--muted); margin-top: 4px; }
 .dir .sc b { color: var(--ink); font-family: var(--mono); font-weight: 500; }
 .dir .verdict { color: var(--seal); font-weight: 600; }
-.works { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; margin-top: 16px; }
+.works { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 16px; }
 .work { background: var(--surface); border-radius: 3px; padding: 14px 14px 12px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.work .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: -14px -14px 4px; }
+.work .shots button { border: 0; padding: 0; background: var(--mat); cursor: zoom-in; display: block; aspect-ratio: 16 / 9; overflow: hidden; }
+.work .shots button:first-child { border-top-left-radius: 3px; } .work .shots button:last-child { border-top-right-radius: 3px; }
+.work .shots img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .work .top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: start; }
 .work h3 { font-size: 16.5px; }
 .work .meta { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
@@ -152,7 +156,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
 
 <div class="wrap head">
   <h1>저승굿 레퍼런스 보드</h1>
-  <p>화풍을 새로 그리기 전에, 손으로 그린 실제 그림부터 본다. 전통 원전은 자유 라이선스 그림만 모았고, 동시대 작품은 링크로 둔다.</p>
+  <p>화풍을 새로 그리기 전에, 손으로 그린 실제 그림부터 본다. 전통 원전은 자유 라이선스 그림만 모았고, 동시대 작품은 화면 두 장씩과 링크를 둔다.</p>
   <p class="how">마음에 드는 그림의 <b>擇</b> 칸을 눌러 낙관을 찍는다. 찍은 그림이 Gemini 앱에 올릴 「화풍 참고 묶음」이 된다.</p>
 </div>
 <nav class="nav" aria-label="보기"><div class="wrap">
@@ -173,7 +177,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
     <div class="grid" id="grid"></div>
   </section>
   <section class="view" id="v-contemporary" hidden>
-    <p class="lead">잘 만든 게임 · 애니메이션을 일곱 방향으로 나눴다. 그림은 저작권이 있어 싣지 않았다. 링크를 열어 직접 본다. 점수는 조사자의 판단이다(톤 · 전투 가독성 · 소규모 제작, 5점 만점).</p>
+    <p class="lead">잘 만든 게임 · 애니메이션을 일곱 방향으로 나눴다. 작품마다 화풍이 잘 보이는 화면을 두 장씩 실었다. 누르면 크게 보인다. 이 그림들은 각 제작사의 저작물이라 이 보드 안에서 방향을 보는 데만 쓴다. 점수는 조사자의 판단이다(톤 · 전투 가독성 · 소규모 제작, 5점 만점).</p>
     <div id="dirs"></div>
   </section>
   <section class="view" id="v-picks" hidden>
@@ -186,7 +190,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
         <pre id="out" aria-label="고른 목록"></pre></div>
     </div>
   </section>
-  <p class="foot">전통 그림에서는 기법(선 · 색 · 재질 · 구도의 밀도)만 가져온다. 신의 얼굴과 도상, 실제 지역 탈, 실제 부적 문자는 베끼지 않는다. 출처 표시는 그림을 크게 열면 보인다. 여기서 만든 AI 시안은 내부 검토용이며 게임 빌드 · 상점 자료에 쓰지 않는다.</p>
+  <p class="foot">전통 그림에서는 기법(선 · 색 · 재질 · 구도의 밀도)만 가져온다. 신의 얼굴과 도상, 실제 지역 탈, 실제 부적 문자는 베끼지 않는다. 출처 표시는 그림을 크게 열면 보인다. 동시대 작품의 화면은 각 제작사의 저작물이며, 이 보드 밖으로 내보내지 않는다. 여기서 만든 AI 시안은 내부 검토용이며 게임 빌드 · 상점 자료에 쓰지 않는다.</p>
 </main>
 
 <dialog id="lb" aria-label="크게 보기"><div class="lb">
@@ -200,7 +204,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
     <p class="note" id="lb-note"></p>
     <p id="lb-use" class="attr"></p>
     <p class="attr" id="lb-attr"></p>
-    <p><a id="lb-src" target="_blank" rel="noopener">소장 기관 페이지 열기</a></p>
+    <p><a id="lb-src" target="_blank" rel="noopener"></a></p>
     <div class="ctl"><button type="button" id="lb-prev">이전</button><button type="button" id="lb-next">다음</button><button type="button" id="lb-close">닫기</button></div>
   </div>
 </div></dialog>
@@ -213,6 +217,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const trad = new Map(D.trad.map((x) => [x.id, x]));
   const works = new Map(D.dirs.flatMap((d) => d.works.map((w) => [w.id, w])));
+  const shots = new Map(D.dirs.flatMap((d) => d.works.flatMap((w) => (w.shots || []).map((s) => [s.id, { s, w, d }]))));
   const known = (id) => trad.has(id) || works.has(id);
   const LIC = { 'CC0': 'CC0', 'Public Domain': '퍼블릭 도메인', 'KOGL Type 1': '공공누리 제1유형', 'CC BY 4.0': 'CC BY 4.0' };
   const USE = { 'card illustration': '카드 삽화', 'hero costume': '영웅 복식', 'colour palette': '색', 'mood': '분위기', 'ghost design': '원귀 디자인', 'UI pattern': 'UI 문양', 'background': '배경' };
@@ -255,6 +260,18 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
   let lbList = [], lbAt = 0;
   function openLb(list, id) { lbList = list; lbAt = Math.max(0, list.indexOf(id)); showLb(); if (!$('lb').open) $('lb').showModal(); }
   function showLb() {
+    const c = shots.get(lbList[lbAt]);
+    if (c) {  // 동시대 작품의 화면: 권리자 · 출처를 함께 보인다
+      $('lb-img').src = 'cimg/' + c.s.id + '.jpg'; $('lb-img').alt = c.w.t + ' — ' + c.s.what;
+      $('lb-id').textContent = c.w.id + ' · ' + c.d.k + ' 방향'; $('lb-lic').textContent = '저작권 있음';
+      $('lb-t').textContent = c.w.t; $('lb-en').textContent = c.s.what;
+      $('lb-m').textContent = c.w.meta; $('lb-desc').textContent = c.w.look;
+      $('lb-note').textContent = '빌릴 것: ' + c.w.borrow; $('lb-note').hidden = !c.w.borrow;
+      $('lb-use').textContent = c.w.avoid ? '피할 것: ' + c.w.avoid : '';
+      $('lb-attr').textContent = c.s.credit + ' · 출처: ' + c.s.source + ' · 참고용으로만 본다';
+      $('lb-src').href = c.s.page; $('lb-src').textContent = '출처 페이지 열기';
+      $('lb-seal').dataset.pick = c.w.id; paint(); return;
+    }
     const x = trad.get(lbList[lbAt]); if (!x) return;
     $('lb-img').src = 'img/' + x.id + '.jpg'; $('lb-img').alt = x.t;
     $('lb-id').textContent = x.id + (x.star ? ' · ★ ' + x.star : ''); $('lb-lic').textContent = LIC[x.lic] || x.lic;
@@ -264,7 +281,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
     const n = [x.why, x.notes].filter(Boolean).join(' / '); $('lb-note').textContent = n; $('lb-note').hidden = !n;
     $('lb-use').textContent = x.use.length ? '쓰임: ' + x.use.map((u) => USE[u] || u).join(' · ') : '';
     $('lb-attr').textContent = '출처 표시: ' + x.attr;
-    $('lb-src').href = x.src;
+    $('lb-src').href = x.src; $('lb-src').textContent = '소장 기관 페이지 열기';
     $('lb-seal').dataset.pick = x.id; paint();
   }
   $('lb-seal').addEventListener('click', () => toggle($('lb-seal').dataset.pick));
@@ -345,6 +362,15 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
     const grid = el('div', 'works');
     d.works.forEach((w) => {
       const c = el('article', 'work'), top = el('div', 'top'), tt = el('div');
+      if (w.shots && w.shots.length) {
+        const box = el('div', 'shots');
+        w.shots.forEach((s) => {
+          const b = el('button'), im = el('img'); b.type = 'button'; b.setAttribute('aria-label', w.t + ' — ' + s.what + ' 크게 보기');
+          im.src = 'cthumb/' + s.id + '.jpg'; im.alt = ''; im.loading = 'lazy';
+          b.append(im); b.addEventListener('click', () => openLb([...shots.keys()], s.id)); box.append(b);
+        });
+        c.append(box);
+      }
       tt.append(el('h3', '', w.t), el('p', 'meta', w.meta)); top.append(tt, sealBtn(w.id)); c.append(top, el('p', 'look', w.look));
       const dl = el('dl');
       [['빌릴 것', w.borrow], ['피할 것', w.avoid], ['쓰임', w.use]].forEach(([k, v]) => { if (!v) return; const r = el('div'); r.append(el('dt', 'lbl', k), el('dd', '', v)); dl.append(r); });
@@ -372,7 +398,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
     };
     const t = [...picks].filter((i) => trad.has(i)).sort(), c = [...picks].filter((i) => works.has(i)).sort();
     $('p-trad').replaceChildren(...(t.length ? t.map((i) => row(i, trad.get(i).t, '', 'thumb/' + i + '.jpg')) : [el('li', 'empty', '아직 없습니다. 그림의 擇 칸을 눌러 고릅니다.')]));
-    $('p-cont').replaceChildren(...(c.length ? c.map((i) => row(i, works.get(i).t, i.charAt(0) + ' 방향')) : [el('li', 'empty', '아직 없습니다.')]));
+    $('p-cont').replaceChildren(...(c.length ? c.map((i) => row(i, works.get(i).t, i.charAt(0) + ' 방향', (works.get(i).shots || [])[0] && 'cthumb/' + works.get(i).shots[0].id + '.jpg')) : [el('li', 'empty', '아직 없습니다.')]));
     $('out').textContent = listText();
   }
   $('note').value = note;

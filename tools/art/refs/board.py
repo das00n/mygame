@@ -1,8 +1,9 @@
-"""레퍼런스 보드 만들기 — 전통 원전(그림) + 동시대 작품(링크) + 화풍 묶음을 한 페이지로.
+"""레퍼런스 보드 만들기 — 전통 원전(그림) + 동시대 작품(그림 2장 + 링크) + 화풍 묶음을 한 페이지로.
 
-실행: python3 -I tools/art/refs/board.py <출력 폴더>
+실행: python3 -I tools/art/refs/board.py <출력 폴더> [동시대 그림 폴더]
   → <폴더>/index.html · thumb/<id>.jpg(작은 판) · img/<id>.jpg(긴 변 1600px 사본)
-입력: docs/research/style-refs/traditional.json · contemporary.md, docs/design/references/sources.json · bundles.json · traditional/
+  → 동시대 그림 폴더(fetch_contemporary.py 가 레포 밖에 받은 것)를 주면 cthumb/ · cimg/<작품>-<n>.jpg 도 만든다
+입력: docs/research/style-refs/traditional.json · contemporary.md · contemporary-images.json, docs/design/references/sources.json · bundles.json · traditional/
 """
 import json
 import os
@@ -52,7 +53,9 @@ def contemporary():
 
 def main():
     out = sys.argv[1]
-    for d in ('thumb', 'img'):
+    store = sys.argv[2] if len(sys.argv) > 2 else None
+    dirs = ('thumb', 'img') + (('cthumb', 'cimg') if store else ())
+    for d in dirs:
         os.makedirs(os.path.join(out, d), exist_ok=True)
     src = json.load(open(os.path.join(ROOT, 'docs/research/style-refs/traditional.json'), encoding='utf-8'))
     book = {f['id']: f for f in json.load(open(os.path.join(REFS, 'sources.json'), encoding='utf-8'))['files']}
@@ -73,13 +76,27 @@ def main():
                          use=it.get('use_for') or [], star=it.get('shortlist_rank'), why=note(it.get('shortlist_reason')), w=im.width, h=im.height))
     bundles = json.load(open(os.path.join(REFS, 'bundles.json'), encoding='utf-8'))['bundles']
     data = dict(trad=trad, cats=cats, dirs=contemporary(), bundles=bundles)
+    shots = 0
+    if store:  # 저작권이 있는 화면 · 스틸: 레포 밖 폴더에서만 읽는다
+        works = {w['id']: w for d in data['dirs'] for w in d['works']}
+        for it in json.load(open(os.path.join(ROOT, 'docs/research/style-refs/contemporary-images.json'), encoding='utf-8'))['items']:
+            name = f'{it["work"]}-{it["n"]}'
+            p = os.path.join(store, name + '.jpg')
+            if not os.path.exists(p):
+                continue
+            shutil.copyfile(p, os.path.join(out, 'cimg', name + '.jpg'))
+            im = Image.open(p).convert('RGB')
+            im.thumbnail((600, 600), Image.LANCZOS)
+            im.save(os.path.join(out, 'cthumb', name + '.jpg'), 'JPEG', quality=76, optimize=True)
+            works[it['work']].setdefault('shots', []).append(dict(id=name, what=it['what'], credit=it['credit'], source=it['source'], page=it['page']))
+            shots += 1
     tpl = open(os.path.join(os.path.dirname(__file__), 'board.template.html'), encoding='utf-8').read()
     html = tpl.replace('/*__DATA__*/', json.dumps(data, ensure_ascii=False).replace('<', '\\u003c'))
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)
-    files = {f'{d}/{n}': os.path.join(out, d, n) for d in ('thumb', 'img') for n in sorted(os.listdir(os.path.join(out, d)))}
+    files = {f'{d}/{n}': os.path.join(out, d, n) for d in dirs for n in sorted(os.listdir(os.path.join(out, d)))}
     json.dump(files, open(os.path.join(out, 'files.json'), 'w'), indent=0)
     size = sum(os.path.getsize(v) for v in files.values())
-    print(f'전통 {len(trad)}점 · 동시대 {sum(len(d["works"]) for d in data["dirs"])}편 · 묶음 {len(bundles)}개 · 파일 {len(files)}개 {size / 1e6:.1f}MB · index.html {len(html.encode()) / 1e3:.0f}KB')
+    print(f'전통 {len(trad)}점 · 동시대 {sum(len(d["works"]) for d in data["dirs"])}편(그림 {shots}장) · 묶음 {len(bundles)}개 · 파일 {len(files)}개 {size / 1e6:.1f}MB · index.html {len(html.encode()) / 1e3:.0f}KB')
 
 
 if __name__ == '__main__':

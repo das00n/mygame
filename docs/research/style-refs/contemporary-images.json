@@ -1,0 +1,684 @@
+{
+ "title": "동시대 작품 참고 그림 — 주소 목록",
+ "checked": "2026-12-08",
+ "rule": "저작권이 있는 홍보 화면 · 스틸이다. 그림 파일은 레포에 넣지 않고 이 주소 목록만 둔다. 비공개 레퍼런스 보드에만 작은 사본(긴 변 1280px)을 싣고 권리자와 출처를 표시한다. 방향을 보는 데만 쓴다 — 게임 빌드 · 상점 · 밖으로 나가는 자료에 쓰지 않는다.",
+ "how": "python3 -I tools/art/refs/fetch_contemporary.py <레포 밖 폴더> → board.py <출력 폴더> <그 폴더>",
+ "fields": {
+  "work": "contemporary.md 방향 글자 + 순번(보드의 작품 id)",
+  "n": "작품 안 순번",
+  "what": "무엇이 보이는가(조사자가 그림을 보고 적음)",
+  "url": "그림 주소",
+  "page": "그림이 실린 페이지",
+  "source": "출처 종류",
+  "credit": "권리자",
+  "crop": "잘라 낼 범위 [x0,y0,x1,y1] 비율(선택)"
+ },
+ "items": [
+  {
+   "work": "A1",
+   "n": 1,
+   "what": "굿상 앞에 선 모화 — 흰 무복과 오색 제물",
+   "url": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202111/24/koreajoongangdaily/20211124182724121xnlv.jpg",
+   "page": "https://v.daum.net/v/20211124182723531",
+   "source": "코리아타임스 기사(다음)",
+   "credit": "© 연필로 명상하기"
+  },
+  {
+   "work": "A1",
+   "n": 2,
+   "what": "방 안의 인물 — 연필선 인물과 세밀한 소품 배경",
+   "url": "https://images.mubicdn.net/images/film/266733/cache-550012-1745497137/image-w1280.jpg",
+   "page": "https://mubi.com/en/films/the-shaman-sorceress",
+   "source": "MUBI 작품 페이지",
+   "credit": "© 연필로 명상하기"
+  },
+  {
+   "work": "A2",
+   "n": 1,
+   "what": "메밀밭 길을 가는 세 사람 — 「메밀꽃 필 무렵」 편",
+   "url": "https://image.tving.com/ntgs/contents/CTC/caim/CAIM0400/com/20231215/0506/M000090146.jpg/dims/resize/F_webp,1280",
+   "page": "https://www.tving.com/contents/M000090146",
+   "source": "TVING 작품 페이지",
+   "credit": "© 연필로 명상하기"
+  },
+  {
+   "work": "A2",
+   "n": 2,
+   "what": "마당의 살림살이와 인물 — 손그림 시골 배경",
+   "url": "https://i.ytimg.com/vi/CdGTfoPGAIs/hq2.jpg",
+   "page": "https://www.youtube.com/watch?v=CdGTfoPGAIs",
+   "source": "제작사 공식 예고편 장면",
+   "credit": "© 연필로 명상하기",
+   "crop": [
+    0,
+    0.125,
+    1,
+    0.875
+   ]
+  },
+  {
+   "work": "A3",
+   "n": 1,
+   "what": "모래 언덕을 건너는 오늘이 — 종이 결 위의 평면 채색",
+   "url": "https://i.ytimg.com/vi/11J9A-3_6qA/hq2.jpg",
+   "page": "https://www.youtube.com/watch?v=11J9A-3_6qA",
+   "source": "감독 공식 유튜브 영상 장면",
+   "credit": "© 이성강",
+   "crop": [
+    0,
+    0.125,
+    1,
+    0.875
+   ]
+  },
+  {
+   "work": "A3",
+   "n": 2,
+   "what": "큰 꽃 아래의 두 인물 — 엮은 결 무늬 배경",
+   "url": "https://i.ytimg.com/vi/11J9A-3_6qA/hq3.jpg",
+   "page": "https://www.youtube.com/watch?v=11J9A-3_6qA",
+   "source": "감독 공식 유튜브 영상 장면",
+   "credit": "© 이성강",
+   "crop": [
+    0,
+    0.125,
+    1,
+    0.875
+   ]
+  },
+  {
+   "work": "A4",
+   "n": 1,
+   "what": "달아나는 장면 — 선이 목탄처럼 거칠어진다",
+   "url": "https://www.ghibli.jp/gallery/kaguyahime030.jpg",
+   "page": "https://www.ghibli.jp/works/kaguyahime/",
+   "source": "지브리 공식 배포 장면 사진",
+   "credit": "© 2013 畑事務所 · Studio Ghibli · NDHDMTK"
+  },
+  {
+   "work": "A4",
+   "n": 2,
+   "what": "나무 아래 아이들 — 여백 많은 담채 배경",
+   "url": "https://www.ghibli.jp/gallery/kaguyahime012.jpg",
+   "page": "https://www.ghibli.jp/works/kaguyahime/",
+   "source": "지브리 공식 배포 장면 사진",
+   "credit": "© 2013 畑事務所 · Studio Ghibli · NDHDMTK"
+  },
+  {
+   "work": "A5",
+   "n": 1,
+   "what": "돌방 안의 인물 — 종이에 그린 연필 해칭",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989270/ss_d48a0403c8ce84a614120fa419109151f166fb40.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1989270/",
+   "source": "Steam 상점 화면",
+   "credit": "© Black Tabby Games"
+  },
+  {
+   "work": "A5",
+   "n": 2,
+   "what": "뿌리 얽힌 숲 — 흑백 연필 배경",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989270/ss_b712f6a2527719b7af9d3a2e92bab2ea91633803.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1989270/",
+   "source": "Steam 상점 화면",
+   "credit": "© Black Tabby Games"
+  },
+  {
+   "work": "B1",
+   "n": 1,
+   "what": "나무뿌리에 감긴 장면 — 소용돌이 무늬의 평면 도상",
+   "url": "https://i0.wp.com/www.cartoonsaloon.ie/wp-content/uploads/2020/10/52_Rebirth-outside.webp?fit=1536%2C864&ssl=1",
+   "page": "https://www.cartoonsaloon.ie/irish-animation-studio/feature-films/song-of-the-sea/",
+   "source": "Cartoon Saloon 공식 페이지",
+   "credit": "© Cartoon Saloon 외"
+  },
+  {
+   "work": "B1",
+   "n": 2,
+   "what": "바닷속 장면 — 원과 물결 무늬",
+   "url": "https://i0.wp.com/www.cartoonsaloon.ie/wp-content/uploads/2015/03/Ben-the-hairyman.webp?fit=1920%2C1080&ssl=1",
+   "page": "https://www.cartoonsaloon.ie/irish-animation-studio/feature-films/song-of-the-sea/",
+   "source": "Cartoon Saloon 공식 페이지",
+   "credit": "© Cartoon Saloon 외"
+  },
+  {
+   "work": "B2",
+   "n": 1,
+   "what": "숲과 늑대 — 둥글게 남긴 연필선",
+   "url": "https://i0.wp.com/www.cartoonsaloon.ie/wp-content/uploads/2020/11/WW_Mossy-Clearing-Exit-with-Wolf-scaled.webp?fit=1536%2C864&ssl=1",
+   "page": "https://www.cartoonsaloon.ie/irish-animation-studio/feature-films/wolfwalkers/",
+   "source": "Cartoon Saloon 공식 페이지",
+   "credit": "© Cartoon Saloon 외"
+  },
+  {
+   "work": "B2",
+   "n": 2,
+   "what": "집 안의 빛나는 늑대 — 각진 목판화 선",
+   "url": "https://i0.wp.com/www.cartoonsaloon.ie/wp-content/uploads/2020/11/Wolfwalkers_Robyn-scaled.webp?fit=1536%2C830&ssl=1",
+   "page": "https://www.cartoonsaloon.ie/irish-animation-studio/feature-films/wolfwalkers/",
+   "source": "Cartoon Saloon 공식 페이지",
+   "credit": "© Cartoon Saloon 외"
+  },
+  {
+   "work": "B3",
+   "n": 1,
+   "what": "부엌의 인물들 — 목판화 선과 평면색",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_8c76f962adb8901d873e48660bf3147656c1d1b4.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1205520/",
+   "source": "Steam 상점 화면",
+   "credit": "© Obsidian Entertainment · Xbox Game Studios"
+  },
+  {
+   "work": "B3",
+   "n": 2,
+   "what": "배에 탄 광대들 — 필사본 삽화 양식",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_4a2a8108297df2f4a291d21dcb9e9e37cc401bd6.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1205520/",
+   "source": "Steam 상점 화면",
+   "credit": "© Obsidian Entertainment · Xbox Game Studios"
+  },
+  {
+   "work": "B4",
+   "n": 1,
+   "what": "동굴 벽의 문양과 흰 형상",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574310/ss_d66ecc8b540d5e282ae4a8c5ff655f5338da2095.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/574310/",
+   "source": "Steam 상점 화면",
+   "credit": "© Morteshka"
+  },
+  {
+   "work": "B4",
+   "n": 2,
+   "what": "어둠 속 문양 — 고대 청동 장식 양식",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574310/ss_bb2554febe28692a4b09f855e388506bff67735c.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/574310/",
+   "source": "Steam 상점 화면",
+   "credit": "© Morteshka"
+  },
+  {
+   "work": "B5",
+   "n": 1,
+   "what": "인물 — 굵은 윤곽과 평면 채색",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237990/ss_2d8d9d15a8212f58df4046eeb5a0c62a7e0401f2.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/237990/",
+   "source": "Steam 상점 화면",
+   "credit": "© Stoic"
+  },
+  {
+   "work": "B5",
+   "n": 2,
+   "what": "행군 장면 — 새긴 바위와 붉은 깃발",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237990/ss_a54786888cedbf83fd13fb50ecfcdd9380010a11.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/237990/",
+   "source": "Steam 상점 화면",
+   "credit": "© Stoic"
+  },
+  {
+   "work": "C1",
+   "n": 1,
+   "what": "약장수 — 화지 결 위의 인물",
+   "url": "https://nippon.ismcdn.jp/mwimgs/c/0/1238m/img_c0cd7185318539b5c9b505bd95048516795440.jpg",
+   "page": "https://www.nippon.com/en/japan-topics/c030287/",
+   "source": "nippon.com 기사 그림",
+   "credit": "© ツインエンジン"
+  },
+  {
+   "work": "C1",
+   "n": 2,
+   "what": "신사 풍경 — 우키요에식 평면 배경",
+   "url": "https://nippon.ismcdn.jp/mwimgs/d/a/1238m/img_dacc96ae6bf10042e14a8134b8e2de461135418.jpg",
+   "page": "https://www.nippon.com/en/japan-topics/c030287/",
+   "source": "nippon.com 기사 그림",
+   "credit": "© ツインエンジン"
+  },
+  {
+   "work": "C2",
+   "n": 1,
+   "what": "식탁에 둘러앉은 종이 인형 인물들",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1983300/ss_94752c84352c814bef48aaad832ca7030fe2f9fc.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1983300/",
+   "source": "Steam 상점 화면",
+   "credit": "© Cellar Vault Games"
+  },
+  {
+   "work": "C2",
+   "n": 2,
+   "what": "불에 태우는 종이 제물",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1983300/ss_2611a5e7afe4b16ae4615c36f56d8f95e79d895b.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1983300/",
+   "source": "Steam 상점 화면",
+   "credit": "© Cellar Vault Games"
+  },
+  {
+   "work": "C3",
+   "n": 1,
+   "what": "달 아래 샤미센을 든 쿠보",
+   "url": "https://images.mubicdn.net/images/film/148826/cache-158510-1745493115/image-w1280.jpg",
+   "page": "https://mubi.com/en/films/kubo-and-the-two-strings",
+   "source": "MUBI 작품 페이지",
+   "credit": "© Laika · Focus Features"
+  },
+  {
+   "work": "C3",
+   "n": 2,
+   "what": "세 주인공 — 실물 인형의 재질과 빛",
+   "url": "https://www.datocms-assets.com/153672/1750184410-laika_home_c-04-slider_3_kbo_desktop.jpg",
+   "page": "https://www.laika.com/",
+   "source": "Laika 공식 사이트",
+   "credit": "© Laika · Focus Features"
+  },
+  {
+   "work": "C4",
+   "n": 1,
+   "what": "불꽃 속 사슴과 무리 — 종이오리기 실루엣",
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/65/5d/92/655d9205-7e22-ecf4-c8be-3ce14b5a0ca6/pr_source.png/1280x720bb.jpg",
+   "page": "https://apps.apple.com/app/id1386115658",
+   "source": "App Store 화면",
+   "credit": "© NEXT Studios · Tencent"
+  },
+  {
+   "work": "C4",
+   "n": 2,
+   "what": "뿔 달린 신상 — 붉은 오림 무대",
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/09/8b/ed/098bed66-00ec-d78c-76c0-ee61cd145d5e/pr_source.png/1280x720bb.jpg",
+   "page": "https://apps.apple.com/app/id1386115658",
+   "source": "App Store 화면",
+   "credit": "© NEXT Studios · Tencent"
+  },
+  {
+   "work": "C5",
+   "n": 1,
+   "what": "판지로 만든 분수 광장",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206070/17e7f68c098ae59e3abfa70724fc8cb083594156/ss_17e7f68c098ae59e3abfa70724fc8cb083594156.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1206070/",
+   "source": "Steam 상점 화면",
+   "credit": "© Amanita Design"
+  },
+  {
+   "work": "C5",
+   "n": 2,
+   "what": "판지 도시 전경",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206070/7e8979155db380d7bc05b99384c32a128f6de4ca/ss_7e8979155db380d7bc05b99384c32a128f6de4ca.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1206070/",
+   "source": "Steam 상점 화면",
+   "credit": "© Amanita Design"
+  },
+  {
+   "work": "C6",
+   "n": 1,
+   "what": "도리이 앞에서 맺는 수인",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/ss_b62b51519d10a281d2d97a636e6952005b65fa32.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1475810/",
+   "source": "Steam 상점 화면",
+   "credit": "© Tango Gameworks · Bethesda Softworks"
+  },
+  {
+   "work": "C6",
+   "n": 2,
+   "what": "글자 벽 앞의 가면 인물",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/ss_c360bb24b6eee9ab0b313b512530c32ebebc19b5.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1475810/",
+   "source": "Steam 상점 화면",
+   "credit": "© Tango Gameworks · Bethesda Softworks"
+  },
+  {
+   "work": "D1",
+   "n": 1,
+   "what": "1편 측면 파티 전투 — 검정 실루엣",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/ss_04572edc979601b038756f87861c6f8c6c337806.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/262060/",
+   "source": "Steam 상점 화면",
+   "credit": "© Red Hook Studios"
+  },
+  {
+   "work": "D1",
+   "n": 2,
+   "what": "2편 공격 장면 — 굵은 먹선과 고인 검정",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1940340/ss_254e72f3356e62496b02c1faf7852bb5053e0338.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1940340/",
+   "source": "Steam 상점 화면",
+   "credit": "© Red Hook Studios"
+  },
+  {
+   "work": "D2",
+   "n": 1,
+   "what": "염소 머리 — 연필 스케치 질감",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720350/ss_5774da5e43e87318ac482eb6096511926068fc21.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/720350/",
+   "source": "Steam 상점 화면",
+   "credit": "© Hidden Fields"
+  },
+  {
+   "work": "D2",
+   "n": 2,
+   "what": "벌 떼와 인물 — 회색조 연필 화면",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720350/ss_926170a76303d246af1b3284eb146e604e23bab2.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/720350/",
+   "source": "Steam 상점 화면",
+   "credit": "© Hidden Fields"
+  },
+  {
+   "work": "D3",
+   "n": 1,
+   "what": "빗속 언덕길 — 측면 2D",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/555220/ss_12b49760815166f6b3bf96ed7addcf3db582a26b.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/555220/",
+   "source": "Steam 상점 화면",
+   "credit": "© Red Candle Games"
+  },
+  {
+   "work": "D3",
+   "n": 2,
+   "what": "붉은 불빛의 제단 방",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/555220/ss_9f34c27b5127961d58cb2204e353a3b0a7e3ca2b.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/555220/",
+   "source": "Steam 상점 화면",
+   "credit": "© Red Candle Games"
+  },
+  {
+   "work": "D4",
+   "n": 1,
+   "what": "장례 화환이 놓인 골목",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1288310/ss_f51ca65295cebf044c4168e964c9aab5bae7e476.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1288310/",
+   "source": "Steam 상점 화면",
+   "credit": "© 拾英工作室 Shiying Studio"
+  },
+  {
+   "work": "D4",
+   "n": 2,
+   "what": "실내 대화 장면 — 수채풍 복고 색",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1288310/ss_744ae9d47339ab60bfeabca36bb20d0753a250c9.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1288310/",
+   "source": "Steam 상점 화면",
+   "credit": "© 拾英工作室 Shiying Studio"
+  },
+  {
+   "work": "D5",
+   "n": 1,
+   "what": "밤 숲의 전투 — 촛불 원진과 카드",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/ss_a3e13ed29db0551d6d1b35fe0fedfcbc101373a3.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1138660/",
+   "source": "Steam 상점 화면",
+   "credit": "© Morteshka"
+  },
+  {
+   "work": "D5",
+   "n": 2,
+   "what": "카드 전투 화면",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/ss_661d47628a423e4afa93b73c8841b91c2f51eb37.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1138660/",
+   "source": "Steam 상점 화면",
+   "credit": "© Morteshka"
+  },
+  {
+   "work": "E1",
+   "n": 1,
+   "what": "마을 — 굵은 붓 윤곽선",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_cd53a4f4e19997789b43d4ffbfae495a338da93e.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/587620/",
+   "source": "Steam 상점 화면",
+   "credit": "© Capcom"
+  },
+  {
+   "work": "E1",
+   "n": 2,
+   "what": "전투 — 종이 결과 먹 획",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587620/ss_710d81600bb11d79bb0f9335a408f5c242183ec2.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/587620/",
+   "source": "Steam 상점 화면",
+   "credit": "© Capcom"
+  },
+  {
+   "work": "E2",
+   "n": 1,
+   "what": "배와 섬 — 손그림 수묵",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937510/ss_6eedfdfd715113a48887282e519688ea131e471e.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1937510/",
+   "source": "Steam 상점 화면",
+   "credit": "© Mirari Games"
+  },
+  {
+   "work": "E2",
+   "n": 2,
+   "what": "삿갓 쓴 인물과 여백",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937510/ss_45b25341cb4a92ea59d4b224b912a336b8042dcd.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1937510/",
+   "source": "Steam 상점 화면",
+   "credit": "© Mirari Games"
+  },
+  {
+   "work": "E3",
+   "n": 1,
+   "what": "금을 타는 스승과 제자 — 물먹 번짐",
+   "url": "https://images.mubicdn.net/images/film/96546/cache-59333-1745491202/image-w1280.jpg",
+   "page": "https://mubi.com/en/films/feeling-from-mountain-and-water",
+   "source": "MUBI 작품 페이지",
+   "credit": "© 上海美术电影制片厂"
+  },
+  {
+   "work": "E3",
+   "n": 2,
+   "what": "스승과 제자 — 여백 속 인물",
+   "url": "https://imagepphcloud.thepaper.cn/pph/image/192/776/985.jpg",
+   "page": "https://www.thepaper.cn/newsDetail_forward_17898281",
+   "source": "澎湃新闻 기사 그림",
+   "credit": "© 上海美术电影制片厂"
+  },
+  {
+   "work": "E4",
+   "n": 1,
+   "what": "채색 편의 한 장면 — 갑옷 입은 인물과 무리",
+   "url": "https://images.mubicdn.net/images/film/384498/cache-892607-1745501588/image-w1280.jpg",
+   "page": "https://mubi.com/en/films/yao-chinese-folktales",
+   "source": "MUBI 작품 페이지",
+   "credit": "© 上海美术电影制片厂 · bilibili"
+  },
+  {
+   "work": "E4",
+   "n": 2,
+   "what": "수묵 편의 한 장면 — 흑백 먹 번짐",
+   "url": "https://image5.sixthtone.com/image/5/62/549.jpg",
+   "page": "https://www.sixthtone.com/news/1012030/new-chinese-animation-puts-modern-spin-on-traditional-stories",
+   "source": "Sixth Tone 기사 그림",
+   "credit": "© 上海美术电影制片厂 · bilibili"
+  },
+  {
+   "work": "E5",
+   "n": 1,
+   "what": "사당 앞 전투 — 측면 2D 수묵풍",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/ss_02b79614f1cfa5c1cf13980d2d3866f11f6316ee.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1120810/",
+   "source": "Steam 상점 화면",
+   "credit": "© Wildfire Game"
+  },
+  {
+   "work": "E5",
+   "n": 2,
+   "what": "달 아래 요괴와의 싸움",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/ss_9916a75659f166e0d44e7f50ff90dcde93a5c68d.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1120810/",
+   "source": "Steam 상점 화면",
+   "credit": "© Wildfire Game"
+  },
+  {
+   "work": "E6",
+   "n": 1,
+   "what": "청록산수 풍경 — 석청 · 석록 팔레트",
+   "url": "http://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/ERUyhbbmpgDvDnf.jpg",
+   "page": "https://news.17173.com/content/06052018/105438053.shtml",
+   "source": "17173 기사 그림",
+   "credit": "© NetEase · 故宫博物院"
+  },
+  {
+   "work": "E6",
+   "n": 2,
+   "what": "실내 장면 — 그림 속 인물",
+   "url": "http://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/zYqulqbmpgDvDjf.jpg",
+   "page": "https://news.17173.com/content/06052018/105438053.shtml",
+   "source": "17173 기사 그림",
+   "credit": "© NetEase · 故宫博物院"
+  },
+  {
+   "work": "F1",
+   "n": 1,
+   "what": "붉은 물 위의 배 — 배웅 장면",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/972660/ss_cb5c5af0cdef3ec3a5317c162c32e956ec7aa76b.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/972660/",
+   "source": "Steam 상점 화면",
+   "credit": "© Thunder Lotus"
+  },
+  {
+   "work": "F1",
+   "n": 2,
+   "what": "밤의 모임 — 넋들과 등불",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/972660/ss_a751970e68bc928538fbc4f52d6090c6ff1d8974.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/972660/",
+   "source": "Steam 상점 화면",
+   "credit": "© Thunder Lotus"
+  },
+  {
+   "work": "F2",
+   "n": 1,
+   "what": "수채 번짐 위의 손 조각상",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_a155ad5423e11e3e764a1a270dcf4f30323f0a35.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/683320/",
+   "source": "Steam 상점 화면",
+   "credit": "© Nomada Studio · Devolver Digital"
+  },
+  {
+   "work": "F2",
+   "n": 2,
+   "what": "조각상의 손 위에 선 인물",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_631d99cc6462cce94081032b7e600a6b87c3f7d3.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/683320/",
+   "source": "Steam 상점 화면",
+   "credit": "© Nomada Studio · Devolver Digital"
+  },
+  {
+   "work": "F3",
+   "n": 1,
+   "what": "노란 숲의 거대한 형상",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/ss_835f96b38d13781397beb6ca5a0046ff23b692ee.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/2420660/",
+   "source": "Steam 상점 화면",
+   "credit": "© Nomada Studio · Devolver Digital"
+  },
+  {
+   "work": "F3",
+   "n": 2,
+   "what": "늘어진 나무 숲 — 어둠과 색의 대비",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/ss_bfe21ed7ce40011fa0a83e3d112ef3b95abd4e99.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/2420660/",
+   "source": "Steam 상점 화면",
+   "credit": "© Nomada Studio · Devolver Digital"
+  },
+  {
+   "work": "F4",
+   "n": 1,
+   "what": "오염된 넋과의 대치",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954200/ss_b732caa0f33758a267a12cf2018f5af8eaeb5a45.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1954200/",
+   "source": "Steam 상점 화면",
+   "credit": "© Ember Lab"
+  },
+  {
+   "work": "F4",
+   "n": 2,
+   "what": "작은 정령들과 넋 아이들",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954200/ss_d1b63beeee8b5d36f14afbefb7a746087b88534e.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1954200/",
+   "source": "Steam 상점 화면",
+   "credit": "© Ember Lab"
+  },
+  {
+   "work": "G1",
+   "n": 1,
+   "what": "2편 대화 초상 — 칠한 인물화",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_f28befd916e59b8bf0a8a801b8a498b8adaa01eb.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1145350/",
+   "source": "Steam 상점 화면",
+   "credit": "© Supergiant Games"
+  },
+  {
+   "work": "G1",
+   "n": 2,
+   "what": "1편 대화 초상과 방 배경",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8a9f0953e8a014bd3df2789c2835cb787cd3764d.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1145360/",
+   "source": "Steam 상점 화면",
+   "credit": "© Supergiant Games"
+  },
+  {
+   "work": "G2",
+   "n": 1,
+   "what": "측면 턴제 전투 — 수채 배경",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256290/ss_38a89565412b4a729fc92d8417b25cdd1e841d61.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/256290/",
+   "source": "Steam 상점 화면",
+   "credit": "© Ubisoft"
+  },
+  {
+   "work": "G2",
+   "n": 2,
+   "what": "수채 마을 풍경",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256290/ss_d6c2e812f72dd9eae818a97eb0700428a3b11d46.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/256290/",
+   "source": "Steam 상점 화면",
+   "credit": "© Ubisoft"
+  },
+  {
+   "work": "G3",
+   "n": 1,
+   "what": "어두운 도시의 전투 — 밝은 실루엣",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_47f3523dbea462aff2ca4bc9f605faaf80a792b2.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/367520/",
+   "source": "Steam 상점 화면",
+   "credit": "© Team Cherry"
+  },
+  {
+   "work": "G3",
+   "n": 2,
+   "what": "Silksong — 안개 낀 거리의 저채도 배경",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d1a893ec6357b347a55ed929833ba793b57a79d2/ss_d1a893ec6357b347a55ed929833ba793b57a79d2.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1030300/",
+   "source": "Steam 상점 화면",
+   "credit": "© Team Cherry"
+  },
+  {
+   "work": "G4",
+   "n": 1,
+   "what": "붉은 마을과 거대한 신상",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_514e766f27fcfccf375c85a842099d53e9542258.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1809540/",
+   "source": "Steam 상점 화면",
+   "credit": "© Red Candle Games"
+  },
+  {
+   "work": "G4",
+   "n": 2,
+   "what": "석상 앞 전투",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_82027cbc20c7c1ba76898fa07e2c9657870b8b13.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1809540/",
+   "source": "Steam 상점 화면",
+   "credit": "© Red Candle Games"
+  },
+  {
+   "work": "G5",
+   "n": 1,
+   "what": "구미호 — 굵은 선과 무늬",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614440/ss_bb71f73647e517256b72708c60a3649e1470931a.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1614440/",
+   "source": "Steam 상점 화면",
+   "credit": "© Squid Shock Studios · Humble Games"
+  },
+  {
+   "work": "G5",
+   "n": 2,
+   "what": "눈 내린 소나무와 기와",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614440/ss_780a7b041b0244dc6194eaca8d408eb92817b441.1920x1080.jpg",
+   "page": "https://store.steampowered.com/app/1614440/",
+   "source": "Steam 상점 화면",
+   "credit": "© Squid Shock Studios · Humble Games"
+  }
+ ]
+}
