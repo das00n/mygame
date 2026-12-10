@@ -123,7 +123,8 @@ main { padding-block: 22px 72px; }
 .decided { background: var(--surface); border-left: 3px solid var(--seal); border-radius: 3px; padding: 14px 16px; display: grid; gap: 12px; margin-bottom: 20px; }
 .decided h2 { font-size: 18px; }
 .decided blockquote { margin: 0; font-family: var(--display); font-size: 16px; max-width: 70ch; }
-.decided .row { display: grid; grid-template-columns: 4.6em minmax(0, 1fr); gap: 10px; align-items: start; }
+.decided .row { display: grid; grid-template-columns: 8.4em minmax(0, 1fr); gap: 10px; align-items: start; }
+.decided .earlier { color: var(--muted); font-size: 12.5px; max-width: 78ch; }
 .decided .row > b { padding-top: 2px; }
 .decided .pics { display: flex; flex-wrap: wrap; gap: 8px; }
 .decided .pics button { border: 0; padding: 0; background: none; cursor: zoom-in; width: 156px; text-align: left; color: inherit; font: inherit; }
@@ -430,9 +431,9 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
   (() => {  // 정한 화풍
     const st = D.style, box = $('decided');
     box.append(el('h2', '', '정한 화풍 · ' + st.decided), el('blockquote', '', st.words));
-    const pick = (ref) => { const [id, n] = ref.split(':'), w = works.get(id); return w ? { w, s: (w.shots || [])[(Number(n) || 1) - 1] } : null; };  // "E1:2" = E1의 둘째 그림
-    const all = [...st.base, ...st.ink].map(pick).filter((x) => x && x.s).map((x) => x.s.id);
-    [['바탕', st.base], ['먹 가미', st.ink]].forEach(([k, refs]) => {
+    const pick = (ref) => { const [id, n] = ref.split(':'), w = works.get(id) || chars.get(id); return w ? { w, s: (w.shots || [])[(Number(n) || 1) - 1] } : null; };  // "E1:2" = E1의 둘째 그림
+    const all = st.rows.flatMap(([, refs]) => refs).map(pick).filter((x) => x && x.s).map((x) => x.s.id);
+    st.rows.forEach(([k, refs]) => {
       const row = el('div', 'row'), pics = el('div', 'pics'); row.append(el('b', '', k));
       refs.forEach((ref) => {
         const x = pick(ref); if (!x) return;
@@ -442,6 +443,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
       row.append(pics); box.append(row);
     });
     box.append(el('p', 'read', st.reading));
+    if (st.earlier) box.append(el('p', 'earlier', '먼저 낸 방향(' + st.earlier.decided + ', 바뀜): ' + st.earlier.words));
   })();
   let cMed = '전체', cRole = '전체';
   const chipRow = (host, list, get, set) => list.forEach((c) => {

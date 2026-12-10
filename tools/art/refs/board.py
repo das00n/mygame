@@ -109,16 +109,17 @@ def main():
     if pk:  # 고른 것만: 그림과 작품 이름만 남긴다
         byid = {w['id']: w for d in data['dirs'] for w in d['works']}
         byid.update({c['id']: c for c in chars})
-        items = []
-        for i in pk['ids']:
+        def entry(i):
             if i in byid and byid[i].get('shots'):
-                items.append(dict(id=i, t=byid[i]['t'], pics=[dict(src=f'cimg/{s["id"]}.jpg', w=s['w'], h=s['h'], what=s['what'], credit=s['credit'], source=s['source'], page=s['page']) for s in byid[i]['shots']]))
-            else:
-                x = next((t for t in trad if t['id'] == i), None)
-                if x:
-                    items.append(dict(id=i, t=x['t'], pics=[dict(src=f'img/{i}.jpg', w=x['w'], h=x['h'], what=x['desc'], credit=x['attr'], source=x['holderShort'], page=x['src'])]))
-        data, name = dict(picked=pk['picked'], items=items), 'picks.template.html'
-        print(f'고른 것 {len(items)}/{len(pk["ids"])}건 · 그림 {sum(len(i["pics"]) for i in items)}장')
+                return dict(id=i, t=byid[i]['t'], pics=[dict(src=f'cimg/{s["id"]}.jpg', w=s['w'], h=s['h'], what=s['what'], credit=s['credit'], source=s['source'], page=s['page']) for s in byid[i]['shots']])
+            x = next((t for t in trad if t['id'] == i), None)
+            if x:
+                return dict(id=i, t=x['t'], pics=[dict(src=f'img/{i}.jpg', w=x['w'], h=x['h'], what=x['desc'], credit=x['attr'], source=x['holderShort'], page=x['src'])])
+        groups = pk.get('groups') or [dict(name='고른 것', ids=pk['ids'], per=2)]
+        groups = [dict(g, items=[e for e in map(entry, g['ids']) if e]) for g in groups]
+        data, name = dict(picked=pk['picked'], decided=pk.get('decided'), decision=pk.get('decision'), groups=groups), 'picks.template.html'
+        n = [it for g in groups for it in g['items']]
+        print(f'고른 것 {len(n)}/{len(pk["ids"])}건 · 묶음 {len(groups)}개 · 그림 {sum(len(i["pics"]) for i in n)}장')
     tpl = open(os.path.join(os.path.dirname(__file__), name), encoding='utf-8').read()
     html = tpl.replace('/*__DATA__*/', json.dumps(data, ensure_ascii=False).replace('<', '\\u003c'))
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)

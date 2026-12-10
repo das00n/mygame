@@ -3,19 +3,41 @@
  "checked": "2026-12-10",
  "style": {
   "decided": "2026-12-10",
-  "words": "화풍 자체는 Wolfwalkers, The Mooseman 등을 참고해서 깔끔하면서도 신비한 이미지를 유지한다. Nishan Shaman, Darkest Dungeon, Okami, 「가구야 공주 이야기」의 달리는 장면이나 토탈워 삼국같이 먹을 가미한다.",
-  "base": [
-   "B2",
-   "B4"
+  "words": "KA06으로 화풍 결정, 캐릭터 풍도 KA06으로, 인터페이스나 화면 구성에는 C4와 KG03 참고하고 먹 요소는 제한적으로 포인트에만 사용",
+  "rows": [
+   [
+    "화풍 · 캐릭터",
+    [
+     "KA06:1",
+     "KA06:2",
+     "KA06:3",
+     "KA06:4"
+    ]
+   ],
+   [
+    "인터페이스 · 화면",
+    [
+     "C4:3",
+     "C4:4",
+     "KG03:3",
+     "KG03:4"
+    ]
+   ],
+   [
+    "먹 — 포인트에만",
+    [
+     "E7:1",
+     "E1:2",
+     "KA06:10"
+    ]
+   ]
   ],
-  "ink": [
-   "C4",
-   "D1:2",
-   "E1:2",
-   "A4",
-   "E7"
-  ],
-  "reading": "(해석 · 제안) 바탕은 평면 도형 · 또렷한 실루엣 · 절제된 세부다. 먹은 다섯 가지로 얹는다 — 오린 듯한 검은 실루엣, 고인 검정 덩어리, 붓 획, 거칠어지는 목탄선, 번지는 먹 테두리. 인물의 면은 깔끔하게 두고 먹은 윤곽의 일부 · 그림자 · 배경 · 감정이 커지는 순간에 쓴다."
+  "reading": "(해석 · 제안) 세 층으로 나눈다. 인물은 헤이케 이야기처럼 평면 색면 + 가는 갈색 선, 무대는 니샨 샤먼처럼 장면마다 한 색조의 오림 실루엣 겹, 인터페이스는 Hauntii처럼 가는 선과 한 색. 먹은 카드를 쓰는 순간 · 보스와 해원의 순간 · 제목 글씨에만 쓴다.",
+  "earlier": {
+   "decided": "2026-12-10",
+   "words": "화풍 자체는 Wolfwalkers, The Mooseman 등을 참고해서 깔끔하면서도 신비한 이미지를 유지한다. Nishan Shaman, Darkest Dungeon, Okami, 「가구야 공주 이야기」의 달리는 장면이나 토탈워 삼국같이 먹을 가미한다.",
+   "note": "같은 날 먼저 낸 방향. 위 결정으로 바뀌었다"
+  }
  },
  "rule": "저작권이 있는 화면 · 스틸 · 표지다. 그림 파일은 저장소에 넣지 않고 주소만 둔다. 비공개 레퍼런스 보드에서 방향을 보는 데만 쓴다. 인물의 생김을 그대로 옮기지 않는다 — 실루엣을 짜는 법 · 복식을 줄이는 법 · 선과 색의 규칙만 가져온다.",
  "how": "python3 -I tools/art/refs/fetch_contemporary.py <저장소 밖 폴더> → board.py <출력 폴더> <그 폴더>",
@@ -192,6 +214,48 @@
      "n": 2,
      "what": "언덕 위의 유령과 선으로 그린 사물들",
      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_d927663e035f6e79ac6d8b0ec6973adbcb03d026.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2060790/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 3,
+     "what": "성장 화면 — 별자리처럼 점과 선으로 이은 도형, 오른쪽에 검은 둥근 판의 항목(선으로 그린 아이콘 + 작은 대문자 제목)",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_04ea1ed1a9ce974c1475ce64ea7b1bef34eb0df8.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2060790/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 4,
+     "what": "지도 — 검은 바탕에 흰 점묘 선, 장소 카드는 검은 둥근 판에 제목 · 점선 · 별 표식",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_9a0e644e276c573eb0672fd11b094e1f2ee79848.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2060790/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 5,
+     "what": "대화창 — 장면 위에 얹은 검은 둥근 네모, 흰 글자, 오른쪽 아래 작은 「계속」",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_63c9e455a084f4f52efbfb2fc7a3abfa4c698d3e.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2060790/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 6,
+     "what": "구매 확인 — 작은 짙은 판에 아이콘과 값, 화살표 단추 둘",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_afbef0f13f3ed7c3f2b519eae3f4a84ec49cd5a3.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2060790/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 7,
+     "what": "필드 화면 — 왼쪽 위 붓 자국 모양의 검은 판 하나에 자원 · 체력을 모았다",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_36babb1634239e715efdd550d8d35da1f2cd35be.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2060790/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 8,
+     "what": "장소 이름 — 가운데 위에 작은 대문자 제목과 가는 가로줄",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_64dc126e5bfcaa9374287894683995c5048112f8.1920x1080.jpg",
      "page": "https://store.steampowered.com/app/2060790/",
      "source": "Steam 상점 화면"
     }
@@ -1768,11 +1832,19 @@
    "credit": "© 「平家物語」製作委員会",
    "links": [
     {
-     "label": "Asmik Ace 공식 유튜브",
+     "label": "Asmik Ace 공식 PV",
      "url": "https://www.youtube.com/watch?v=ZW40VnNrowY"
     },
     {
-     "label": "アニメハック",
+     "label": "Asmik Ace 공식 PV(15초)",
+     "url": "https://www.youtube.com/watch?v=5tPHx3vtJwg"
+    },
+    {
+     "label": "Crunchyroll 공식 클립",
+     "url": "https://www.youtube.com/watch?v=jNzuObEqMfU"
+    },
+    {
+     "label": "アニメハック 기사",
      "url": "https://anime.eiga.com/news/114229"
     }
    ],
@@ -1793,17 +1865,17 @@
      "look": "둥근 얼굴과 굵은 눈썹, 연두 옷, 노랑 바탕에 적갈색 띠가 감긴 가로피리. 얼굴과 손이 큰 단색 면으로 정리되어 있다 (관찰)."
     }
    ],
-   "look": "그림자가 거의 없는 평면 색면과 가늘고 부드러운 선, 낮은 채도의 배경 (관찰). 높은 관모와 품 넓은 옷을 큰 단색 덩어리로 정리해 실루엣으로 신분을 구분한다 (관찰). 물에 비친 세 사람의 뒷모습처럼 여백이 큰 구도가 보인다 (관찰).",
-   "borrow": "① 잽이(악사)의 공식: 악기가 실루엣의 일부가 되고 얼굴은 단순하게. ② '보는 눈'을 한쪽 눈의 색으로만 표시 — 만신·작두박수의 신기(神氣) 표시에 응용. ③ 관모(우리 쪽은 갓·전립·고깔)의 윤곽으로 신분과 직능을 구분. ④ 흰 머리·흰 옷 + 검은 배경으로 이승을 떠난 상태를 표현(2번 그림).",
-   "avoid": "헤이안 시대 복식을 그대로 가져오지 않는다. 파스텔 서정 톤만으로는 먹 터치와 합쳤을 때 힘이 빠질 수 있어 먹 면적을 따로 확보해야 한다.",
+   "look": "그늘이 한 단계뿐인 평면 색면에 가늘고 굵기가 고른 짙은 갈색 선이다. 얼굴 안의 선은 눈 · 눈썹 · 코 두 획 · 입 정도이고 볼에 둥근 홍조 면을 얹는다. 머리카락과 옷은 큰 단색 덩어리이고, 빛은 윤곽을 따라 밝은 띠 하나로 넣는다. 배경은 부드러운 수채풍 하늘 · 숲 · 물이며, 밤 장면은 인물까지 남색 한 색조로 덮는다. 불꽃은 끝이 붓 획처럼 갈라지는 평면 주황 모양이다 (관찰).",
+   "borrow": "정한 화풍 · 캐릭터의 기준(2026-12-10 결정). ① 평면 색면 + 그늘 한 단계 + 가는 갈색 선. ② 얼굴은 덜 그리고 코 · 눈썹 · 머리 모양의 과장으로 인물을 가른다. ③ 쓰개가 실루엣의 꼭대기를 정한다 → 갓 · 전립 · 고깔 · 탈 · 삿갓. ④ 악기를 든 손이 실루엣의 중심 → 잽이(장구 · 피리 · 해금). ⑤ 흰 머리 · 흰 옷 + 빛 원 → 넋 · 신이 내린 순간. ⑥ 장면의 색조가 인물까지 덮는다.",
+   "avoid": "이 작품의 상징은 가져오지 않는다 — 소녀의 두 색 눈, 헤이안 관모 · 투구, 비파, 도리이 · 벚꽃. 우리 것(갓 · 전립, 장구 · 징 · 피리, 오방색 천)으로 바꾼다. 파스텔 서정만으로는 원귀의 공포가 빠진다 — 먹 포인트와 무대의 어둠으로 보탠다.",
    "roles": [
     "악사·광대",
     "무당",
     "사냥꾼·군졸",
     "원귀"
    ],
-   "fit": 4,
-   "fit_reason": "깨끗한 평면 도형과 절제된 디테일, 조용한 정서가 기준과 맞고, 악사와 '보는 눈'이라는 소재가 우리 배역과 겹친다. 먹·붓 터치는 없다.",
+   "fit": 5,
+   "fit_reason": "디자이너가 정한 화풍 · 캐릭터의 기준(2026-12-10)",
    "uncertain": [
     "공식 사이트(heike-anime.asmik-ace.co.jp)는 이 세션의 네트워크에서 열리지 않아(프록시 502 / 호스트 미허용) 확인하지 못했다. 그래서 official_url에는 직접 확인한 Asmik Ace 공식 유튜브 PV를 넣었다.",
     "후보 목록에 없던 추가 작품이다.",
@@ -1812,18 +1884,81 @@
    ],
    "images": [
     {
-     "n": 1,
-     "what": "대나무 숲에서 눈을 비비는 Biwa — 검은 단발, 청록색 한쪽 눈, 주황빛 붉은 옷",
+     "what": "대나무 숲의 소녀 — 평면 색면, 가는 갈색 선, 볼의 둥근 홍조",
      "url": "https://i.ytimg.com/vi/ZW40VnNrowY/maxres2.jpg",
      "page": "https://www.youtube.com/watch?v=ZW40VnNrowY",
-     "source": "배급사 공식 유튜브(Asmik Ace) PV 자동 생성 프레임"
+     "source": "Asmik Ace 공식 유튜브 영상 장면",
+     "n": 1
     },
     {
-     "n": 2,
-     "what": "검은 배경 앞, 흰 긴 머리와 흰 옷의 인물 — 눈을 반쯤 감고 선은 거의 보이지 않는다",
+     "what": "늙은 승려 클로즈업 — 피부 · 옷 모두 그늘 한 단계, 윤곽을 따라 밝은 띠 하나",
+     "url": "https://i.ytimg.com/vi/5tPHx3vtJwg/maxres1.jpg",
+     "page": "https://www.youtube.com/watch?v=5tPHx3vtJwg",
+     "source": "Asmik Ace 공식 유튜브 영상 장면",
+     "n": 2
+    },
+    {
+     "what": "비파를 타는 흰 머리 · 흰 옷의 소녀 — 붉은 소매 덩어리, 빛 원, 물결선 (신이 내린 듯한 순간)",
+     "url": "https://i.ytimg.com/vi/jNzuObEqMfU/maxres2.jpg",
+     "page": "https://www.youtube.com/watch?v=jNzuObEqMfU",
+     "source": "Crunchyroll 공식 유튜브 영상 장면",
+     "n": 3
+    },
+    {
+     "what": "배 위의 무사 — 투구와 갑옷도 큰 평면 덩어리, 뒤는 흐린 청회색 바다",
+     "url": "https://i.ytimg.com/vi/jNzuObEqMfU/maxres3.jpg",
+     "page": "https://www.youtube.com/watch?v=jNzuObEqMfU",
+     "source": "Crunchyroll 공식 유튜브 영상 장면",
+     "n": 4
+    },
+    {
+     "what": "술자리의 사람들 — 옷은 단색 덩어리, 사람마다 코 · 눈썹 · 웃음을 과장해 구별",
+     "url": "https://i.ytimg.com/vi/ZW40VnNrowY/maxres1.jpg",
+     "page": "https://www.youtube.com/watch?v=ZW40VnNrowY",
+     "source": "Asmik Ace 공식 유튜브 영상 장면",
+     "n": 5
+    },
+    {
+     "what": "하늘 앞의 관리 — 얼굴 선 몇 개, 청회색 옷, 부드러운 수채풍 구름",
+     "url": "https://i.ytimg.com/vi/iL0Nh-Ir4Y8/maxres2.jpg",
+     "page": "https://www.youtube.com/watch?v=iL0Nh-Ir4Y8",
+     "source": "Asmik Ace 공식 유튜브 영상 장면",
+     "n": 6
+    },
+    {
+     "what": "가로피리를 부는 아이 — 악기를 든 손이 화면의 중심",
+     "url": "https://i.ytimg.com/vi/n27irsU7x6c/maxres2.jpg",
+     "page": "https://www.youtube.com/watch?v=n27irsU7x6c",
+     "source": "Asmik Ace 공식 유튜브 영상 장면",
+     "n": 7
+    },
+    {
+     "what": "나무 바닥 위의 소녀 — 검은 머리카락이 한 덩어리 면",
+     "url": "https://i.ytimg.com/vi/n27irsU7x6c/maxres1.jpg",
+     "page": "https://www.youtube.com/watch?v=n27irsU7x6c",
+     "source": "Asmik Ace 공식 유튜브 영상 장면",
+     "n": 8
+    },
+    {
+     "what": "검은 바탕의 흰 머리 · 흰 옷 인물 — 선이 거의 사라진다",
      "url": "https://i.ytimg.com/vi/fkP6WV5IWog/maxres2.jpg",
      "page": "https://www.youtube.com/watch?v=fkP6WV5IWog",
-     "source": "배급사 공식 유튜브(Asmik Ace) 엔딩 영상 자동 생성 프레임"
+     "source": "Asmik Ace 공식 유튜브 영상 장면",
+     "n": 9
+    },
+    {
+     "what": "횃불을 든 무사 — 끝이 붓 획처럼 갈라지는 평면 주황 불꽃",
+     "url": "https://i.ytimg.com/vi/jNzuObEqMfU/maxres1.jpg",
+     "page": "https://www.youtube.com/watch?v=jNzuObEqMfU",
+     "source": "Crunchyroll 공식 유튜브 영상 장면",
+     "n": 10
+    },
+    {
+     "what": "반딧불 밤 숲의 남자 — 인물까지 남색 한 색조로 덮인 밤 장면",
+     "url": "https://i.ytimg.com/vi/ZW40VnNrowY/maxres3.jpg",
+     "page": "https://www.youtube.com/watch?v=ZW40VnNrowY",
+     "source": "Asmik Ace 공식 유튜브 영상 장면",
+     "n": 11
     }
    ]
   },
