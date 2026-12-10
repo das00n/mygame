@@ -110,6 +110,25 @@ main { padding-block: 22px 72px; }
 .work dd { margin: 0; }
 .work .links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; }
 .work .fit { font: 500 12px var(--mono); color: var(--muted); }
+.work .who { margin: 0; display: grid; gap: 6px; font-size: 13.5px; }
+.work .who div { display: block; }
+.work .who dt { font-weight: 600; }
+.work .who dd { margin: 0; color: var(--muted); }
+.work .tags { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.work .tags span { font: 500 11.5px var(--mono); border: 1px solid var(--rule); border-radius: 2px; padding: 1px 6px; }
+
+/* 캐릭터: 정한 화풍 */
+.decided { background: var(--surface); border-left: 3px solid var(--seal); border-radius: 3px; padding: 14px 16px; display: grid; gap: 12px; margin-bottom: 20px; }
+.decided h2 { font-size: 18px; }
+.decided blockquote { margin: 0; font-family: var(--display); font-size: 16px; max-width: 70ch; }
+.decided .row { display: grid; grid-template-columns: 4.6em minmax(0, 1fr); gap: 10px; align-items: start; }
+.decided .row > b { padding-top: 2px; }
+.decided .pics { display: flex; flex-wrap: wrap; gap: 8px; }
+.decided .pics button { border: 0; padding: 0; background: none; cursor: zoom-in; width: 156px; text-align: left; color: inherit; font: inherit; }
+.decided .pics img { width: 156px; height: 88px; object-fit: cover; display: block; background: var(--mat); border-radius: 2px; }
+.decided .pics span { display: block; font-size: 12px; color: var(--muted); padding-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.decided .read { color: var(--muted); font-size: 13.5px; max-width: 78ch; }
+.filters.sub { margin-top: -6px; }
 
 /* 고른 것 */
 .picked { display: grid; gap: 22px; max-width: 900px; }
@@ -144,7 +163,10 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
 
 @media (max-width: 760px) {
   .bundle { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "strip" "body"; grid-template-rows: auto; gap: 14px 0; }
-  .tab { padding: 6px 9px; } .tab .lg { display: none; }
+  .tab { padding: 6px 7px; font-size: 14px; } .tab .lg { display: none; }
+  .decided .row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .decided .pics button, .decided .pics img { width: 100%; } .decided .pics { display: grid; grid-template-columns: 1fr 1fr; }
+  .decided .pics img { height: auto; aspect-ratio: 16 / 9; }
   .strip .cell { height: 150px; }
   .grid { columns: 2 150px; column-gap: 12px; }
   .lb { grid-template-columns: minmax(0, 1fr); overflow: auto; }
@@ -156,13 +178,14 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
 
 <div class="wrap head">
   <h1>저승굿 레퍼런스 보드</h1>
-  <p>화풍을 새로 그리기 전에, 손으로 그린 실제 그림부터 본다. 전통 원전은 자유 라이선스 그림만 모았고, 동시대 작품은 화면 두 장씩과 링크를 둔다.</p>
+  <p>화풍을 새로 그리기 전에, 손으로 그린 실제 그림부터 본다. 전통 원전은 자유 라이선스 그림만 모았고, 동시대 작품과 캐릭터 레퍼런스는 화면 두 장씩과 링크를 둔다.</p>
   <p class="how">마음에 드는 그림의 <b>擇</b> 칸을 눌러 낙관을 찍는다. 찍은 그림이 Gemini 앱에 올릴 「화풍 참고 묶음」이 된다.</p>
 </div>
 <nav class="nav" aria-label="보기"><div class="wrap">
   <button class="tab" data-view="bundles"><span class="lg">화풍 </span>묶음<span class="n" id="n-bundles"></span></button>
   <button class="tab" data-view="traditional">전통<span class="lg"> 원전</span><span class="n" id="n-trad"></span></button>
   <button class="tab" data-view="contemporary">동시대<span class="lg"> 작품</span><span class="n" id="n-cont"></span></button>
+  <button class="tab" data-view="characters">캐릭터<span class="n" id="n-chars"></span></button>
   <button class="tab picks" data-view="picks">고른 것<span class="n" id="n-picks">0</span></button>
   <span class="save" id="save" role="status"></span>
 </div></nav>
@@ -180,10 +203,18 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
     <p class="lead">잘 만든 게임 · 애니메이션을 일곱 방향으로 나눴다. 작품마다 화풍이 잘 보이는 화면을 두 장씩 실었다. 누르면 크게 보인다. 이 그림들은 각 제작사의 저작물이라 이 보드 안에서 방향을 보는 데만 쓴다. 점수는 조사자의 판단이다(톤 · 전투 가독성 · 소규모 제작, 5점 만점).</p>
     <div id="dirs"></div>
   </section>
+  <section class="view" id="v-characters" hidden>
+    <div class="decided" id="decided"></div>
+    <p class="lead">정한 화풍에 어울리는 인물과 존재를 게임 · 웹툰 · 애니메이션에서 골랐다. 생김을 옮기려는 것이 아니라 실루엣을 짜는 법, 복식을 줄이는 법, 선과 색의 규칙을 보려는 것이다. 「적합」은 정한 화풍과 얼마나 맞는지에 대한 조사자의 판단이다(5점 만점).</p>
+    <div class="filters" id="cf-medium" role="group" aria-label="매체"></div>
+    <div class="filters sub" id="cf-role" role="group" aria-label="우리 배역"></div>
+    <div class="works" id="chars"></div>
+  </section>
   <section class="view" id="v-picks" hidden>
     <div class="picked">
       <div><h2>전통 원전</h2><ul id="p-trad"></ul></div>
       <div><h2>동시대 작품</h2><ul id="p-cont"></ul></div>
+      <div><h2>캐릭터 레퍼런스</h2><ul id="p-chars"></ul></div>
       <div><h2><label for="note">메모</label></h2>
         <textarea id="note" placeholder="예: 선은 기산 풍속화처럼, 색은 무신도보다 가라앉게. 원귀는 넋전처럼 종이로."></textarea></div>
       <div><button class="copy" id="copy" type="button">목록 복사</button>
@@ -217,8 +248,13 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const trad = new Map(D.trad.map((x) => [x.id, x]));
   const works = new Map(D.dirs.flatMap((d) => d.works.map((w) => [w.id, w])));
-  const shots = new Map(D.dirs.flatMap((d) => d.works.flatMap((w) => (w.shots || []).map((s) => [s.id, { s, w, d }]))));
-  const known = (id) => trad.has(id) || works.has(id);
+  const chars = new Map(D.chars.map((c) => [c.id, c]));
+  const shots = new Map([
+    ...D.dirs.flatMap((d) => d.works.flatMap((w) => (w.shots || []).map((s) => [s.id, { s, w, tag: d.k + ' 방향' }]))),
+    ...D.chars.flatMap((c) => (c.shots || []).map((s) => [s.id, { s, w: c, tag: c.medium }])),
+  ]);
+  const contShots = D.dirs.flatMap((d) => d.works.flatMap((w) => (w.shots || []).map((s) => s.id)));
+  const known = (id) => trad.has(id) || works.has(id) || chars.has(id);
   const LIC = { 'CC0': 'CC0', 'Public Domain': '퍼블릭 도메인', 'KOGL Type 1': '공공누리 제1유형', 'CC BY 4.0': 'CC BY 4.0' };
   const USE = { 'card illustration': '카드 삽화', 'hero costume': '영웅 복식', 'colour palette': '색', 'mood': '분위기', 'ghost design': '원귀 디자인', 'UI pattern': 'UI 문양', 'background': '배경' };
 
@@ -249,7 +285,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
   function paint() {
     document.querySelectorAll('[data-pick]').forEach((b) => {
       const on = picks.has(b.dataset.pick); b.setAttribute('aria-pressed', String(on));
-      const name = (trad.get(b.dataset.pick) || works.get(b.dataset.pick) || {}).t || '';
+      const name = (trad.get(b.dataset.pick) || works.get(b.dataset.pick) || chars.get(b.dataset.pick) || {}).t || '';
       b.setAttribute('aria-label', name + (on ? ' — 고름, 누르면 뺀다' : ' — 고르기'));
     });
     $('n-picks').textContent = picks.size;
@@ -263,7 +299,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
     const c = shots.get(lbList[lbAt]);
     if (c) {  // 동시대 작품의 화면: 권리자 · 출처를 함께 보인다
       $('lb-img').src = 'cimg/' + c.s.id + '.jpg'; $('lb-img').alt = c.w.t + ' — ' + c.s.what;
-      $('lb-id').textContent = c.w.id + ' · ' + c.d.k + ' 방향'; $('lb-lic').textContent = '저작권 있음';
+      $('lb-id').textContent = c.w.id + ' · ' + c.tag; $('lb-lic').textContent = '저작권 있음';
       $('lb-t').textContent = c.w.t; $('lb-en').textContent = c.s.what;
       $('lb-m').textContent = c.w.meta; $('lb-desc').textContent = c.w.look;
       $('lb-note').textContent = '빌릴 것: ' + c.w.borrow; $('lb-note').hidden = !c.w.borrow;
@@ -367,7 +403,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
         w.shots.forEach((s) => {
           const b = el('button'), im = el('img'); b.type = 'button'; b.setAttribute('aria-label', w.t + ' — ' + s.what + ' 크게 보기');
           im.src = 'cthumb/' + s.id + '.jpg'; im.alt = ''; im.loading = 'lazy';
-          b.append(im); b.addEventListener('click', () => openLb([...shots.keys()], s.id)); box.append(b);
+          b.append(im); b.addEventListener('click', () => openLb(contShots, s.id)); box.append(b);
         });
         c.append(box);
       }
@@ -383,11 +419,63 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
   });
   $('n-cont').textContent = works.size;
 
+  // ---- 캐릭터 레퍼런스 ----
+  const shotBtn = (s, title, list) => {
+    const b = el('button'), im = el('img'); b.type = 'button'; b.setAttribute('aria-label', title + ' — ' + s.what + ' 크게 보기');
+    im.src = 'cthumb/' + s.id + '.jpg'; im.alt = ''; im.loading = 'lazy';
+    b.append(im); b.addEventListener('click', () => openLb(list(), s.id)); return b;
+  };
+  (() => {  // 정한 화풍
+    const st = D.style, box = $('decided');
+    box.append(el('h2', '', '정한 화풍 · ' + st.decided), el('blockquote', '', st.words));
+    const pick = (ref) => { const [id, n] = ref.split(':'), w = works.get(id); return w ? { w, s: (w.shots || [])[(Number(n) || 1) - 1] } : null; };  // "E1:2" = E1의 둘째 그림
+    const all = [...st.base, ...st.ink].map(pick).filter((x) => x && x.s).map((x) => x.s.id);
+    [['바탕', st.base], ['먹 가미', st.ink]].forEach(([k, refs]) => {
+      const row = el('div', 'row'), pics = el('div', 'pics'); row.append(el('b', '', k));
+      refs.forEach((ref) => {
+        const x = pick(ref); if (!x) return;
+        if (x.s) { const b = shotBtn(x.s, x.w.t, () => all); b.append(el('span', '', x.w.t)); pics.append(b); }
+        else pics.append(el('span', '', x.w.t));
+      });
+      row.append(pics); box.append(row);
+    });
+    box.append(el('p', 'read', st.reading));
+  })();
+  let cMed = '전체', cRole = '전체';
+  const chipRow = (host, list, get, set) => list.forEach((c) => {
+    const b = el('button', 'chip', c); b.type = 'button'; b.setAttribute('aria-pressed', String(c === get()));
+    b.addEventListener('click', () => { set(c); $(host).querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); renderChars(); });
+    $(host).append(b);
+  });
+  chipRow('cf-medium', ['전체', ...new Set(D.chars.map((c) => c.medium))], () => cMed, (v) => { cMed = v; });
+  chipRow('cf-role', ['전체', ...D.roles], () => cRole, (v) => { cRole = v; });
+  function renderChars() {
+    const list = D.chars.filter((c) => (cMed === '전체' || c.medium === cMed) && (cRole === '전체' || c.roles.includes(cRole)));
+    const ids = () => list.flatMap((c) => (c.shots || []).map((s) => s.id));
+    $('chars').replaceChildren(...(list.length ? list.map((c) => {
+      const card = el('article', 'work'), top = el('div', 'top'), tt = el('div');
+      if (c.shots && c.shots.length) { const box = el('div', 'shots'); c.shots.forEach((s) => box.append(shotBtn(s, c.t, ids))); card.append(box); }
+      tt.append(el('h3', '', c.t), el('p', 'meta', [c.medium, c.en, c.meta].filter(Boolean).join(' · '))); top.append(tt, sealBtn(c.id)); card.append(top, el('p', 'look', c.look));
+      const who = el('dl', 'who');
+      c.who.forEach((p) => { const r = el('div'); r.append(el('dt', '', p.name + (p.role ? ' — ' + p.role : '')), el('dd', '', p.look)); who.append(r); });
+      card.append(who);
+      const dl = el('dl');
+      [['빌릴 것', c.borrow], ['피할 것', c.avoid]].forEach(([k, v]) => { if (!v) return; const r = el('div'); r.append(el('dt', 'lbl', k), el('dd', '', v)); dl.append(r); });
+      const tags = el('p', 'tags'); c.roles.forEach((r) => tags.append(el('span', '', r)));
+      const ln = el('p', 'links');
+      c.links.forEach((l) => { if (!/^https:\/\//.test(l.url)) return; const a = el('a', '', l.label); a.href = l.url; a.target = '_blank'; a.rel = 'noopener'; ln.append(a); });
+      card.append(dl, tags, ln, el('p', 'fit', '적합 ' + c.fit + '/5 — ' + c.why)); return card;
+    }) : [el('p', 'empty', '이 조건에 맞는 항목이 없습니다.')]));
+    paint();
+  }
+  $('n-chars').textContent = D.chars.length;
+
   // ---- 고른 것 ----
   function listText() {
-    const t = [...picks].filter((i) => trad.has(i)).sort(), c = [...picks].filter((i) => works.has(i)).sort();
+    const t = [...picks].filter((i) => trad.has(i)).sort(), c = [...picks].filter((i) => works.has(i)).sort(), k = [...picks].filter((i) => chars.has(i)).sort();
     return ['[저승굿 레퍼런스 — 고른 것]', '전통 원전 ' + t.length + '점: ' + (t.map((i) => i + ' ' + trad.get(i).t).join(', ') || '없음'),
-      '동시대 작품 ' + c.length + '편: ' + (c.map((i) => i + ' ' + works.get(i).t).join(', ') || '없음'), '메모: ' + (note.trim() || '없음')].join('\n');
+      '동시대 작품 ' + c.length + '편: ' + (c.map((i) => i + ' ' + works.get(i).t).join(', ') || '없음'),
+      '캐릭터 레퍼런스 ' + k.length + '건: ' + (k.map((i) => i + ' ' + chars.get(i).t).join(', ') || '없음'), '메모: ' + (note.trim() || '없음')].join('\n');
   }
   function renderPicks() {
     const row = (id, title, sub, img) => {
@@ -396,7 +484,9 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
       mid.append(el('span', 'id', img ? id : sub), document.createTextNode(title)); x.addEventListener('click', () => toggle(id, false));
       li.append(mid, x); return li;
     };
-    const t = [...picks].filter((i) => trad.has(i)).sort(), c = [...picks].filter((i) => works.has(i)).sort();
+    const t = [...picks].filter((i) => trad.has(i)).sort(), c = [...picks].filter((i) => works.has(i)).sort(), k = [...picks].filter((i) => chars.has(i)).sort();
+    const first = (x) => (x.shots || [])[0] && 'cthumb/' + x.shots[0].id + '.jpg';
+    $('p-chars').replaceChildren(...(k.length ? k.map((i) => row(i, chars.get(i).t, chars.get(i).medium, first(chars.get(i)))) : [el('li', 'empty', '아직 없습니다.')]));
     $('p-trad').replaceChildren(...(t.length ? t.map((i) => row(i, trad.get(i).t, '', 'thumb/' + i + '.jpg')) : [el('li', 'empty', '아직 없습니다. 그림의 擇 칸을 눌러 고릅니다.')]));
     $('p-cont').replaceChildren(...(c.length ? c.map((i) => row(i, works.get(i).t, i.charAt(0) + ' 방향', (works.get(i).shots || [])[0] && 'cthumb/' + works.get(i).shots[0].id + '.jpg')) : [el('li', 'empty', '아직 없습니다.')]));
     $('out').textContent = listText();
@@ -410,7 +500,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
   });
 
   // ---- 보기 전환(해시) ----
-  const VIEWS = ['bundles', 'traditional', 'contemporary', 'picks'];
+  const VIEWS = ['bundles', 'traditional', 'contemporary', 'characters', 'picks'];
   function route() {
     const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'bundles';
     VIEWS.forEach((n) => { $('v-' + n).hidden = n !== v; });
@@ -418,7 +508,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
   }
   document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => { go(t.dataset.view); window.scrollTo(0, 0); }));
   addEventListener('hashchange', route);
-  renderGrid(); route();
+  renderGrid(); renderChars(); route();
 
   // ---- 저장소 연결 ----
   status('이 기기에 저장됩니다');

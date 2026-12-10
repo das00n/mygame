@@ -1,8 +1,8 @@
-"""동시대 작품 참고 그림 받기 — 저작권이 있는 홍보 화면 · 스틸이라 레포 밖 폴더에만 둔다.
+"""동시대 작품 · 캐릭터 레퍼런스의 참고 그림 받기 — 저작권이 있는 홍보 화면 · 스틸이라 레포 밖 폴더에만 둔다.
 
 실행: python3 -I tools/art/refs/fetch_contemporary.py <레포 밖 빈 폴더>
   → <폴더>/<작품 id>-<n>.jpg (긴 변 1280px). 이미 있는 파일은 건너뛴다.
-입력: docs/research/style-refs/contemporary-images.json (주소 · 권리자 · 출처)
+입력: docs/research/style-refs/contemporary-images.json · characters.json (주소 · 권리자 · 출처)
 그다음: python3 -I tools/art/refs/board.py <출력 폴더> <이 폴더>
 """
 import io
@@ -36,7 +36,10 @@ def main():
     if out.startswith(ROOT + os.sep):
         sys.exit('레포 안에는 받지 않는다. 레포 밖 폴더를 준다.')
     os.makedirs(out, exist_ok=True)
-    items = json.load(open(os.path.join(ROOT, 'docs/research/style-refs/contemporary-images.json'), encoding='utf-8'))['items']
+    refs = os.path.join(ROOT, 'docs/research/style-refs')
+    items = json.load(open(os.path.join(refs, 'contemporary-images.json'), encoding='utf-8'))['items']
+    for c in json.load(open(os.path.join(refs, 'characters.json'), encoding='utf-8'))['items']:
+        items += [dict(im, work=c['id']) for im in c['images']]
     bad = 0
     for it in items:
         name = f'{it["work"]}-{it["n"]}.jpg'

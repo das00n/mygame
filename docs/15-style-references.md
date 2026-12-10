@@ -1,8 +1,8 @@
 # 화풍 레퍼런스 — 그리기 전에 실제 그림부터 본다
 
-> 작성 2026-12-07 · 상태: **레퍼런스 수집 완료 — 디자이너가 묶음 · 낱장을 고르기를 기다린다**
+> 작성 2026-12-07 · 상태: **화풍 방향 결정(2026-12-10) → 캐릭터 디자인 레퍼런스 수집 중**
 > 계기: 코드 시안 10종이 모두 물렸고(「손으로 만든 결이 없다」), Google AI Studio API 경로는 선불 크레딧 문제로 접었다. 디자이너 결정: **Gemini 구독(앱)과 Claude로 풀되, 화풍을 그리지 말고 레퍼런스부터 찾는다.**
-> 관계: [전통 원전 목록](research/style-refs/traditional.md)(93항목 · 라이선스 근거) · [동시대 작품 목록](research/style-refs/contemporary.md)(7방향 36편, 링크) · [동시대 그림 주소 목록](research/style-refs/contemporary-images.json)(작품마다 2장) · [Gemini 앱 작업 흐름](research/style-refs/gemini-workflow.md) · [화풍 연구](13-style-study.md) · [그래픽 제작 경로 조사](14-graphics-pipeline-research.md)
+> 관계: [전통 원전 목록](research/style-refs/traditional.md)(93항목 · 라이선스 근거) · [동시대 작품 목록](research/style-refs/contemporary.md)(7방향 37편, 링크) · [동시대 그림 주소 목록](research/style-refs/contemporary-images.json)(작품마다 2장) · [Gemini 앱 작업 흐름](research/style-refs/gemini-workflow.md) · [화풍 연구](13-style-study.md) · [그래픽 제작 경로 조사](14-graphics-pipeline-research.md)
 > 그림으로 보는 판: **레퍼런스 보드** <https://claude.ai/artifact/Qn1Py92oBSiisWVfRaDQhU> (비공개 링크 — 그림을 크게 열어 보고 낙관(擇)으로 고른다)
 
 ---
@@ -12,8 +12,9 @@
 | 갈래 | 수 | 어디 있나 | 저장소에 그림을 두는가 |
 |---|---:|---|---|
 | 전통 원전 — 자유 라이선스 그림 · 유물 | 81점(목록은 93항목) | [docs/design/references/traditional/](design/references/traditional/) · 출처 장부 [sources.json](design/references/sources.json) | **둔다.** CC0 · 퍼블릭 도메인 · 공공누리 제1유형만. 긴 변 1600px 사본 |
-| 동시대 작품 — 게임 · 애니메이션 | 36편, 7방향 · 그림 72장 | [contemporary.md](research/style-refs/contemporary.md) · 그림 주소 [contemporary-images.json](research/style-refs/contemporary-images.json) | **두지 않는다.** 저작권이 있어 저장소에는 링크와 그림 주소만 둔다. 그림은 보드에만 작품마다 2장(긴 변 1280px) 싣는다 |
+| 동시대 작품 — 게임 · 애니메이션 | 37편, 7방향 · 그림 74장 | [contemporary.md](research/style-refs/contemporary.md) · 그림 주소 [contemporary-images.json](research/style-refs/contemporary-images.json) | **두지 않는다.** 저작권이 있어 저장소에는 링크와 그림 주소만 둔다. 그림은 보드에만 작품마다 2장(긴 변 1280px) 싣는다 |
 | 화풍 묶음 — 위 둘을 같은 그림 언어끼리 | 5개 | [bundles.json](design/references/bundles.json) | — |
+| 캐릭터 디자인 레퍼런스 — 게임 · 웹툰 · 애니메이션 | §4 | [characters.json](research/style-refs/characters.json) | **두지 않는다.** 동시대 작품과 같다 — 주소만, 그림은 보드에만 |
 
 전통 원전의 소장처: LACMA 20 · 국립중앙박물관 20(기산풍속화첩 도판 13 포함) · 클리블랜드 18 · 메트로폴리탄 17 · 국립민속박물관 5 · 영국도서관 1.
 
@@ -55,14 +56,63 @@
 - 지화 · 신칼 · 무당 부채 · 방울 · 무복 사진: 쓸 수 있는 이미지를 못 찾았다. 국립민속박물관 무복 1점은 라이선스만 확인했고 그림을 못 받았다.
 - 신윤복 「무녀신무」(굿판 배치가 가장 또렷하다)와 통도사 감로탱은 소장처의 개방 표시가 없어 저장소에 넣지 않았다. 링크는 [traditional.md](research/style-refs/traditional.md)에 있다.
 
-## 3. 쓰는 법
+## 3. 정한 화풍 (디자이너 결정 2026-12-10)
+
+> 「화풍 자체는 Wolfwalkers, The Mooseman 등을 참고해서 깔끔하면서도 신비한 이미지를 유지한다. Nishan Shaman, Darkest Dungeon, Okami, (「가구야 공주 이야기」의 달리는 장면)이나 토탈워 삼국같이 먹을 가미한다.」
+
+| 층 | 기준 작품(보드 id) | 거기서 보이는 것 |
+|---|---|---|
+| **바탕 — 깔끔 · 신비** | 「Wolfwalkers」(B2) · The Mooseman(B4) | 평면 도형, 또렷한 실루엣, 절제된 세부. Wolfwalkers는 각진 목판화 선(마을)과 둥근 연필선(숲) 두 체계를 쓴다. The Mooseman은 검은 실루엣과 유물 문양만으로 저승을 그린다 |
+| **먹 가미** | 「尼山萨满 Nishan Shaman」(C4) · Darkest Dungeon(D1) · Okami(E1) · 「가구야 공주 이야기」 달리는 장면(A4) · Total War: THREE KINGDOMS(E7, 이번에 추가) | 오린 듯한 검은 실루엣 · 고인 검정 덩어리 · 붓 획 · 감정이 커질 때 거칠어지는 목탄선 · 화선지 위에 번지는 먹 테두리 |
+
+아래는 이 결정을 작업 규칙으로 옮겨 본 **해석이자 제안**이다. 디자이너가 확정한 것은 위 인용문까지다.
+
+- 인물의 면은 깔끔하게 둔다. 먹은 네 자리에 쓴다 — 윤곽의 일부, 그림자 덩어리, 배경과 테두리의 번짐, 감정이 커지는 순간의 선.
+- 지금까지의 조사 권고(1의 선 + 2의 형태 + 3의 재료)와 견주면, 형태는 묶음 2(무신도 · 민화)의 평면 그대로이고 선이 담채의 가는 선에서 **굵기가 변하는 먹선**으로 바뀐다. 묶음 5(수묵)는 배경 전용에서 인물 주변까지 넓어진다.
+- 일곱 방향으로는 **B가 바탕, D · E가 양념**이다. 조사에서 B는 "흉내로 보일 위험"이 가장 낮았고 E는 가장 높았다(Okami · 중국 수묵 게임이 먼저 떠오른다). 먹은 "가미"에 그치게 하고, 한국 근거(무신도의 윤곽선 · 감로탱의 먹선 · 꼭두의 칠)를 앞에 세운다.
+- 남은 결정: 출시 픽셀 정책([14 §6.3](14-graphics-pipeline-research.md)), 작가 테스트, 최종 엔진.
+
+## 4. 캐릭터 디자인 레퍼런스
+
+정한 화풍에 어울리는 인물과 존재를 게임 · 웹툰 · 애니메이션에서 찾았다. 우리 배역(영웅 8 · 원귀 · 보스 · 신령)에 어디가 참고되는지 꼬리표를 달았다. 자료는 [characters.json](research/style-refs/characters.json), 그림은 보드의 「캐릭터」 탭에 있다.
+
+**보는 법**: 인물의 생김을 옮기지 않는다. 실루엣을 짜는 법, 복식을 줄이는 법, 선과 색의 규칙만 본다. 「(관찰)」은 그림을 직접 보고 적은 것이고 「(출처)」는 글에서 온 것이다. 「적합」은 정한 화풍과 얼마나 맞는지에 대한 조사자의 판단이다.
+
+### 4.1 게임 14건
+
+| id | 작품 | 개발 | 참고되는 배역 | 적합 | 한 줄 |
+|---|---|---|---|---:|---|
+| KG01 | **사망여각** | Rootless Studio | 원귀 · 무리 · 보스 | 4 | 한국 저승 소재 + 흑백 농담 + 또렷한 윤곽. 소재가 겹치는 가장 가까운 게임이다. 선은 먹보다 만화 펜선에 가깝다 |
+| KG02 | **Year Walk** | Simogo | 원귀 · 신령·영물 | 5 | 민속 존재를 최소한의 도형으로 그렸다. 깔끔하고 조용히 무섭다 |
+| KG03 | **Hauntii** | Moonloop Games | 원귀 · 무리 · 신령·영물 | 4 | 저승을 선화와 두 가지 색으로만 그린다. 깔끔 · 신비 쪽의 끝 |
+| KG04 | **GetsuFumaDen: Undying Moon** | KONAMI | 보스 · 원귀 | 4 | 먹선과 판화 문양으로 그린 거대 보스. 「먹 가미」의 센 쪽 끝 |
+| KG05 | **Apotheon** | Alientrap | 사냥꾼·군졸 · 보스 | 4 | 유물(그리스 도기)의 인물 양식을 그대로 캐릭터 문법으로 썼다 — The Mooseman과 같은 길 |
+| KG06 | **Jotun: Valhalla Edition** | Thunder Lotus | 보스 | 4 | 손그림 프레임 애니로 그린 신화 속 거인. 보스의 크기와 단순함의 기준 |
+| KG07 | **Röki** | Polygon Treehouse | 신령·영물 · 보스 | 4 | 윤곽선 없는 평면 도형으로 그린 설화 속 큰 존재. 깔끔 · 신비 |
+| KG08 | **鬼谷八荒 Tale of Immortal** | 鬼谷工作室 | 무당 · 신령·영물 | 4 | 수묵 배경 위의 먹선 인물. 먹과 인물을 한 화면에 놓은 예 |
+| KG09 | **Pyre** | Supergiant Games | 무당 · 악사·광대 | 3 | 세 명이 치르는 의례 경기와 가면 쓴 인물들. 틀은 닮았고 색은 다르다 |
+| KG10 | **Vambrace: Cold Soul** | Devespresso Games | 사냥꾼·군졸 · 신령·영물 | 3 | 측면 파티 전투 화면과 먹선 사건 삽화. 대화 초상은 화풍이 다르다 |
+| KG11 | **Kunitsu-Gami: Path of the Goddess** | CAPCOM | 무당 · 악사·광대 | 2 | 의례 복식과 탈의 구성은 좋은 참고지만 3D 사실 렌더라 화풍은 다르다 |
+| KG12 | **Bladed Fury** | NEXT Studios | 보스 | 3 | 그림 병풍 앞의 탈 얼굴 보스. 이펙트는 과하다 |
+| KG13 | **Don't Starve** | Klei Entertainment | 원귀 · 사냥꾼·군졸 | 3 | 긁은 펜 선의 손맛과 과장된 비례. 톤은 고딕 만화 |
+| KG14 | **Slay the Spire 2** | Mega Crit | 사냥꾼·군졸 | 2 | 화풍이 아니라 장르 기준 — 카드 전투 화면에서 인물이 읽히는 크기 |
+
+먼저 볼 것: **사망여각**(한국 저승을 흑백 농담으로 — 소재가 가장 가깝고, 그래서 겹치지 않게 봐야 한다) · **Year Walk**(원귀를 덜 그려서 무섭게) · **Hauntii**(넋을 선과 두 색으로) · **GetsuFumaDen**(보스를 먹선과 문양으로).
+
+이미 보드의 「동시대 작품」에 있는 것 가운데 인물 참고로 다시 볼 것: 「Wolfwalkers」의 두 주인공(각진 선의 로빈 · 둥근 선의 메브 — 한 화면 안의 두 선 체계) · The Mooseman의 샤먼 실루엣 · 「Nishan Shaman」의 종이오리기 무당 · Darkest Dungeon의 직업별 실루엣 · Hades의 대화 초상 · 「모노노케」의 약장수 · 「Kubo」의 가면 쓴 자매.
+
+### 4.2 웹툰 · 4.3 애니메이션
+
+조사 중이다(2026-12-10). 끝나는 대로 이 절과 `characters.json` · 보드에 넣는다.
+
+## 5. 쓰는 법
 
 1. **디자이너가 보드에서 고른다.** 묶음을 통째로 고르거나 그림을 낱장으로 고른다. 고른 것과 메모는 보드에 저장되고 Claude가 읽는다(저장이 안 되면 「고른 것」의 목록 복사).
 2. **고른 그림으로 「화풍 참고 묶음」을 만든다.** 화풍마다 3~5장. 저장소의 1600px 사본을 그대로 쓴다.
 3. **Gemini 앱에 올린다.** 한 번에 파일 10개까지다. 스케치 1장 + 참고 3~5장을 올리고, 장마다 역할을 적는다(구도는 스케치, 화풍은 참고 그림). 여러 장을 뽑을 때는 같은 구독의 Flow를 쓴다. 자세한 절차는 [gemini-workflow.md](research/style-refs/gemini-workflow.md).
 4. **결과를 저장소로 되돌린다.** 16:9로 뽑아 16:10으로 자르고 「AI 시안 · 출시 금지」를 박아 `docs/design/ai-lab/`에 둔다(받는 도구는 다음 작업).
 
-## 4. 지키는 것
+## 6. 지키는 것
 
 - **기법만 가져온다.** 선 · 색 · 재질 · 구도의 밀도. 신의 얼굴과 도상, 실제 지역 탈, 실제 부적 문자는 베끼지 않는다([11-card-art §4.3](11-card-art.md)).
 - **재판 구도는 쓰지 않는다.** 시왕도 · 업경대는 색과 불꽃만 참고한다.
@@ -72,17 +122,18 @@
 - **동시대 작품의 그림은 보드 안에서만 본다.** 저장소 · 게임 빌드 · 상점 · 밖으로 나가는 자료에 넣지 않는다. 보드를 여러 사람에게 공개로 돌릴 때는 이 그림들을 빼고 다시 만든다(`board.py`에 그림 폴더를 주지 않으면 링크만 남는다). Gemini에 화풍 참고로 올리는 그림은 전통 원전으로 한다 — 동시대 작품은 방향을 정하는 데 쓴다(권고).
 - 이 폴더의 사본은 참고 자료다. 게임에 들어가는 그림은 사람이 그리고 [provenance.json](../data/art/provenance.json)에 적는다.
 
-## 5. 도구
+## 7. 도구
 
 | 도구 | 하는 일 |
 |---|---|
 | `python3 -I tools/art/refs/fetch.py --raw <임시 폴더>` | 목록의 ✅ 항목을 라이선스 재확인 후 받아 1600px 사본과 출처 장부를 만든다. `--local <폴더>`는 브라우저로 미리 받은 e뮤지엄 도판을 쓴다 |
-| `python3 -I tools/art/refs/fetch_contemporary.py <저장소 밖 폴더>` | 동시대 작품 그림 72장을 주소 목록대로 받아 1280px 사본으로 둔다. 저장소 안 폴더는 거부한다 |
+| `python3 -I tools/art/refs/fetch_contemporary.py <저장소 밖 폴더>` | 동시대 작품 · 캐릭터 레퍼런스의 그림을 주소 목록대로 받아 1280px 사본으로 둔다. 저장소 안 폴더는 거부한다 |
 | `python3 -I tools/art/refs/board.py <출력 폴더> [동시대 그림 폴더]` | 레퍼런스 보드(index.html + thumb/ + img/)를 만든다. 그림 폴더를 주면 cthumb/ + cimg/도 만든다 |
 
-## 6. 변경 기록
+## 8. 변경 기록
 
 | 날짜 | 변경 |
 |---|---|
+| 2026-12-10 | **디자이너가 화풍 방향을 정했다**(§3): 바탕 Wolfwalkers · The Mooseman, 먹 가미. Total War: THREE KINGDOMS를 동시대 목록에 추가(E7). 캐릭터 디자인 레퍼런스 수집 시작 — 게임 14건(§4), 보드에 「캐릭터」 탭 |
 | 2026-12-08 | 동시대 작품 36편에 그림 2장씩(72장)을 보드에 실었다. 저장소에는 그림 주소 목록만 둔다. 「오늘이」 화풍은 감독 공식 영상 장면으로 처음 확인했다 |
 | 2026-12-07 | 첫 판. 전통 원전 81점 사본 · 출처 장부, 동시대 36편, 묶음 5개, 레퍼런스 보드 게시. 기산풍속화첩 도판 13장(무당굿 · 상여 행렬 · 제상 · 승려 바라춤 등) |

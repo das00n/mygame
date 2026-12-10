@@ -1,0 +1,739 @@
+{
+ "title": "캐릭터 디자인 레퍼런스 — 게임 · 웹툰 · 애니메이션",
+ "checked": "2026-12-10",
+ "style": {
+  "decided": "2026-12-10",
+  "words": "화풍 자체는 Wolfwalkers, The Mooseman 등을 참고해서 깔끔하면서도 신비한 이미지를 유지한다. Nishan Shaman, Darkest Dungeon, Okami, 「가구야 공주 이야기」의 달리는 장면이나 토탈워 삼국같이 먹을 가미한다.",
+  "base": [
+   "B2",
+   "B4"
+  ],
+  "ink": [
+   "C4",
+   "D1:2",
+   "E1:2",
+   "A4",
+   "E7"
+  ],
+  "reading": "(해석 · 제안) 바탕은 평면 도형 · 또렷한 실루엣 · 절제된 세부다. 먹은 다섯 가지로 얹는다 — 오린 듯한 검은 실루엣, 고인 검정 덩어리, 붓 획, 거칠어지는 목탄선, 번지는 먹 테두리. 인물의 면은 깔끔하게 두고 먹은 윤곽의 일부 · 그림자 · 배경 · 감정이 커지는 순간에 쓴다."
+ },
+ "rule": "저작권이 있는 화면 · 스틸 · 표지다. 그림 파일은 저장소에 넣지 않고 주소만 둔다. 비공개 레퍼런스 보드에서 방향을 보는 데만 쓴다. 인물의 생김을 그대로 옮기지 않는다 — 실루엣을 짜는 법 · 복식을 줄이는 법 · 선과 색의 규칙만 가져온다.",
+ "how": "python3 -I tools/art/refs/fetch_contemporary.py <저장소 밖 폴더> → board.py <출력 폴더> <그 폴더>",
+ "roles": [
+  "무당",
+  "악사·광대",
+  "사냥꾼·군졸",
+  "저승사자",
+  "원귀",
+  "무리",
+  "보스",
+  "신령·영물"
+ ],
+ "fields": {
+  "id": "KG 게임 · KW 웹툰 · KA 애니메이션",
+  "characters[].look": "(관찰) = 그림을 보고 적음 · (출처) = 글 출처",
+  "fit": "정한 화풍과의 적합 1~5(조사자 판단)",
+  "roles": "우리 배역 중 어디에 참고가 되는가",
+  "images": "그림 주소 · 실린 페이지 · 출처 종류 · 무엇이 보이는가"
+ },
+ "items": [
+  {
+   "id": "KG01",
+   "medium": "게임",
+   "title": "사망여각",
+   "title_en": "8Doors: Arum's Afterlife Adventure",
+   "meta": "2021-04-07 · Rootless Studio · PC",
+   "credit": "© Rootless Studio · NEOWIZ",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/668550/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "아름(Arum)",
+     "role": "아버지의 넋을 찾아 저승에 들어간 소녀(상점 소개)",
+     "look": "큰 머리에 모자, 작은 몸. 굵은 윤곽선의 흑백 인물이다 (관찰)"
+    },
+    {
+     "name": "돼지 얼굴의 큰 적",
+     "role": "길을 막는 저승의 존재",
+     "look": "주인공의 네 배 크기. 흰 몸통에 붉은 날 하나가 화면을 가른다 (관찰)"
+    },
+    {
+     "name": "제사상 앞의 넋들",
+     "role": "무리",
+     "look": "고깔을 쓴 듯한 반투명 흰 덩어리. 얼굴은 점 두 개뿐이다 (관찰)"
+    }
+   ],
+   "look": "화면 전체가 흑백 · 회색 농담이고 색은 빨강 하나다. 산과 구름은 종이 결이 있는 평면 회색, 인물은 굵은 윤곽선의 만화풍이다. 제사상 · 저승 건물 같은 한국 소재가 그대로 나온다. 한국 설화가 바탕이라고 상점 소개가 밝힌다.",
+   "borrow": "무채색 + 한 색 규칙 · 가장 단순한 원귀 = 반투명 흰 덩어리에 점 두 개 · 제사상을 무대 소품으로 · 큰 적과 작은 영웅의 크기 대비",
+   "avoid": "소재(한국 저승)와 팔레트(흑백 + 빨강)가 모두 겹친다. 같은 팔레트를 쓰면 따라 한 것으로 보인다 — 우리 색은 무신도 · 감로탱에서 따로 잡는다 · 만화 펜선은 우리 먹선과 다르다",
+   "roles": [
+    "원귀",
+    "무리",
+    "보스"
+   ],
+   "fit": 4,
+   "fit_reason": "한국 저승 소재 + 흑백 농담 + 또렷한 윤곽. 소재가 겹치는 가장 가까운 게임이다. 선은 먹보다 만화 펜선에 가깝다",
+   "images": [
+    {
+     "n": 1,
+     "what": "회색 산 · 구름 앞에서 붉은 날을 휘두르는 큰 적과 작은 주인공",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/ss_5d6d3aa65c805c17381dbe73301468cb168c88a2.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/668550/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "제사상 앞에 늘어선 반투명한 흰 넋들",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/ss_cdb3bfc30a9daa98f0358ce38fc787d494ee27a2.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/668550/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG02",
+   "medium": "게임",
+   "title": "Year Walk",
+   "title_en": null,
+   "meta": "2014-03-06 · Simogo · PC",
+   "credit": "© Simogo",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/269050/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "말 머리의 존재",
+     "role": "숲에서 만나는 민속 존재",
+     "look": "양복 차림의 긴 검은 몸에 흰 말 머리. 눈 숲의 옅은 색 위에 검은 세로 실루엣으로 선다 (관찰)"
+    },
+    {
+     "name": "빛나는 표식의 형상",
+     "role": "어둠 속에 선 존재",
+     "look": "온몸이 검고 가슴에 열쇠 모양 빛만 뚫려 있다. 머리에 가지 같은 관 (관찰)"
+    }
+   ],
+   "look": "19세기 스웨덴 설화가 바탕이다(상점 소개). 눈 숲은 흰 면과 검은 나무 기둥뿐이고, 존재들은 얼굴 대신 실루엣과 표식 하나로 구별된다. 게임 안 도감은 연필 스케치다.",
+   "borrow": "원귀를 \"덜 그려서\" 무섭게 — 실루엣 + 표식 하나 · 사람 옷을 입은 비인간이라는 어긋남 · 도감(해원록)을 손그림 스케치로",
+   "avoid": "북유럽 설화 도상(말 머리 · 까마귀)은 가져오지 않는다",
+   "roles": [
+    "원귀",
+    "신령·영물"
+   ],
+   "fit": 5,
+   "fit_reason": "민속 존재를 최소한의 도형으로 그렸다. 깔끔하고 조용히 무섭다",
+   "images": [
+    {
+     "n": 1,
+     "what": "눈 숲에 선 말 머리의 존재",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269050/ss_d3c0c1521fdaea60c4273ad4a1bba7861f0bb44b.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/269050/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "가슴에 빛나는 표식이 뚫린 검은 형상",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269050/ss_33f850a2a6de566515bde7fd179be9baa2871482.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/269050/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG03",
+   "medium": "게임",
+   "title": "Hauntii",
+   "title_en": null,
+   "meta": "2024-05-23 · Moonloop Games · PC",
+   "credit": "© Moonloop Games · Balor Games",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/2060790/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "작은 유령",
+     "role": "저승을 여행하는 주인공(상점 소개)",
+     "look": "물방울 같은 작은 몸에 눈 두 개. 선으로만 그렸다 (관찰)"
+    },
+    {
+     "name": "긴 옷의 존재들",
+     "role": "저승의 주민",
+     "look": "삼각형으로 퍼지는 긴 옷, 머리 장식. 사람보다 훨씬 크다 (관찰)"
+    }
+   ],
+   "look": "장면마다 바탕색 하나와 선 색 하나만 쓴다. 인물 · 건물 · 풀이 모두 같은 굵기의 손 선이다. 명암이 없어 판화나 선각처럼 보인다.",
+   "borrow": "색 수를 줄여 신비함을 만든다 · 넋을 무섭지 않게 그리는 법 · 큰 존재는 긴 삼각 실루엣",
+   "avoid": "귀여움이 앞서면 애도와 공포가 빠진다 · 선만으로는 카드 전투에서 아군과 적이 덜 갈린다",
+   "roles": [
+    "원귀",
+    "무리",
+    "신령·영물"
+   ],
+   "fit": 4,
+   "fit_reason": "저승을 선화와 두 가지 색으로만 그린다. 깔끔 · 신비 쪽의 끝",
+   "images": [
+    {
+     "n": 1,
+     "what": "긴 옷을 입은 큰 존재들",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_0a8625aa7807c51992548129da32428bf909e44d.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2060790/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "언덕 위의 유령과 선으로 그린 사물들",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060790/ss_d927663e035f6e79ac6d8b0ec6973adbcb03d026.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2060790/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG04",
+   "medium": "게임",
+   "title": "GetsuFumaDen: Undying Moon",
+   "title_en": null,
+   "meta": "2022-02-16 · KONAMI · GuruGuru · PC",
+   "credit": "© Konami Digital Entertainment",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/1323470/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "해골 거인",
+     "role": "보스",
+     "look": "화면 절반을 채우는 뼈대, 굵고 떨리는 먹 윤곽선 (관찰)"
+    },
+    {
+     "name": "머리 여럿 달린 용",
+     "role": "보스",
+     "look": "비늘과 수염을 선으로 촘촘히 새겼다. 청회색 한 계열 (관찰)"
+    }
+   ],
+   "look": "우키요에 판화처럼 굵은 윤곽선과 파도 · 구름 문양으로 화면을 채운다. 주인공은 작고 보스는 크다. 종이 결이 화면 전체에 깔려 있다.",
+   "borrow": "보스를 선과 문양으로 크게 — 면보다 선이 무서움을 만든다 · 종이 결 필터 · 보스마다 색 계열 하나",
+   "avoid": "우키요에 문양과 일본 요괴 도상은 일본풍으로 읽힌다 · 화면 밀도가 높아 카드 전투의 정보와 부딪친다",
+   "roles": [
+    "보스",
+    "원귀"
+   ],
+   "fit": 4,
+   "fit_reason": "먹선과 판화 문양으로 그린 거대 보스. 「먹 가미」의 센 쪽 끝",
+   "images": [
+    {
+     "n": 1,
+     "what": "해골 거인 — 굵은 먹 윤곽선",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1323470/ss_3da65b381cb1c54e423df21606726cddacbf404d.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/1323470/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "머리 여럿 달린 용",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1323470/ss_67965b5fb094746fa4aa9c680469b2a6738c619a.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/1323470/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG05",
+   "medium": "게임",
+   "title": "Apotheon",
+   "title_en": null,
+   "meta": "2015-02-03 · Alientrap · PC",
+   "credit": "© Alientrap",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/208750/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "도기 속 전사들",
+     "role": "주인공과 적",
+     "look": "검은 측면 실루엣에 긁어낸 가는 선. 방패 · 창 · 투구가 윤곽만으로 읽힌다 (관찰)"
+    }
+   ],
+   "look": "고대 그리스 흑화식 도기를 화면으로 옮겼다. 주황 · 황토 바탕, 검은 인물, 띠 문양. 인물은 모두 측면이다.",
+   "borrow": "원전 미술의 인물 비례와 자세를 통째로 빌리는 법 → 우리는 감로탱 · 무신도 · 꼭두의 인물 · 측면 실루엣만으로 직업이 읽히게",
+   "avoid": "그리스 도기 문양 · 인물이 작아 표정이 없다",
+   "roles": [
+    "사냥꾼·군졸",
+    "보스"
+   ],
+   "fit": 4,
+   "fit_reason": "유물(그리스 도기)의 인물 양식을 그대로 캐릭터 문법으로 썼다 — The Mooseman과 같은 길",
+   "images": [
+    {
+     "n": 1,
+     "what": "집 안의 검은 실루엣 인물들",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208750/ss_df8b36c85c86d64ab234d5581e2e9073f438bf0a.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/208750/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "신전 앞의 전투 — 주황 바탕과 띠 문양",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208750/ss_4c9be1f95ecb4e62abdd07c029bf0c7a7909fc17.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/208750/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG06",
+   "medium": "게임",
+   "title": "Jotun: Valhalla Edition",
+   "title_en": null,
+   "meta": "2015-09-29 · Thunder Lotus · PC",
+   "credit": "© Thunder Lotus",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/323580/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "토라(Thora)",
+     "role": "발할라에 들려고 신들에게 자신을 증명하는 전사(상점 소개)",
+     "look": "화면에서 손톱만 한 크기. 붉은 머리와 도끼만 보인다 (관찰)"
+    },
+    {
+     "name": "거인들",
+     "role": "보스",
+     "look": "서리 거인은 푸른 덩어리와 흰 갈기, 숲의 거인은 뿌리가 뻗은 둥근 몸. 재질 하나로 구별된다 (관찰)"
+    }
+   ],
+   "look": "또렷한 윤곽선과 평면 채색의 손그림. 거인은 화면을 가득 채우고 주인공은 아주 작다.",
+   "borrow": "보스와 영웅의 크기 대비 · 보스 한 명 = 큰 덩어리 + 재질 특징 하나 → 뱃사공 · 상여 · 장수",
+   "avoid": "윤곽선이 고르고 색이 밝아 동화처럼 보인다 — 먹의 떨림이 없다",
+   "roles": [
+    "보스"
+   ],
+   "fit": 4,
+   "fit_reason": "손그림 프레임 애니로 그린 신화 속 거인. 보스의 크기와 단순함의 기준",
+   "images": [
+    {
+     "n": 1,
+     "what": "눈보라 속의 서리 거인",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323580/ss_f766ced69d8d793cd717252699b106d7b7d2eafb.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/323580/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "뿌리가 뻗은 숲의 거인",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323580/ss_37cdc2d431f56bf2b35c72d675c017908f7821a7.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/323580/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG07",
+   "medium": "게임",
+   "title": "Röki",
+   "title_en": null,
+   "meta": "2020-07-23 · Polygon Treehouse · PC",
+   "credit": "© Polygon Treehouse · United Label",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/1067540/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "트롤",
+     "role": "숲의 존재",
+     "look": "흰 털 덩어리, 작은 눈, 주인공의 서너 배 크기 (관찰)"
+    },
+    {
+     "name": "큰 까마귀",
+     "role": "수호자",
+     "look": "날개를 편 검은 좌우 대칭 실루엣 (관찰)"
+    }
+   ],
+   "look": "선 없이 면으로만 그린다. 눈 덮인 숲의 푸른 그늘과 옅은 분홍. 괴물은 무섭기보다 쓸쓸하다(상점 소개: 잊힌 괴물들, 상실의 이야기).",
+   "borrow": "신령 · 영물을 둥근 덩어리와 작은 눈으로 — 싸우는 대상이 아닌 존재(손님)의 인상 · 대칭 실루엣",
+   "avoid": "동화 톤 · 북유럽 도상",
+   "roles": [
+    "신령·영물",
+    "보스"
+   ],
+   "fit": 4,
+   "fit_reason": "윤곽선 없는 평면 도형으로 그린 설화 속 큰 존재. 깔끔 · 신비",
+   "images": [
+    {
+     "n": 1,
+     "what": "날개를 편 큰 까마귀",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1067540/ss_75008aa8233265910c814f6f67897ea157acc185.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/1067540/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "다리 밑의 흰 트롤",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1067540/ss_16fbde8706bbc9e07a3d466bb404b7b8d3d2c031.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/1067540/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG08",
+   "medium": "게임",
+   "title": "鬼谷八荒 Tale of Immortal",
+   "title_en": "Tale of Immortal",
+   "meta": "2023-05-26 · 鬼谷工作室 · PC",
+   "credit": "© 鬼谷工作室 · Lightning Games",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/1468810/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "대화 장면의 인물들",
+     "role": "수행자",
+     "look": "가는 먹선 윤곽에 옅은 채색, 반신 초상. 배경의 먹 번짐과 붓 결을 같이 쓴다 (관찰)"
+    },
+    {
+     "name": "먹으로 그린 짐승",
+     "role": "산해경의 짐승(상점 소개)",
+     "look": "붓 자국이 보이는 흑백 그림 한 장으로 등장한다 (관찰)"
+    }
+   ],
+   "look": "화선지 색 바탕에 먹 번짐 산수. UI 틀도 먹 테두리다. 인물은 선이 가늘고 색이 옅다.",
+   "borrow": "초상 = 먹선 + 담채, 배경 = 번짐으로 층을 나눈다 · 짐승 · 신령은 먹 그림 한 장으로 · 먹 테두리 UI",
+   "avoid": "일부 인물은 매끈한 미형 일러스트와 노출이 많은 차림으로 흐른다 — 따르지 않는다 · 선협풍 의상",
+   "roles": [
+    "무당",
+    "신령·영물"
+   ],
+   "fit": 4,
+   "fit_reason": "수묵 배경 위의 먹선 인물. 먹과 인물을 한 화면에 놓은 예",
+   "images": [
+    {
+     "n": 1,
+     "what": "수묵 배경 앞의 인물 대화 장면",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468810/ss_c23c5f387299c9f1d310cf940b56ce1f73ef0492.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/1468810/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "먹으로 그린 짐승 그림",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468810/ss_0a531795c0dba88c9c1cf0a020b1ecf6731719a8.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/1468810/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG09",
+   "medium": "게임",
+   "title": "Pyre",
+   "title_en": null,
+   "meta": "2017-07-25 · Supergiant Games · PC",
+   "credit": "© Supergiant Games",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/462770/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "추방자들",
+     "role": "의례 경기에 나서는 무리(상점 소개)",
+     "look": "뿔 · 긴 옷 · 작은 짐승 등 인물마다 실루엣이 하나씩 다르다. 굵은 윤곽과 칠한 색의 초상 (관찰)"
+    }
+   ],
+   "look": "칠한 일러스트 초상과 평면 배경. 가면과 예복이 인물의 신분을 말한다. 색은 채도가 아주 높다.",
+   "borrow": "3인 파티 · 의례라는 틀에서 인물을 구별하는 법 — 한 사람에 실루엣 하나 · 가면과 예복의 단순화",
+   "avoid": "무지개 같은 고채도 팔레트 · 서구 판타지 종족",
+   "roles": [
+    "무당",
+    "악사·광대"
+   ],
+   "fit": 3,
+   "fit_reason": "세 명이 치르는 의례 경기와 가면 쓴 인물들. 틀은 닮았고 색은 다르다",
+   "images": [
+    {
+     "n": 1,
+     "what": "대화 장면의 세 인물",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/462770/ss_067b04e883dbb3a42a399e391b2c750adb095317.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/462770/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "인물 화면 — 가면과 예복",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/462770/ss_135d50dc1f4ce620a92eb960a0649980a9c33990.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/462770/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG10",
+   "medium": "게임",
+   "title": "Vambrace: Cold Soul",
+   "title_en": null,
+   "meta": "2019-05-28 · Devespresso Games · PC",
+   "credit": "© Devespresso Games · Headup",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/904380/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "파티 4인",
+     "role": "원정대",
+     "look": "측면으로 늘어선 전신. 굵은 윤곽선으로 서로 겹쳐도 갈린다 (관찰)"
+    },
+    {
+     "name": "사건 삽화의 짐승",
+     "role": "마주치는 존재",
+     "look": "거친 먹선에 파랑 한 색 (관찰)"
+    }
+   ],
+   "look": "전투는 Darkest Dungeon식 측면 화면. 사건 삽화는 굵은 먹선에 한 색을 얹었다.",
+   "borrow": "측면 파티 화면의 윤곽 굵기와 간격 · 사건(방 이벤트) 삽화를 먹선 + 한 색으로 싸게",
+   "avoid": "대화 초상은 매끈한 미형 일러스트다 — 정한 화풍과 반대쪽",
+   "roles": [
+    "사냥꾼·군졸",
+    "신령·영물"
+   ],
+   "fit": 3,
+   "fit_reason": "측면 파티 전투 화면과 먹선 사건 삽화. 대화 초상은 화풍이 다르다",
+   "images": [
+    {
+     "n": 1,
+     "what": "측면 파티 전투 화면",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904380/ss_a77840c6eeab020783d646a55dd3f150322464a6.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/904380/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "사건 삽화 — 먹선과 파랑",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904380/ss_168bb8e8501c5a94f9b1e8b8544d362496570222.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/904380/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG11",
+   "medium": "게임",
+   "title": "Kunitsu-Gami: Path of the Goddess",
+   "title_en": null,
+   "meta": "2024-07-18 · CAPCOM · PC",
+   "credit": "© CAPCOM",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/2510710/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "무녀와 호위 검사",
+     "role": "산을 정화하는 두 주인공",
+     "look": "흰 예복과 큰 머리 장식의 무녀, 탈로 얼굴을 가린 검사 (관찰)"
+    },
+    {
+     "name": "마을 사람들",
+     "role": "역할을 받는 사람들",
+     "look": "화면 속 카드에는 탈을 쓴 인물이 먹선 그림으로 나온다 (관찰)"
+    }
+   ],
+   "look": "가구라(신에게 바치는 춤)가 바탕이다(상점 소개). 복식은 층이 많고 장식이 섬세하다. 렌더는 사실적인 3D다.",
+   "borrow": "의례 복식을 층(예복 · 끈 · 머리 장식)으로 짜는 법 → 만신 · 작두박수 · 얼굴을 탈로 지워 역할을 말한다 → 탈꾼 · 춤 = 정화",
+   "avoid": "재질 묘사가 사실적이다 — 복식 구성만 본다 · 신토 · 가구라 도상",
+   "roles": [
+    "무당",
+    "악사·광대"
+   ],
+   "fit": 2,
+   "fit_reason": "의례 복식과 탈의 구성은 좋은 참고지만 3D 사실 렌더라 화풍은 다르다",
+   "images": [
+    {
+     "n": 1,
+     "what": "무녀와 탈을 쓴 검사",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2510710/ss_731ea4679484a16558c3b990f5ec7bafaca86902.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2510710/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "탈을 쓴 인물의 먹선 카드",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2510710/ss_32e8c05f994f616f12a72d12b74600b349381ab2.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2510710/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG12",
+   "medium": "게임",
+   "title": "Bladed Fury",
+   "title_en": null,
+   "meta": "2018-12-17 · NEXT Studios · PC",
+   "credit": "© NEXT Studios",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/927250/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "병풍 앞의 거인",
+     "role": "보스",
+     "look": "그림 병풍을 등진 큰 몸. 배경 그림과 한 화면처럼 보인다 (관찰)"
+    },
+    {
+     "name": "탈 얼굴의 괴물",
+     "role": "보스",
+     "look": "청동 탈 같은 얼굴이 사슬에 매달려 있다 (관찰)"
+    }
+   ],
+   "look": "중국 전통 미술풍의 측면 2D 액션(상점 소개). 배경은 병풍 그림 · 목조 건물이고 보스는 화면의 절반이다.",
+   "borrow": "보스 뒤에 그림 병풍을 세워 무대로 만든다 · 얼굴 = 탈인 보스",
+   "avoid": "빛 이펙트가 화면을 덮는다 · 인물 비례가 흔한 2D 액션풍",
+   "roles": [
+    "보스"
+   ],
+   "fit": 3,
+   "fit_reason": "그림 병풍 앞의 탈 얼굴 보스. 이펙트는 과하다",
+   "images": [
+    {
+     "n": 1,
+     "what": "그림 병풍 앞의 보스",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927250/ss_09240a6c2fa1871e41fab745002be5f0ca354582.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/927250/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "사슬에 매달린 탈 얼굴의 괴물",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927250/ss_26ef58fc9a551d8fd2cecbc2a113aae42b201df1.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/927250/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG13",
+   "medium": "게임",
+   "title": "Don't Starve",
+   "title_en": null,
+   "meta": "2013-04-23 · Klei Entertainment · PC",
+   "credit": "© Klei Entertainment",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/219740/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "생존자들",
+     "role": "주인공",
+     "look": "큰 머리에 가는 팔다리, 떨리는 검은 윤곽선. 작은 화면에서도 머리 모양으로 구별된다 (관찰)"
+    }
+   ],
+   "look": "탁한 종이 색 위에 긁은 듯한 펜 선. 나무 · 짐승 · 사람이 같은 선으로 그려진다.",
+   "borrow": "선의 떨림이 손맛을 만든다 · 머리 실루엣 하나로 인물 구별",
+   "avoid": "고딕 만화 톤은 서구 동화풍으로 읽힌다",
+   "roles": [
+    "원귀",
+    "사냥꾼·군졸"
+   ],
+   "fit": 3,
+   "fit_reason": "긁은 펜 선의 손맛과 과장된 비례. 톤은 고딕 만화",
+   "images": [
+    {
+     "n": 1,
+     "what": "주인공과 거미들 — 긁은 펜 선",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219740/ss_3d32a04e77363f3c8179a319de6f90ac1b8b2e0e.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/219740/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "외눈 새와 주인공",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219740/ss_38d4d1b21050fc4b3978fcf65c909260d3673fb7.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/219740/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  },
+  {
+   "id": "KG14",
+   "medium": "게임",
+   "title": "Slay the Spire 2",
+   "title_en": null,
+   "meta": "2026-03-05 · Mega Crit · PC",
+   "credit": "© Mega Crit",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/2868840/"
+    }
+   ],
+   "characters": [
+    {
+     "name": "플레이 인물과 적",
+     "role": "카드 전투",
+     "look": "굵은 윤곽의 만화풍 전신. 손패 위에서도 자세가 읽힌다 (관찰)"
+    }
+   ],
+   "look": "측면 전투와 손패. 사건 장면은 긴 옷의 인물들을 반신으로 보여 준다.",
+   "borrow": "카드 로그라이크 한 화면에서 인물 · 적 · 손패의 크기 비율과 대비",
+   "avoid": "화풍은 서구 카툰이다 — 따르지 않는다",
+   "roles": [
+    "사냥꾼·군졸"
+   ],
+   "fit": 2,
+   "fit_reason": "화풍이 아니라 장르 기준 — 카드 전투 화면에서 인물이 읽히는 크기",
+   "images": [
+    {
+     "n": 1,
+     "what": "측면 전투와 손패",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2868840/",
+     "source": "Steam 상점 화면"
+    },
+    {
+     "n": 2,
+     "what": "사건 장면의 인물들",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.1920x1080.jpg",
+     "page": "https://store.steampowered.com/app/2868840/",
+     "source": "Steam 상점 화면"
+    }
+   ]
+  }
+ ]
+}
