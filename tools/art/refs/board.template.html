@@ -101,6 +101,8 @@ main { padding-block: 22px 72px; }
 .work .shots button { border: 0; padding: 0; background: var(--mat); cursor: zoom-in; display: block; aspect-ratio: 16 / 9; overflow: hidden; }
 .work .shots button:first-child { border-top-left-radius: 3px; } .work .shots button:last-child { border-top-right-radius: 3px; }
 .work .shots img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.work .shots.tall button { aspect-ratio: 4 / 5; }  /* 세로 그림(표지 · 본문 쪽)이 있으면 잘리지 않게 */
+.work .shots.tall img { object-fit: contain; }
 .work .top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: start; }
 .work h3 { font-size: 16.5px; }
 .work .meta { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
@@ -454,7 +456,7 @@ dialog::backdrop { background: rgb(10 14 15 / .78); }
     const ids = () => list.flatMap((c) => (c.shots || []).map((s) => s.id));
     $('chars').replaceChildren(...(list.length ? list.map((c) => {
       const card = el('article', 'work'), top = el('div', 'top'), tt = el('div');
-      if (c.shots && c.shots.length) { const box = el('div', 'shots'); c.shots.forEach((s) => box.append(shotBtn(s, c.t, ids))); card.append(box); }
+      if (c.shots && c.shots.length) { const box = el('div', 'shots' + (c.shots.some((s) => s.tall) ? ' tall' : '')); c.shots.forEach((s) => box.append(shotBtn(s, c.t, ids))); card.append(box); }
       tt.append(el('h3', '', c.t), el('p', 'meta', [c.medium, c.en, c.meta].filter(Boolean).join(' · '))); top.append(tt, sealBtn(c.id)); card.append(top, el('p', 'look', c.look));
       const who = el('dl', 'who');
       c.who.forEach((p) => { const r = el('div'); r.append(el('dt', '', p.name + (p.role ? ' — ' + p.role : '')), el('dd', '', p.look)); who.append(r); });

@@ -97,7 +97,7 @@ def main():
             im = Image.open(p).convert('RGB')
             im.thumbnail((600, 600), Image.LANCZOS)
             im.save(os.path.join(out, 'cthumb', name + '.jpg'), 'JPEG', quality=76, optimize=True)
-            works[it['work']].setdefault('shots', []).append(dict(id=name, what=it['what'], credit=it['credit'], source=it['source'], page=it['page']))
+            works[it['work']].setdefault('shots', []).append(dict(id=name, what=it['what'], credit=it['credit'], source=it['source'], page=it['page'], tall=im.height > im.width * 1.1))
             shots += 1
     tpl = open(os.path.join(os.path.dirname(__file__), 'board.template.html'), encoding='utf-8').read()
     html = tpl.replace('/*__DATA__*/', json.dumps(data, ensure_ascii=False).replace('<', '\\u003c'))
