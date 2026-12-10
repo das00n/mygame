@@ -1,6 +1,7 @@
 """레퍼런스 보드 만들기 — 전통 원전(그림) + 동시대 작품(그림 2장 + 링크) + 캐릭터 레퍼런스 + 화풍 묶음을 한 페이지로.
 
-실행: python3 -I tools/art/refs/board.py <출력 폴더> [동시대 그림 폴더]
+실행: python3 -I tools/art/refs/board.py <출력 폴더> [동시대 그림 폴더] [--picks docs/design/references/picks.json]
+  → --picks 를 주면 고른 것의 그림만 보이는 페이지(picks.template.html)를 만든다
   → <폴더>/index.html · thumb/<id>.jpg(작은 판) · img/<id>.jpg(긴 변 1600px 사본)
   → 동시대 그림 폴더(fetch_contemporary.py 가 레포 밖에 받은 것)를 주면 cthumb/ · cimg/<작품>-<n>.jpg 도 만든다
 입력: docs/research/style-refs/traditional.json · contemporary.md · contemporary-images.json · characters.json, docs/design/references/sources.json · bundles.json · traditional/
@@ -52,8 +53,13 @@ def contemporary():
 
 
 def main():
-    out = sys.argv[1]
-    store = sys.argv[2] if len(sys.argv) > 2 else None
+    args, pk = sys.argv[1:], None
+    if '--picks' in args:
+        i = args.index('--picks')
+        pk = json.load(open(args[i + 1], encoding='utf-8'))
+        del args[i:i + 2]
+    out = args[0]
+    store = args[1] if len(args) > 1 else None
     dirs = ('thumb', 'img') + (('cthumb', 'cimg') if store else ())
     for d in dirs:
         if d.startswith('c'):  # 목록에서 빠진 그림이 남지 않게
@@ -97,15 +103,30 @@ def main():
             im = Image.open(p).convert('RGB')
             im.thumbnail((600, 600), Image.LANCZOS)
             im.save(os.path.join(out, 'cthumb', name + '.jpg'), 'JPEG', quality=76, optimize=True)
-            works[it['work']].setdefault('shots', []).append(dict(id=name, what=it['what'], credit=it['credit'], source=it['source'], page=it['page'], tall=im.height > im.width * 1.1))
+            works[it['work']].setdefault('shots', []).append(dict(id=name, what=it['what'], credit=it['credit'], source=it['source'], page=it['page'], tall=im.height > im.width * 1.1, w=im.width, h=im.height))
             shots += 1
-    tpl = open(os.path.join(os.path.dirname(__file__), 'board.template.html'), encoding='utf-8').read()
+    name = 'board.template.html'
+    if pk:  # 고른 것만: 그림과 작품 이름만 남긴다
+        byid = {w['id']: w for d in data['dirs'] for w in d['works']}
+        byid.update({c['id']: c for c in chars})
+        items = []
+        for i in pk['ids']:
+            if i in byid and byid[i].get('shots'):
+                items.append(dict(id=i, t=byid[i]['t'], pics=[dict(src=f'cimg/{s["id"]}.jpg', w=s['w'], h=s['h'], what=s['what'], credit=s['credit'], source=s['source'], page=s['page']) for s in byid[i]['shots']]))
+            else:
+                x = next((t for t in trad if t['id'] == i), None)
+                if x:
+                    items.append(dict(id=i, t=x['t'], pics=[dict(src=f'img/{i}.jpg', w=x['w'], h=x['h'], what=x['desc'], credit=x['attr'], source=x['holderShort'], page=x['src'])]))
+        data, name = dict(picked=pk['picked'], items=items), 'picks.template.html'
+        print(f'고른 것 {len(items)}/{len(pk["ids"])}건 · 그림 {sum(len(i["pics"]) for i in items)}장')
+    tpl = open(os.path.join(os.path.dirname(__file__), name), encoding='utf-8').read()
     html = tpl.replace('/*__DATA__*/', json.dumps(data, ensure_ascii=False).replace('<', '\\u003c'))
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)
     files = {f'{d}/{n}': os.path.join(out, d, n) for d in dirs for n in sorted(os.listdir(os.path.join(out, d)))}
     json.dump(files, open(os.path.join(out, 'files.json'), 'w'), indent=0)
     size = sum(os.path.getsize(v) for v in files.values())
-    print(f'전통 {len(trad)}점 · 동시대 {sum(len(d["works"]) for d in data["dirs"])}편 · 캐릭터 {len(chars)}건(그림 모두 {shots}장) · 묶음 {len(bundles)}개 · 파일 {len(files)}개 {size / 1e6:.1f}MB · index.html {len(html.encode()) / 1e3:.0f}KB')
+    if not pk:
+        print(f'전통 {len(trad)}점 · 동시대 {sum(len(d["works"]) for d in data["dirs"])}편 · 캐릭터 {len(chars)}건(그림 모두 {shots}장) · 묶음 {len(bundles)}개 · 파일 {len(files)}개 {size / 1e6:.1f}MB · index.html {len(html.encode()) / 1e3:.0f}KB')
 
 
 if __name__ == '__main__':

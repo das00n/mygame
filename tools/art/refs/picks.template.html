@@ -1,0 +1,95 @@
+<title>저승굿 고른 레퍼런스</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* 고른 그림만 — 글은 작품 이름 한 줄뿐. 한 작품의 그림은 같은 높이로 한 줄에 놓는다. */
+:root {
+  --bg: #e6eae5; --surface: #f5f7f3; --ink: #1c292c; --muted: #58676a; --rule: #c3cbc5; --accent: #2a4a70; --seal: #b3352b; --mat: #d6dcd6;
+  --display: "Hahmlet", "Noto Serif KR", "Apple SD Gothic Neo", serif;
+  --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #131819; --surface: #1b2223; --ink: #e3e8e2; --muted: #95a3a1; --rule: #303b3c; --accent: #93b6dd; --seal: #e15a4d; --mat: #232c2d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #131819; --surface: #1b2223; --ink: #e3e8e2; --muted: #95a3a1; --rule: #303b3c; --accent: #93b6dd; --seal: #e15a4d; --mat: #232c2d; color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font: 400 15px/1.6 var(--body); word-break: keep-all; overflow-wrap: anywhere; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 22px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); }
+h1 { font: 700 clamp(22px, 3.4vw, 30px)/1.25 var(--display); margin: 0; }
+h1 small { font: 500 13px var(--mono); color: var(--muted); margin-left: 10px; white-space: nowrap; }
+a { color: var(--accent); text-underline-offset: 3px; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.set { margin-top: 22px; }
+.row { display: flex; gap: 6px; }
+.pic { border: 0; padding: 0; background: var(--mat); cursor: zoom-in; display: block; min-width: 0; flex-basis: 0; border-radius: 2px; overflow: hidden; }
+.pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cap { margin: 6px 0 0; font-size: 13.5px; color: var(--muted); }
+.cap .id { font: 500 11.5px var(--mono); color: var(--seal); margin-right: 8px; }
+.foot { margin-top: 36px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 12.5px; color: var(--muted); max-width: 80ch; }
+
+dialog { border: 0; padding: 0; background: var(--bg); color: var(--ink); max-width: 96vw; max-height: 96vh; border-radius: 4px; }
+dialog::backdrop { background: rgb(10 14 15 / .82); }
+dialog img { display: block; max-width: 96vw; max-height: calc(96vh - 76px); object-fit: contain; margin: 0 auto; background: var(--mat); cursor: zoom-out; }
+dialog .info { padding: 10px 14px 12px; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; font-size: 13.5px; }
+dialog .info b { font-family: var(--display); font-size: 15px; }
+dialog .info .c { color: var(--muted); font-size: 12.5px; }
+dialog .info button { margin-left: auto; border: 1px solid var(--rule); background: none; border-radius: 3px; padding: 4px 12px; cursor: pointer; }
+
+@media (max-width: 700px) {
+  .row { flex-direction: column; }
+  .pic { flex: none !important; }
+  .pic img { height: auto; }
+  dialog .info button { margin-left: 0; }
+  h1 small { display: block; margin: 4px 0 0; }
+}
+</style>
+
+<main class="wrap">
+  <h1>고른 레퍼런스<small id="count"></small></h1>
+  <div id="sets"></div>
+  <p class="foot">그림은 각 제작사 · 작가 · 소장처의 것이다. 방향을 보는 참고로만 쓰고 이 보드 밖으로 내보내지 않는다. 그림을 누르면 크게 보이고 권리자와 출처가 나온다.</p>
+</main>
+
+<dialog id="lb" aria-label="크게 보기">
+  <img id="lb-img" alt="">
+  <div class="info"><b id="lb-t"></b><span id="lb-w"></span><span class="c" id="lb-c"></span><a id="lb-a" target="_blank" rel="noopener">출처 페이지</a><button type="button" id="lb-x">닫기</button></div>
+</dialog>
+
+<script type="application/json" id="data">/*__DATA__*/</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const flat = D.items.flatMap((it) => it.pics.map((p) => ({ it, p })));
+  let at = 0;
+  const show = () => {
+    const { it, p } = flat[at];
+    $('lb-img').src = p.src; $('lb-img').alt = it.t + ' — ' + p.what;
+    $('lb-t').textContent = it.t; $('lb-w').textContent = p.what; $('lb-c').textContent = p.credit + ' · ' + p.source; $('lb-a').href = p.page;
+  };
+  const open = (i) => { at = i; show(); if (!$('lb').open) $('lb').showModal(); };
+  $('lb-x').addEventListener('click', () => $('lb').close());
+  $('lb-img').addEventListener('click', () => $('lb').close());
+  $('lb').addEventListener('click', (ev) => { if (ev.target === $('lb')) $('lb').close(); });
+  $('lb').addEventListener('keydown', (ev) => {
+    if (ev.key === 'ArrowRight') { at = (at + 1) % flat.length; show(); } else if (ev.key === 'ArrowLeft') { at = (at + flat.length - 1) % flat.length; show(); }
+  });
+  let n = 0;
+  D.items.forEach((it) => {
+    const set = el('section', 'set'), row = el('div', 'row');
+    it.pics.forEach((p) => {
+      const b = el('button', 'pic'), im = el('img'), i = n++;
+      b.type = 'button'; b.style.flexGrow = (p.w / p.h).toFixed(4); b.style.aspectRatio = p.w + ' / ' + p.h; b.setAttribute('aria-label', it.t + ' — ' + p.what + ' 크게 보기');
+      im.src = p.src; im.alt = ''; im.loading = 'lazy'; im.width = p.w; im.height = p.h;
+      b.append(im); b.addEventListener('click', () => open(i)); row.append(b);
+    });
+    const cap = el('p', 'cap'); cap.append(el('span', 'id', it.id), document.createTextNode(it.t));
+    set.append(row, cap); $('sets').append(set);
+  });
+  $('count').textContent = D.items.length + '건 · 그림 ' + flat.length + '장 · ' + D.picked;
+})();
+</script>
