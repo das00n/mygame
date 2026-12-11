@@ -3,7 +3,7 @@
 > 계기: 디자이너 결정 「사람작가는 더이상 제안하지 않는다. 요새 모든 그림과 드라마까지 ai로 만드는데 케릭터 디자인이나 작화에 특화된 서비스를 찾아줘」(2026-12-11).
 > 그래서 출시 그림 정책은 [14 §6.3](14-graphics-pipeline-research.md)의 P1(사람 그림만)에서 **P3(AI 그림 + 고르고 손보기)** 쪽으로 바뀐다.
 > 출처는 표의 링크다. 업체 자료와 2차 기사가 많다. 가격과 약관은 가입하기 전에 공식 페이지에서 다시 확인한다.
-> 관계: [화풍 결정](15-style-references.md) §3 · [화면 디자인 캔버스](https://claude.ai/artifact/Mkngt5tWM1XLNiNhKYaMaF)
+> 관계: [화풍 결정](15-style-references.md) §3 · [화면 디자인 캔버스](https://claude.ai/artifact/PiAZVuVQjmzx3HiemByy42)
 
 ---
 
@@ -16,6 +16,7 @@
 | **영상** — 상점 트레일러 · 홍보 영상 · 몇 초짜리 컷신(오프닝 · 엔딩 · 해원) | **Higgsfield** | Nano Banana 그림을 첫 장면으로 넣어 움직인다 |
 | 화면 배치 · 인터페이스 · 지시문 · 기록 · 게임에 넣기 | Claude | |
 
+- **Claude가 직접 부른다**(2026-12-11부터): 이 작업 환경에 Gemini API 키가 있어 Claude가 Nano Banana 3를 직접 부른다. 지시문은 레포 파일에 두고(화면 시안: `tools/art/screens/screens.json`), `python3 tools/art/screens/render.py`로 뽑으면 모델 · 지시문 · 설정 · 날짜가 `docs/design/ai-lab/screens/manifest.json`에 자동으로 남는다. 디자이너는 무엇을 뽑을지만 말한다. 비용은 AI Studio 선불 크레딧에서 나간다.
 - 같은 인물 유지: 인물마다 **정본 시트**(정면 · 3/4 · 뒷모습 · 표정)를 만들어 두고, 새 그림을 뽑을 때마다 참고로 올린다. 시스템 지시에 화풍 규칙을 고정한다.
 - Google 약관상 Nano Banana 출력으로 다른 모델(Scenario 등)을 학습시키지 않는다. 그림 수백 장에서 인물이 흔들리면 그때 학습형 서비스로 옮길지 다시 정한다.
 - 아래 §0.1의 조합(Niji 8 · Scenario)은 대안으로 남긴다.
@@ -75,7 +76,7 @@ Niji 8과 Scenario는 API가 다르다. Niji 8은 API가 없어 디자이너가 
 ## 3. 다음 — 비교 시험
 
 1. 만신 지시문 한 벌(정면 전신 · 3/4 · 강신 · 표정 3) + 원귀 1(물에 젖은 넋) + 카드 1(육환장)을 Niji 8과 Nano Banana 3에 같은 내용으로 넣는다.
-2. 결과를 [화면 디자인 캔버스](https://claude.ai/artifact/Mkngt5tWM1XLNiNhKYaMaF)의 그림 자리에 넣어 견준다. 기준: 첫눈의 그림체(선 · 형태 · 그늘), 같은 인물로 보이는가, 98×61 축소에서 읽히는가, 우리 화풍 규칙([15 §3.2](15-style-references.md))에 맞는가.
+2. 결과를 [화면 디자인 캔버스](https://claude.ai/artifact/PiAZVuVQjmzx3HiemByy42)의 그림 자리에 넣어 견준다. 기준: 첫눈의 그림체(선 · 형태 · 그늘), 같은 인물로 보이는가, 98×61 축소에서 읽히는가, 우리 화풍 규칙([15 §3.2](15-style-references.md))에 맞는가.
 3. 고른 10~20장으로 Scenario 화풍 모델 + 만신 인물 모델을 학습시키고 시작 카드 12장을 뽑는다.
 4. 만신 한 장을 부위로 나눠 Keyframe.it으로 대기 · 공격 동작을 만들어 전투 화면에서 돌려 본다.
 
@@ -83,6 +84,7 @@ Niji 8과 Scenario는 API가 다르다. Niji 8은 API가 없어 디자이너가 
 
 | 날짜 | 변경 |
 |---|---|
+| 2026-12-11 | Claude가 Nano Banana 3를 직접 부르는 흐름(§0) — 첫 결과는 화면 시안 3장([15 §3.3](15-style-references.md)) · 캔버스 주소 바꿈(처음 캔버스는 링크가 끊김) |
 | 2026-12-11 | **분담 결정**: 디자인은 Nano Banana 3, 게임 안 움직임은 레이어 나누기 → Keyframe.it 리그, 영상은 Higgsfield (§0) |
 | 2026-12-11 | 영상 서비스(Higgsfield) 추가 — 트레일러 · 컷신용 |
 | 2026-12-11 | 첫 판. 디자이너가 사람 작가를 배제함 → 캐릭터 디자인 · 작화 특화 AI 서비스 조사(시안 · 고정 · 움직임), 권하는 조합, 지킬 것, 비교 시험 |
