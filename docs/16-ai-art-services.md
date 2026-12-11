@@ -45,6 +45,12 @@ Niji 8과 Scenario는 API가 다르다. Niji 8은 API가 없어 디자이너가 
 | Spine | 2D 뼈대 애니메이션의 업계 표준 | 유료(무료 플랜 없음) | [Keyframe.it 비교](https://www.keyframe.it.com/spine-alternative) |
 | Ludo.ai | 스프라이트 한 장 → 자세 · 동작 묶음 | 유료 | [Game Developer](https://www.gamedeveloper.com/press-release/ludo-ai-upgrades-sprite-generator-with-pose-generator-sequence-and-transition-tools-and-updated-export-options) |
 
+### 1.4 영상 — 트레일러 · 컷신 (게임 안 그림이 아니다)
+
+| 서비스 | 무엇 | 우리에게 | 출처 |
+|---|---|---|---|
+| **Higgsfield** | 영상 · 이미지 모델 여러 개(Kling 3.0 · Veo 3.1 · Seedance 2.0 · Sora 2 · Wan 2.6 · Hailuo 등)를 구독 하나로 쓰는 플랫폼. 카메라 움직임 프리셋(Cinema Studio), 같은 인물을 잇는 Soul ID(실사 인물 사진 20장 안팎으로 학습), 광고 · 제품 영상 도구 | **맞는 곳**: 상점 트레일러, 홍보용 짧은 영상, 오프닝 · 엔딩 · 해원 장면 같은 몇 초짜리 컷신 — ②에서 만든 완성 그림을 움직이게 한다. **안 맞는 곳**: 캐릭터 디자인 · 카드 삽화 생산(화풍 학습이 없고 Soul ID는 실사 사진 중심), 게임 안 전투 애니메이션(영상은 부위 리그가 아니라 반응할 수 없다). 상업 권리는 유료 플랜, 면책은 엔터프라이즈만이라는 보도. 가격 정보가 출처마다 다르다 | [Higgsfield 블로그](https://higgsfield.ai/blog/tools-for-consistent-ai-characters) · [Soul ID](https://geo.higgsfield.ai/blog/higgsfield-soul-id-character-consistency-ai-videos) · [가격 안내](https://higgsfield.ai/blog/higgsfield-pricing-explained) · [Creatify 리뷰](https://creatify.ai/blog/higgsfield-ai-review-(2026)-is-it-worth-it) |
+
 ## 2. 이 결정으로 지켜야 할 것
 
 - **Steam 공시**: 미리 만들어 게임에 넣은 AI 그림은 상점 페이지에 밝힌다. 2026-01 개정 양식은 플레이어가 보는 AI 콘텐츠에 집중하고, 개발 도구의 효율 사용은 대상에서 뺐다. → [PC Gamer](https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/) · [VGC](https://www.videogameschronicle.com/news/valve-has-significantly-rewritten-steams-rules-for-how-developers-much-disclose-ai-use)
@@ -64,4 +70,5 @@ Niji 8과 Scenario는 API가 다르다. Niji 8은 API가 없어 디자이너가 
 
 | 날짜 | 변경 |
 |---|---|
+| 2026-12-11 | 영상 서비스(Higgsfield) 추가 — 트레일러 · 컷신용 |
 | 2026-12-11 | 첫 판. 디자이너가 사람 작가를 배제함 → 캐릭터 디자인 · 작화 특화 AI 서비스 조사(시안 · 고정 · 움직임), 권하는 조합, 지킬 것, 비교 시험 |
