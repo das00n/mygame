@@ -116,7 +116,13 @@ def main():
             if x:
                 return dict(id=i, t=x['t'], pics=[dict(src=f'img/{i}.jpg', w=x['w'], h=x['h'], what=x['desc'], credit=x['attr'], source=x['holderShort'], page=x['src'])])
         groups = pk.get('groups') or [dict(name='고른 것', ids=pk['ids'], per=2)]
-        groups = [dict(g, items=[e for e in map(entry, g['ids']) if e]) for g in groups]
+        def only(g, e):  # 묶음이 고른 그림만 (번호는 작품 안 순번)
+            keep = (g.get('only') or {}).get(e['id'])
+            if keep:
+                by_n = {int(p['src'].rsplit('-', 1)[1][:-4]): p for p in e['pics']}
+                e = dict(e, pics=[by_n[n] for n in keep if n in by_n])
+            return e
+        groups = [dict(g, items=[only(g, e) for e in map(entry, g['ids']) if e]) for g in groups]
         data, name = dict(picked=pk['picked'], decided=pk.get('decided'), decision=pk.get('decision'), groups=groups), 'picks.template.html'
         n = [it for g in groups for it in g['items']]
         print(f'고른 것 {len(n)}/{len(pk["ids"])}건 · 묶음 {len(groups)}개 · 그림 {sum(len(i["pics"]) for i in n)}장')
