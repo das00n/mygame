@@ -1,0 +1,67 @@
+# AI 그림 서비스 — 캐릭터 디자인 · 작화 (2026-12-11 조사)
+
+> 계기: 디자이너 결정 「사람작가는 더이상 제안하지 않는다. 요새 모든 그림과 드라마까지 ai로 만드는데 케릭터 디자인이나 작화에 특화된 서비스를 찾아줘」(2026-12-11).
+> 그래서 출시 그림 정책은 [14 §6.3](14-graphics-pipeline-research.md)의 P1(사람 그림만)에서 **P3(AI 그림 + 고르고 손보기)** 쪽으로 바뀐다.
+> 출처는 표의 링크다. 업체 자료와 2차 기사가 많다. 가격과 약관은 가입하기 전에 공식 페이지에서 다시 확인한다.
+> 관계: [화풍 결정](15-style-references.md) §3 · [화면 디자인 캔버스](https://claude.ai/artifact/Mkngt5tWM1XLNiNhKYaMaF)
+
+---
+
+## 0. 한눈에 — 권하는 조합
+
+| 단계 | 서비스 | 하는 일 |
+|---|---|---|
+| ① 시안 — 캐릭터 디자인 탐색 | **Midjourney Niji 8** + **Gemini Nano Banana 3**(이미 구독 중) | 만신 · 영웅 · 원귀의 얼굴 · 머리 · 무복을 빠르게 여러 안으로 뽑는다. 같은 지시로 두 서비스를 비교한다 |
+| ② 고정 — 우리 화풍과 인물을 학습해 대량 생산 | **Scenario**(1안) · Adobe Firefly 사용자 모델(법적으로 가장 안전한 안) · Layer | ①에서 고른 10~20장으로 「저승굿 화풍」 모델과 영웅별 인물 모델을 학습시켜, 카드 삽화 · 초상 · 원귀를 같은 그림체로 뽑는다 |
+| ③ 움직임 | **Keyframe.it**(무료) → 필요하면 Spine | 그림을 부위로 나눠 뼈대를 심고 움직인다. 우리 엔진(PixiJS v8)용 Spine 4.2 형식으로 내보낸다 |
+| ④ 정리 · 게임에 넣기 | Claude | 지시문, 받은 그림 정리 · 기록, 게임 화면에 넣기, 일관성 점검 |
+
+Niji 8과 Scenario는 API가 다르다. Niji 8은 API가 없어 디자이너가 직접 돌린다. Scenario는 유료 플랜에 API가 있어, 키를 환경에 등록하면 Claude가 생성과 정리를 자동으로 할 수 있다.
+
+## 1. 서비스별
+
+### 1.1 시안 — 그림체가 좋은 범용 · 애니 특화 생성기
+
+| 서비스 | 무엇 | 같은 인물 유지 | 상업 이용 · 비용 | 출처 |
+|---|---|---|---|---|
+| **Midjourney Niji 8** | 애니 그림 전용 모델. 2026-11-24 공개. 지금까지 가장 일관되고 빠른 Niji라고 소개된다 | 전용 **편집 모델**: 참조 한 장의 인물을 다른 장면 · 자세로 옮긴다(옛 `--cref`를 대신한다) | 유료 플랜이면 결과물 소유 · 상업 이용. 연매출 100만 달러가 넘는 회사는 Pro($60/월) 이상. 월 $10부터. **API 없음** | [ASCII.jp](https://ascii.jp/en/elem/000/004/454/4454596/) · [AlphaSignal](https://alphasignal.ai/news/midjourney-s-niji-8-rewrites-anime-character-continuity-with-reference-editing) · [Datastudios](https://www.datastudios.org/post/midjourney-niji-8-anime-model-character-editing-plans-from-10) · [Midjourney 약관](https://docs.midjourney.com/docs/terms-of-service) · [상업 이용 안내](https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Commercially) |
+| **Gemini Nano Banana 3** | Google 최신 이미지 모델. 2026-12-08 정식 공개. Gemini 앱에서 쓴다(AI Pro는 한 번에 10장) | 정밀 편집, 레이어, **투명 배경**(게임 부품에 맞다). 앞 모델(Nano Banana 2)은 인물 5명까지 닮음 유지 | 이미 구독 중이라 추가 비용 없음. 애니 그림체 성능을 다룬 자료는 못 찾았다. **Google 약관: 출력으로 다른 AI 모델을 학습시키지 않는다** | [Google 블로그](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [9to5Google](https://9to5google.com/2026/12/08/nano-banana-3-launch/) · [Android Authority](https://androidauthority.com/google-gemini-nano-banana-3-3743990) · [Nano Banana 2](https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/) |
+| NovelAI V5 | 애니 전용. 2026-08 공개. 여러 인물 한 화면, 일본어 지시, 만화 칸 | 캐릭터 참조 정확도는 **아직 풀리지 않았다**는 보도가 있다 | 현재 상업 약관은 확인 못 함. 애니 그림 게시판으로 학습했다는 논란이 있다 → 보조로만 | [NovelAI 문서](https://docs.novelai.net/en/image/models) · [hashout(일본어)](https://hashout.jp/ai/8369/) |
+
+### 1.2 고정 — 우리 그림으로 화풍 · 인물을 학습시키는 서비스
+
+| 서비스 | 무엇 | 학습 | 상업 이용 · 비용 | 출처 |
+|---|---|---|---|---|
+| **Scenario** | 게임 자산 전용 플랫폼 | **화풍 모델**(약 10장으로 쓸 만함, 화풍 · 비례 · 시점을 고르게), **인물 모델**(한 인물을 자세 · 표정 · 장면에 걸쳐 유지), 두 인물 모델. 학습 20분~수 시간. Spine · Live2D용 **부위 나눔 시트**도 만든다 | 유료 플랜 결과물은 상업 이용(해지 뒤에도 유지), 무료 플랜 결과물은 안 됨. Creator $12/월~, 2026-11에 Pro $45 · Max $75로 바뀌었다는 보도. API는 유료 플랜 | [인물 모델](https://help.scenario.com/en/articles/train-a-consistent-character-model/) · [화풍 모델](https://help.scenario.com/articles/8374017641-train-a-style-model) · [리깅 시트](https://www.scenario.com/apps/2d-animation-rigging-sheet) · [가격 · 권리](https://help.scenario.com/en/articles/pricing-plans/) · [Toolradar](https://toolradar.com/tools/scenario/pricing) |
+| **Adobe Firefly 사용자 모델** | 2026-03 베타. 10~30장으로 화풍이나 한 인물을 학습 | 선 굵기 · 색 · 빛 · 인물 특징을 유지한다고 소개. 애니 그림체는 학습 그림에 달렸다 | **상업 이용을 전제로 설계**, 비공개. Adobe가 사용 허가를 받은 자료로 학습한 모델이라 법적으로 가장 안전한 쪽. 사용자 모델 결과물의 면책 범위는 확인 못 함 | [Adobe 블로그](https://blog.adobe.com/en/publish/2026/03/19/adobe-firefly-expands-video-image-creation-with-new-ai-capabilities-custom-models) · [도움말](https://helpx.adobe.com/firefly/web/firefly-custom-models-in-creative-cloud/train-firefly-custom-models.html) |
+| Layer | 게임 스튜디오용 | 참조 세트 → 화풍(Recraft) · LoRA 학습. 캐릭터 · 배경 · 아이템 · UI에 쓴다고 소개. Gemini 이미지 모델도 들어 있다 | 가격은 확인 못 함 | [화풍 학습](https://www.layer.ai/features/style-training) · [IP 일관성 안내](https://layer.ai/blog/ip-consistency-ai-generation-guide-game-studios) |
+| 내 컴퓨터에서 돌리는 오픈 모델 | ComfyUI + Illustrious XL · NoobAI-XL + LoRA | 애니 그림체 품질과 통제가 가장 좋다 | 무료지만 GPU 12~16GB 이상, 손이 많이 간다. 애니 그림 게시판으로 학습한 모델이라 **법적 위험**, 체크포인트마다 라이선스가 다르다 → **권하지 않는다** | [InsiderLLM](https://insiderllm.com/guides/best-anime-stylized-checkpoints-local-image-generation/) · [Civitai](https://civitai.com/ecosystems/illustrious) |
+
+### 1.3 움직임 — 그림을 게임에서 움직이기
+
+| 서비스 | 무엇 | 비용 | 출처 |
+|---|---|---|---|
+| **Keyframe.it** | 브라우저 리깅 · 애니메이션 편집기. 그림 한 장에서 AI가 뼈대를 심고, 글로 동작을 지시한다. **Spine 4.2(spine-pixi-v8)로 내보낸다** — 우리 엔진과 맞다 | 무료(AI 메시만 fal.ai 키로 건당 약 $0.10). Esoteric(Spine 제작사)과는 무관한 독립 프로젝트 | [Keyframe.it](https://keyframe.it.com/) · [PixiJS 연결](https://www.keyframe.it.com/pixi-spine) |
+| Spine | 2D 뼈대 애니메이션의 업계 표준 | 유료(무료 플랜 없음) | [Keyframe.it 비교](https://www.keyframe.it.com/spine-alternative) |
+| Ludo.ai | 스프라이트 한 장 → 자세 · 동작 묶음 | 유료 | [Game Developer](https://www.gamedeveloper.com/press-release/ludo-ai-upgrades-sprite-generator-with-pose-generator-sequence-and-transition-tools-and-updated-export-options) |
+
+## 2. 이 결정으로 지켜야 할 것
+
+- **Steam 공시**: 미리 만들어 게임에 넣은 AI 그림은 상점 페이지에 밝힌다. 2026-01 개정 양식은 플레이어가 보는 AI 콘텐츠에 집중하고, 개발 도구의 효율 사용은 대상에서 뺐다. → [PC Gamer](https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/) · [VGC](https://www.videogameschronicle.com/news/valve-has-significantly-rewritten-steams-rules-for-how-developers-much-disclose-ai-use)
+- **저작권**: AI가 만든 부분은 보호받지 못하고, 사람이 기여한 부분(고르기 · 배열 · 고쳐 그리기)만 보호된다(한국저작권위원회 등록 안내서, 2025). 문체부는 저작권 등록 때 AI 사용을 밝히게 하는 제도를 추진 중이다(2026-11 보도). → **지시문 · 원본 · 고른 과정 · 손본 과정을 그림마다 기록한다.** → [KOCCA](https://www.kocca.kr/trendott/vol04/trend_1.html) · [법률신문](https://www.lawtimes.co.kr/news/articleView.html?idxno=209882) · [ZDNet Korea](https://zdnet.co.kr/view/?no=20261112160345)
+- **학습 그림**: 우리 모델은 **우리가 고른 생성물로만** 학습한다. 레퍼런스 작품(니샨 샤먼 · Hauntii · 헤이케 이야기)의 화면은 학습에 넣지 않는다. Gemini 출력은 Google 약관상 모델 학습에 쓰지 않으므로, 학습 세트는 Niji 8이나 Scenario 자체 생성물로 만든다(Midjourney 출력의 학습 사용 조건은 가입 전에 약관에서 확인).
+- **지시문**: 작품 · 스튜디오 이름을 넣지 않는다. 특징을 말로 적는다(흰 머리, 가는 갈색 선, 장면마다 한 색조…).
+- **이 결정으로 맞지 않게 된 것**: [14 §6.3](14-graphics-pipeline-research.md)의 P1 권장, 「AI 시안 · 출시 금지」 표식과 격리 시험(`tests/ai-lab.test.ts`). 출시용 AI 그림이 들어올 경로(기록 · 공시 문장)를 정할 때 함께 고친다.
+
+## 3. 다음 — 비교 시험
+
+1. 만신 지시문 한 벌(정면 전신 · 3/4 · 강신 · 표정 3) + 원귀 1(물에 젖은 넋) + 카드 1(육환장)을 Niji 8과 Nano Banana 3에 같은 내용으로 넣는다.
+2. 결과를 [화면 디자인 캔버스](https://claude.ai/artifact/Mkngt5tWM1XLNiNhKYaMaF)의 그림 자리에 넣어 견준다. 기준: 첫눈의 그림체(선 · 형태 · 그늘), 같은 인물로 보이는가, 98×61 축소에서 읽히는가, 우리 화풍 규칙([15 §3.2](15-style-references.md))에 맞는가.
+3. 고른 10~20장으로 Scenario 화풍 모델 + 만신 인물 모델을 학습시키고 시작 카드 12장을 뽑는다.
+4. 만신 한 장을 부위로 나눠 Keyframe.it으로 대기 · 공격 동작을 만들어 전투 화면에서 돌려 본다.
+
+## 변경 기록
+
+| 날짜 | 변경 |
+|---|---|
+| 2026-12-11 | 첫 판. 디자이너가 사람 작가를 배제함 → 캐릭터 디자인 · 작화 특화 AI 서비스 조사(시안 · 고정 · 움직임), 권하는 조합, 지킬 것, 비교 시험 |
