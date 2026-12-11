@@ -80,10 +80,40 @@ Niji 8과 Scenario는 API가 다르다. Niji 8은 API가 없어 디자이너가 
 3. 고른 10~20장으로 Scenario 화풍 모델 + 만신 인물 모델을 학습시키고 시작 카드 12장을 뽑는다.
 4. 만신 한 장을 부위로 나눠 Keyframe.it으로 대기 · 공격 동작을 만들어 전투 화면에서 돌려 본다.
 
+## 4. 품질 높이기 — 3D를 거치는 안 (2026-12-11 검토, 시험 전)
+
+계기: 디자이너 「캐릭터 생성에 Tripo 등을 포함해서 퀄리티를 높일 수 있는 방법을 고민해 줘」.
+
+**3D는 출시물이 아니라 "자세 인형"으로 쓴다(판단).** 우리 화풍은 종이 오림 2D이고 움직임은 부위 리그(Keyframe.it)라, 3D 모델을 게임에 그대로 넣을 자리는 없다. 3D가 잘하는 일은 같은 인물을 어느 각도 · 어느 자세로든 비율과 무구가 흔들리지 않게 돌려 보는 것이다. 이미지 모델에는 인물의 3D 모형이 없어서 각도와 자세가 바뀔 때 얼굴 · 옷 · 무구가 흔들린다([Apatero](https://www.apatero.com/blog/ai-character-turnaround-sheet-generation-guide-2026) ⚠️). 정본 시트를 고정한 뒤 각 각도를 자세 뼈대나 인형 렌더에 맞춰 뽑는 것이 2026년 흔한 순서라고 한다([Wireflow](https://www.wireflow.ai/blog/how-to-design-characters-with-ai-for-games-and-animation) ⚠️).
+
+| 단계 | 도구 | 하는 일 |
+|---|---|---|
+| ① 정본 시트 | Nano Banana 3 | 영웅마다 정면 · 3/4 · 뒷모습 · 표정 · 무구. 검수(art-critic) → 디자이너가 고른다 |
+| ② 3D 인형 | Tripo(대안 Meshy · Rodin · Hunyuan3D · TRELLIS) | 시트의 정면 · 옆 · 뒤를 여러 장 입력으로 3D를 만들고 자동 리그 |
+| ③ 자세 렌더 | Tripo 자세 · 동작 또는 이 작업 환경의 three.js 렌더 | 카드 자세(치기 · 겨누기 · 부르기 · 막기 · 쉬기 …)를 게임 카메라(오른쪽을 보는 3/4 옆모습)로, 그늘 없는 회색 인형으로 렌더 |
+| ④ 2D로 다시 그리기 | Nano Banana 3 | 기준 그림 + 정본 시트 + 자세 렌더 세 장을 넣고 「자세 · 비율 · 구도만 셋째 그림을 따르고, 질감 · 그늘은 따르지 않는다」 |
+| ⑤ 검수 | art-critic(Fable) | 같은 카드를 3D 경유 / Nano Banana만으로 뽑아 블라인드로 견준다 |
+
+**조심할 것**
+- 가는 부분(갓 챙 · 부채 · 방울 · 육환장 고리 · 화승총 · 한삼 · 긴 머리)은 이미지→3D가 약하다. 무구는 3D에서 빼고 ④에서 그리게 하는 편이 낫다(판단). 이미지→3D 입력은 A자세나 T자세 그림이 깨끗한 형태를 준다고 한다([Tripo 가이드](https://www.tripo3d.ai/game-development/blueprint-converting-2d-concept-art-to-3d-models-ai-game-development) ⚠️ 업체 자료).
+- 3D 렌더의 그늘 · 질감이 2D 그림에 옮아 3D처럼 보일 수 있다 → 렌더는 평면 회색, 지시문에 「자세만」을 못 박는다.
+- Tripo: API는 생성 · 텍스처 · 리토폴로지 · 부위 나누기 · 리그 · 동작까지 다룬다. **무료 요금제 결과물은 상업 사용이 안 되고**, 웹 도구(Tripo Studio)와 API는 따로 파는 별개 사업이라 Studio 요금제가 API 사용을 덮지 않는다([Tripo 상업 사용](https://www.tripo3d.ai/blog/commercial-use-ai-3d-models) · [크레딧 안내](https://www.tripo3d.ai/getting-started/zero-to-3d-getting-started-credits-pricing-guide)). Pro 월 $19.90 · 3,000크레딧이라는 2차 자료가 있다 ⚠️. 가입 전 공식 가격 · 약관, 그리고 올린 그림을 학습에 쓰는지 다시 확인한다.
+- Nano Banana 결과를 Tripo에 넣어 3D를 만드는 것은 추론 입력이지 다른 모델 학습이 아니다(Google 약관의 학습 금지와 별개, 판단).
+- 3D 도구끼리의 비교는 거의 업체 자료라 믿을 만한 기준이 없다([Scenario 비교](https://help.scenario.com/en/articles/comparing-generative-3d-models/) · [3D AI Studio](https://www.3daistudio.com/3d-generator-ai-comparison-alternatives-guide/best-image-to-3d-tools-2026) ⚠️). 같은 정본 시트를 두세 도구에 넣어 직접 본다.
+
+**3D 없이도 되는 것(바로 할 수 있다)**
+- 여러 장 뽑고 고르기: 대상마다 3~4장 → art-critic이 순위 → 디자이너는 상위만 본다. 고칠 점은 지시 한 줄로 한 번만 다시(항목당 재시도 1회, [14 §6](14-graphics-pipeline-research.md)).
+- 참고 이미지 쌓기: 기준 그림 + 고른 정본 시트 + (있으면) 자세 참고를 늘 함께 넣는다.
+- 고칠 곳만 고치기: 다시 뽑지 않고 같은 그림에 「왼손만 다섯 손가락으로」처럼 편집한다.
+- 마무리만 4K: 시안은 2K, 고른 것만 4K로 다시 뽑아 줄여 쓴다.
+
+**시험(제안)**: 영웅 하나(포수 — 무구가 길고 실루엣이 단순하다)로 ①~⑤를 한 번 돌려, 카드 다섯 장을 3D 경유와 Nano Banana만으로 각각 뽑아 art-critic이 블라인드로 견준다. 3D 경유가 일관성에서 뚜렷이 낫지 않으면 3D는 접는다.
+
 ## 변경 기록
 
 | 날짜 | 변경 |
 |---|---|
+| 2026-12-11 | §4 품질 높이기 — 3D(Tripo 등)를 자세 인형으로 거치는 안, 3D 없이 되는 것, 시험 제안 |
 | 2026-12-11 | Claude가 Nano Banana 3를 직접 부르는 흐름(§0) — 첫 결과는 화면 시안 3장([15 §3.3](15-style-references.md)) · 캔버스 주소 바꿈(처음 캔버스는 링크가 끊김) |
 | 2026-12-11 | **분담 결정**: 디자인은 Nano Banana 3, 게임 안 움직임은 레이어 나누기 → Keyframe.it 리그, 영상은 Higgsfield (§0) |
 | 2026-12-11 | 영상 서비스(Higgsfield) 추가 — 트레일러 · 컷신용 |
