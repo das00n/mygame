@@ -129,6 +129,7 @@
 - **기준 그림**: 디자이너가 Google AI Studio(Nano Banana 3)에서 만든 만신 그림 — [`docs/design/ai-lab/_input/anchor-manshin.webp`](design/ai-lab/_input/anchor-manshin.webp). 짙은 남색 밤, 여러 겹으로 오려 붙인 종이 산 · 돌다리 · 대나무, 종이 질감과 고운 점묘, 회백 · 회청 중간톤, 강조색은 붉은 주황 하나, 먹 붓 획 하나. 인물은 색을 입힌 종이 오림이다.
 - 이 그림과 §3.2가 어긋나면 그림을 따른다. 영웅은 검은 실루엣이 아니라 색을 입힌 종이 오림으로 그리고, 만신의 흰 머리 · 색동 소매는 필수가 아니다(④).
 - **화면 시안 3장** — 전투(1막 나루) · 본진(마을) · 인터페이스 부품 시트. 내부 검토용 AI 시안이라 「AI 시안 · 출시 금지」 표시를 붙였다. 기준 그림과 지금 게임 화면 캡처([`docs/design/screens/`](design/screens/))를 함께 넣어 「배치는 그대로, 화풍만 기준 그림처럼」 다시 그리게 했다(부품 시트는 기준 그림만). 그림 [`docs/design/ai-lab/screens/`](design/ai-lab/screens/) · 지시문 [`tools/art/screens/screens.json`](../tools/art/screens/screens.json) · 기록(모델 · 지시문 · 설정 · 날짜) 같은 폴더 `manifest.json`.
+- **영웅 디자인 시트 8장**(2026-12-11 · 12) — 기준 그림을 첫 이미지로 넣어 Nano Banana 3로 뽑았다. 그림 [`docs/design/ai-lab/heroes/`](design/ai-lab/heroes/) · 지시문 [`tools/art/screens/heroes.json`](../tools/art/screens/heroes.json). 결과 그림만 보는 블라인드 검수(art-critic): v1은 통과 0 · 손보면 통과 4(승려 · 만신 · 차사 · 법사) · 다시 뽑기 4 → 그 넷을 고친 지시문으로 1회 다시 뽑은 v2는 포수 · 작두박수 · 탈꾼 손보면 통과, 잽이 다시 뽑기([review-v1](design/ai-lab/heroes/review-v1.md) · [review-v2](design/ai-lab/heroes/review-v2.md)). 지시문으로 구성(바닥 · 실루엣 · 머리 모양)은 고쳐졌지만 선 · 면 · 얼굴은 기준 그림에 가까워지지 않았고, **기준 그림 만신의 흰 갓 · 매듭단추가 다른 영웅에게 옮아 붙었다**(박수 · 탈꾼 v2) — [16 §4](16-ai-art-services.md).
 - 시안의 글자 · 숫자 · 카드 이름은 모델이 지어냈다(영웅 체력, 카드 이름, 부품 시트 제목 「저승길」 등). 실제 화면의 글자 · 숫자 · 테두리는 코드가 그리고, 그림은 배경 · 인물 · 카드 삽화 · 아이콘에 쓴다.
 
 **주의할 것**
