@@ -35,7 +35,13 @@ MANIFEST = os.path.join(OUT, 'manifest.json')
 
 def part(rel):
     mime = mimetypes.guess_type(rel)[0] or 'image/png'
-    return {'inline_data': {'mime_type': mime, 'data': base64.b64encode(open(os.path.join(ROOT, rel), 'rb').read()).decode()}}
+    data = open(os.path.join(ROOT, rel), 'rb').read()
+    if '__v' in rel:  # 우리가 뽑은 시안 — finish()가 붙인 아래 표시 띠를 떼고 넣는다
+        im = Image.open(io.BytesIO(data))
+        buf = io.BytesIO()
+        im.crop((0, 0, im.width, im.height - 44)).save(buf, 'JPEG', quality=92)
+        data = buf.getvalue()
+    return {'inline_data': {'mime_type': mime, 'data': base64.b64encode(data).decode()}}
 
 
 def finish(raw):
@@ -58,10 +64,12 @@ def render(s, v, size, raw_dir=None):
     if os.path.exists(path):
         return 'skip'
     text = '\n\n'.join(x for x in (SPEC['common'], SPEC.get('sheet'), s['prompt'], SPEC['avoid']) if x)
-    parts = [part(SPEC['anchor']['path'])] + ([part(s['layout'])] if s.get('layout') else []) + [{'text': text}]
+    refs = s.get('layout') or []
+    inputs = [SPEC['anchor']['path']] + ([refs] if isinstance(refs, str) else refs)
+    parts = [part(x) for x in inputs] + [{'text': text}]
     cfg = {'responseModalities': ['TEXT', 'IMAGE'], 'imageConfig': {'aspectRatio': '16:9', **({'imageSize': size} if size else {})}}
     entry = {'file': os.path.basename(path), 'screen': s['id'], 'title': s['title'], 'variant': v, 'model': SPEC['model'],
-             'inputs': [SPEC['anchor']['path']] + ([s['layout']] if s.get('layout') else []), 'prompt': text,
+             'inputs': inputs, 'prompt': text,
              'config': cfg, 'date': datetime.now(timezone.utc).isoformat(timespec='seconds')}
     try:
         r = call('POST', f"/models/{SPEC['model']}:generateContent", {'contents': [{'parts': parts}], 'generationConfig': cfg})
