@@ -40,6 +40,25 @@ HD-2D(Octopath Traveler II), 위에서 본 3D(Hades II · Ravenswatch), 실사 3
 
 제작 방식: Darkest Dungeon은 Photoshop으로 그려 Spine으로 움직였고, 측면 시점은 에셋을 줄이고 캐릭터에 집중하려고 골랐다([80.lv](https://80.lv/articles/red-hook-studios-talks-about-the-creation-of-darkest-dungeon)). II는 손그림 텍스처를 입힌 3D 리그로 옮겼다([PC Gamer](https://pcgamer.com/interview-darkest-dungeon-2s-new-3d-look-monsters-the-narrator-and-its-surprising-aspirational-spirit)). Hades는 2D 원화를 바탕으로 3D 모델을 만든다([Game Developer](https://gamedeveloper.com/art/learn-how-supergiant-brought-i-hades-i-hand-painted-characters-to-life)).
 
+### 1.1 종이로 입체감을 내는 게임 (2026-12-25)
+
+종이 · 공작 느낌의 게임 12편을 Steam 스크린샷으로 봤다(편마다 4장). 그림은 레포에 넣지 않았다.
+
+| 게임 | 입체감을 만드는 방법 | 가져올 것 | 가져오지 않을 것 |
+|---|---|---|---|
+| [Papetura](https://store.steampowered.com/app/593640) | 얇은 종이 뒤에서 빛이 비쳐 나오고, 인물은 그 앞의 검은 형체다 | 소매 · 치마 · 부채 끝으로 비치는 촛불 | 한 색으로 덮인 갈색 화면 |
+| [Hirogami](https://store.steampowered.com/app/3135840) | 외곽선이 거의 없다. 접힌 면마다 밝기가 달라 덩어리가 보이고, 망토는 뾰족한 조각이 겹친다 | **인물 만드는 법의 가장 가까운 참고** | 종이접기 동물 꼴, 밝고 높은 채도 |
+| [Paper Cut Mansion](https://store.steampowered.com/app/1004370) | 붉은 빛과 청록 빛이 맞서고, 창살 그림자가 바닥에 길게 눕는다 | 색이 다른 두 빛, 바닥에 떨어지는 그림자 | 위에서 본 시점, 손글씨 낙서 |
+| [Shady Part of Me](https://store.steampowered.com/app/1116580) | 문틈의 빛 한 줄기만 밝고 나머지는 어둠에 묶인다 | 밝은 면을 좁게 쓰는 법 | 작은 인물, 빗금 질감 |
+| [A Juggler's Tale](https://store.steampowered.com/app/1252830) | 남보라 밤에 주황 등불 하나, 맨 앞은 검은 덤불 | 우리 색 · 앞 가림과 가장 닮은 무대 | 실로 매단 인형, 작은 인물 |
+| [Lumino City](https://store.steampowered.com/app/205020) | 두께가 보이는 판지, 조각끼리 떨어지는 그림자, 얕은 초점 | 종이의 두께와 층 그림자 | 장난감 같은 색 |
+
+나머지 여섯(The Plucky Squire · Wytchwood · Born of Bread · Projection: First Light · Paper Trail · Foretales)은 평면 그림이거나 인물이 작아 이 문제에는 도움이 적었다.
+
+**본 것**: 여섯 편 모두 굵은 외곽선에 기대지 않는다. 덩어리는 **접힌 면의 밝기 차 · 조각 사이의 그림자 · 종이를 뚫고 나오는 빛**이 만든다. v2 지시문에는 앞의 둘만 있고 마지막 것이 없었다.
+
+**없는 것**: 이 가운데 종이 인물을 화면의 3분의 1 크기로 세워 힘 있는 전투 자세를 보여 주는 게임은 없었다(본 화면 안에서). 그만큼 구별되는 자리이지만, 된다는 전례도 아직 못 찾았다.
+
 ## 2. 바꾼 표현 규칙 (제안 — 디자이너 확인 전)
 
 | 항목 | 지금까지(12-11) | 바꾼 규칙 |
@@ -135,7 +154,7 @@ HD-2D(Octopath Traveler II), 위에서 본 3D(Hades II · Ravenswatch), 실사 3
 ## 6. 다음
 
 1. **화풍 갈래를 정한다**(디자이너): 인물도 공격 v2의 불꽃처럼 겹친 종이로 만들지(추천), 굵은 먹선 쪽으로 갈지.
-2. 자세 인형으로 다시 시험: 회색 인형이나 실루엣 + 포수 시트 + 기준 그림. 조총은 공개 라이선스 유물 사진을 함께 넣는다.
+2. 자세 인형으로 다시 시험: 회색 인형이나 실루엣 + 포수 시트 + 기준 그림. 지시문에 「접힌 면마다 다른 밝기 · 조각 사이 그림자 · 종이를 뚫고 나오는 빛」을 넣는다(§1.1). 조총은 공개 라이선스 유물 사진을 함께 넣는다.
 3. 통과한 포수 한 장을 see-through 데모에 넣어, 무기를 든 자세도 층으로 나뉘는지 본다(로그인이 필요해 디자이너가 돌린다).
 4. 나뉜 그림으로 PixiJS 슬라이스에 대기 · 공격 다가가기 · 배경 흐림 · 불빛을 넣어 본다. 여기까지 되면 나머지 영웅으로 넓힌다.
 
@@ -143,4 +162,5 @@ HD-2D(Octopath Traveler II), 위에서 본 3D(Hades II · Ravenswatch), 실사 3
 
 | 날짜 | 변경 |
 |---|---|
+| 2026-12-25 | §1.1 종이로 입체감을 내는 게임 12편 관찰, §6 다음 시험에 반영 |
 | 2026-12-25 | 첫 판. 게임 화면 비교, 표현 규칙 제안, 포수 · 전투 무대 시험, 엔진 · 공개 레포 · 시트 서비스 조사 |
