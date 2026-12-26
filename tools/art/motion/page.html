@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>먹선 잔상 시연</title>
+<meta name="claude:search" content="저승굿 전투 화면의 움직임 시연. 굵은 먹선으로 그린 포수가 원귀에게 달려들어 쏘고 물러나며, 지나간 길에 흘려 쓴 붓 획이 남았다가 마른다. 느리게 보기, 멈춤, 먹선 굵기와 잔상 굵기 조절이 있다. 밤 나루를 그린 수묵풍 애니메이션 화면이다.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0b1018;color:#e6e4dc;font:16px/1.6 'Gowun Batang',serif}
+main{max-width:1240px;margin:0 auto;padding:16px}
+h1{font-size:28px;line-height:1.2;margin:0 0 12px}
+#stage{width:100%;aspect-ratio:16/9;background:#18202c;border-radius:4px;overflow:hidden}
+#stage canvas{display:block;width:100%!important;height:100%!important}
+form{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:16px 0}
+button{font:inherit;min-height:44px;padding:0 18px;color:inherit;background:#1d2735;border:1px solid #4b5a6e;border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:#e6e4dc;color:#0b1018}
+label{display:flex;align-items:center;gap:12px;min-height:44px}
+input{accent-color:#d8441f;width:180px;height:44px}
+:focus-visible{outline:2px solid #d8441f;outline-offset:2px}
+p{margin:0;max-width:70ch;color:#b4bac4}
+</style>
+</head>
+<body>
+<main>
+<h1>먹선 잔상 시연</h1>
+<div id="stage"></div>
+<form onsubmit="return false">
+<button type="button" id="again">처음부터</button>
+<button type="button" id="slow" aria-pressed="false">느리게</button>
+<button type="button" id="hold">멈춤</button>
+<label for="line">먹선 굵기 <input id="line" type="range" min="0" max="28" step="1" value="14"></label>
+<label for="brush">잔상 굵기 <input id="brush" type="range" min="0.4" max="2" step="0.1" value="1"></label>
+</form>
+<p>AI 시안 · 출시 금지. 인물과 배경은 내부 검토용 그림이고, 잔상 획은 코드가 움직일 때마다 새로 긋는다.</p>
+</main>
+<script type="module">/*SCRIPT*/</script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+{
+ "about": "굵은 먹선 확정(디자이너 2026-12-25) — 선을 더 굵게 한 포수 세 자세와 원귀 · 무대. 움직임 시연(tools/art/motion)의 재료다. 내부 검토용 AI 시안. 결과는 docs/design/ai-lab/ink/.",
+ "anchor": {
+  "path": "docs/design/ai-lab/styles/posu-ink__v1.jpg",
+  "note": "디자이너가 고른 굵은 먹선 시안"
+ },
+ "items": [
+  {
+   "file": "stage__v1.jpg",
+   "screen": "stage",
+   "title": "무대 — 달빛 안개 나루",
+   "variant": 1,
+   "model": "gemini-nano-banana-3",
+   "inputs": [
+    "docs/design/ai-lab/styles/posu-ink__v1.jpg",
+    "docs/design/ai-lab/_input/anchor-manshin.webp"
+   ],
+   "prompt": "너는 한국 무속의 저승 이야기를 다룬 파티 전투 게임의 수석 일러스트레이터다. 첫 번째 그림은 디자이너가 고른 시안이다.\n\n[먹선] 디자이너가 고른 방식이다. 이 그림의 핵심은 굵은 먹선이다.\n- 바깥 윤곽은 첫 번째 그림보다 두 배 이상 굵다. 큰 붓에 먹을 듬뿍 먹여 한 번에 그은 획이다. 인물 키가 900픽셀이면 가장 굵은 곳이 25픽셀쯤이다.\n- 한 획 안에서 굵기가 크게 변한다. 누른 곳은 뭉툭하고, 뗀 곳은 뾰족하게 빠지며, 빠른 곳은 붓이 갈라져 줄무늬 빈틈이 생긴다.\n- 획의 수는 줄인다. 안쪽 주름은 몇 획뿐이고, 그늘은 넓은 먹 덩어리로 채운다. 잔선 · 빗금 · 같은 굵기의 펜선이 없다.\n- 옷자락 · 띠 · 털의 끝은 획이 윤곽 밖으로 조금 튀어나가며 빠진다.\n- 색은 맑은 담채 한두 겹. 쪽빛 · 먹 · 미색, 강조는 화승 끝의 작은 붉은 주황 하나. 가슴과 옷에 붉은 빛을 번지게 하지 않는다.\n- 붓글씨를 쓰던 손으로 그린 한국 수묵 인물화의 맛이다.\n\n[그릴 것] 인물이 없는 전투 무대. 첫 번째 그림에서는 먹선과 담채의 방식만, 두 번째 그림에서는 남색 밤의 색조만 가져온다.\n저승 나루의 널마루. 화면 아래 4분의 1은 뒤로 물러나는 젖은 널마루이고 비어 있다. 그 뒤로 강과 짙은 안개, 먼 산의 먹 번짐. 왼쪽 위에 흐린 달.\n- 가장 중요한 점: 화면 가운데 띠(인물이 설 높이)는 달빛을 받은 안개로 밝은 회청색이다. 검은 먹선이 또렷이 보여야 한다. 맨 위와 맨 아래로 갈수록 먹처럼 어두워진다.\n- 굵은 먹 획은 앞쪽 널마루 가장자리, 양 끝의 마른 갈대, 뒤쪽 솟대 하나에만 쓴다. 나머지는 번짐이다.\n- 문 모양 구조물 · 석등 · 건물 · 배 · 사람은 없다. 화면을 가득 채운다.\n\n[하지 않는 것]\n사진풍, 3D 렌더, 매끈한 디지털 외곽선, 만화 채색, 큰 애니메이션 눈. 글자 · 한자 · 낙관 · 워터마크 · 서명. 서양식 긴 개머리판. 피 · 상처. 한 명만 그린다.",
+   "config": {
+    "responseModalities": [
+     "TEXT",
+     "IMAGE"
+    ],
+    "imageConfig": {
+     "aspectRatio": "16:9",
+     "imageSize": "2K"
+    }
+   },
+   "date": "2026-12-25T15:44:40+00:00",
+   "ok": true,
+   "rawSize": [
+    2720,
+    1530
+   ],
+   "savedSize": [
+    1920,
+    1124
+   ],
+   "usage": {
+    "promptTokenCount": 2878,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 8842,
+    "promptTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 2240
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 638
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 4284,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "file": "posu-stance__v1.jpg",
+   "screen": "posu-stance",
+   "title": "포수 — 대기(더 굵은 먹선)",
+   "variant": 1,
+   "model": "gemini-nano-banana-3",
+   "inputs": [
+    "docs/design/ai-lab/styles/posu-ink__v1.jpg",
+    "docs/design/ai-lab/_input/ref-matchlock-pd.jpg"
+   ],
+   "prompt": "너는 한국 무속의 저승 이야기를 다룬 파티 전투 게임의 수석 일러스트레이터다. 첫 번째 그림은 디자이너가 고른 시안이다.\n\n[먹선] 디자이너가 고른 방식이다. 이 그림의 핵심은 굵은 먹선이다.\n- 바깥 윤곽은 첫 번째 그림보다 두 배 이상 굵다. 큰 붓에 먹을 듬뿍 먹여 한 번에 그은 획이다. 인물 키가 900픽셀이면 가장 굵은 곳이 25픽셀쯤이다.\n- 한 획 안에서 굵기가 크게 변한다. 누른 곳은 뭉툭하고, 뗀 곳은 뾰족하게 빠지며, 빠른 곳은 붓이 갈라져 줄무늬 빈틈이 생긴다.\n- 획의 수는 줄인다. 안쪽 주름은 몇 획뿐이고, 그늘은 넓은 먹 덩어리로 채운다. 잔선 · 빗금 · 같은 굵기의 펜선이 없다.\n- 옷자락 · 띠 · 털의 끝은 획이 윤곽 밖으로 조금 튀어나가며 빠진다.\n- 색은 맑은 담채 한두 겹. 쪽빛 · 먹 · 미색, 강조는 화승 끝의 작은 붉은 주황 하나. 가슴과 옷에 붉은 빛을 번지게 하지 않는다.\n- 붓글씨를 쓰던 손으로 그린 한국 수묵 인물화의 맛이다.\n\n[그릴 것] 첫 번째 그림의 포수를 같은 자세 · 같은 얼굴 · 같은 옷 · 같은 각도로, 위의 먹선으로 다시 그린다. 두 번째 그림은 화승총 꼴의 참고다.\n- 앞손은 총열을 아래에서 받친다. 손가락 네 개가 또렷하다. 화승은 앞팔목에 두 바퀴만 감고, 불붙은 끝은 물림쇠가 물고 있다. 총열에 줄을 묶지 않는다.\n- 띠 끝과 자락이 왼쪽으로 날리며 갈필로 빠진다.\n- 인물이 화면 높이의 90%를 채우고 잘리지 않는다.\n- 배경은 그림자도 무늬도 없는 순수한 초록 한 색(#00FF00)이다. 나중에 배경을 지우려는 것이니 인물에는 초록을 쓰지 않고, 바닥 그림자도 그리지 않는다.\n\n[하지 않는 것]\n사진풍, 3D 렌더, 매끈한 디지털 외곽선, 만화 채색, 큰 애니메이션 눈. 글자 · 한자 · 낙관 · 워터마크 · 서명. 서양식 긴 개머리판. 피 · 상처. 한 명만 그린다.",
+   "config": {
+    "responseModalities": [
+     "TEXT",
+     "IMAGE"
+    ],
+    "imageConfig": {
+     "aspectRatio": "16:9",
+     "imageSize": "2K"
+    }
+   },
+   "date": "2026-12-25T15:44:40+00:00",
+   "ok": true,
+   "rawSize": [
+    2720,
+    1530
+   ],
+   "savedSize": [
+    1920,
+    1124
+   ],
+   "usage": {
+    "promptTokenCount": 2850,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 8330,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 610
+     },
+     {
+      "modality": "IMAGE",
+      "tokenCount": 2240
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 3800,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "file": "nakseon__v1.jpg",
+   "screen": "nakseon",
+   "title": "원귀 — 물에 젖은 넋",
+   "variant": 1,
+   "model": "gemini-nano-banana-3",
+   "inputs": [
+    "docs/design/ai-lab/styles/posu-ink__v1.jpg"
+   ],
+   "prompt": "너는 한국 무속의 저승 이야기를 다룬 파티 전투 게임의 수석 일러스트레이터다. 첫 번째 그림은 디자이너가 고른 시안이다.\n\n[먹선] 디자이너가 고른 방식이다. 이 그림의 핵심은 굵은 먹선이다.\n- 바깥 윤곽은 첫 번째 그림보다 두 배 이상 굵다. 큰 붓에 먹을 듬뿍 먹여 한 번에 그은 획이다. 인물 키가 900픽셀이면 가장 굵은 곳이 25픽셀쯤이다.\n- 한 획 안에서 굵기가 크게 변한다. 누른 곳은 뭉툭하고, 뗀 곳은 뾰족하게 빠지며, 빠른 곳은 붓이 갈라져 줄무늬 빈틈이 생긴다.\n- 획의 수는 줄인다. 안쪽 주름은 몇 획뿐이고, 그늘은 넓은 먹 덩어리로 채운다. 잔선 · 빗금 · 같은 굵기의 펜선이 없다.\n- 옷자락 · 띠 · 털의 끝은 획이 윤곽 밖으로 조금 튀어나가며 빠진다.\n- 색은 맑은 담채 한두 겹. 쪽빛 · 먹 · 미색, 강조는 화승 끝의 작은 붉은 주황 하나. 가슴과 옷에 붉은 빛을 번지게 하지 않는다.\n- 붓글씨를 쓰던 손으로 그린 한국 수묵 인물화의 맛이다.\n\n[그릴 것] 첫 번째 그림에서는 먹선과 담채의 방식만 가져온다. 포수를 그리지 않는다.\n물에 빠져 죽은 넋 한 명의 전신. 왼쪽을 보고 구부정하게 서 있다. 젖은 흰 소복 자락이 바닥으로 흘러 먹물처럼 풀리고, 젖은 검은 머리가 얼굴을 거의 가려 한쪽 눈만 흐리게 보인다. 두 팔은 힘없이 앞으로 늘어졌다. 무섭기보다 가엾다.\n- 머리카락과 소복 자락은 크게 흘려 쓴 획 몇 개다.\n- 인물이 화면 높이의 90%를 채우고 잘리지 않는다.\n- 배경은 그림자도 무늬도 없는 순수한 초록 한 색(#00FF00)이다. 나중에 배경을 지우려는 것이니 인물에는 초록을 쓰지 않고, 바닥 그림자도 그리지 않는다.\n\n[하지 않는 것]\n사진풍, 3D 렌더, 매끈한 디지털 외곽선, 만화 채색, 큰 애니메이션 눈. 글자 · 한자 · 낙관 · 워터마크 · 서명. 서양식 긴 개머리판. 피 · 상처. 한 명만 그린다.",
+   "config": {
+    "responseModalities": [
+     "TEXT",
+     "IMAGE"
+    ],
+    "imageConfig": {
+     "aspectRatio": "16:9",
+     "imageSize": "2K"
+    }
+   },
+   "date": "2026-12-25T15:44:40+00:00",
+   "ok": true,
+   "rawSize": [
+    2720,
+    1530
+   ],
+   "savedSize": [
+    1920,
+    1124
+   ],
+   "usage": {
+    "promptTokenCount": 1739,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 8642,
+    "promptTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1120
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 619
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 5223,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "file": "posu-shoot__v1.jpg",
+   "screen": "posu-shoot",
+   "title": "포수 — 쏘기",
+   "variant": 1,
+   "model": "gemini-nano-banana-3",
+   "inputs": [
+    "docs/design/ai-lab/styles/posu-ink__v1.jpg",
+    "docs/design/ai-lab/ink/posu-stance__v1.jpg",
+    "docs/design/ai-lab/_input/pose-posu-shoot.png",
+    "docs/design/ai-lab/_input/ref-matchlock-pd.jpg"
+   ],
+   "prompt": "너는 한국 무속의 저승 이야기를 다룬 파티 전투 게임의 수석 일러스트레이터다. 첫 번째 그림은 디자이너가 고른 시안이다.\n\n[먹선] 디자이너가 고른 방식이다. 이 그림의 핵심은 굵은 먹선이다.\n- 바깥 윤곽은 첫 번째 그림보다 두 배 이상 굵다. 큰 붓에 먹을 듬뿍 먹여 한 번에 그은 획이다. 인물 키가 900픽셀이면 가장 굵은 곳이 25픽셀쯤이다.\n- 한 획 안에서 굵기가 크게 변한다. 누른 곳은 뭉툭하고, 뗀 곳은 뾰족하게 빠지며, 빠른 곳은 붓이 갈라져 줄무늬 빈틈이 생긴다.\n- 획의 수는 줄인다. 안쪽 주름은 몇 획뿐이고, 그늘은 넓은 먹 덩어리로 채운다. 잔선 · 빗금 · 같은 굵기의 펜선이 없다.\n- 옷자락 · 띠 · 털의 끝은 획이 윤곽 밖으로 조금 튀어나가며 빠진다.\n- 색은 맑은 담채 한두 겹. 쪽빛 · 먹 · 미색, 강조는 화승 끝의 작은 붉은 주황 하나. 가슴과 옷에 붉은 빛을 번지게 하지 않는다.\n- 붓글씨를 쓰던 손으로 그린 한국 수묵 인물화의 맛이다.\n\n[그릴 것] 두 번째 그림의 포수와 똑같은 사람 · 똑같은 옷 · 똑같은 먹선 굵기와 색이다. 자세만 다르다. 자세 · 카메라 각도 · 팔다리의 위치는 세 번째 그림(회색 인형)을 그대로 따른다. 두 번째 그림의 자세는 따르지 않는다. 네 번째 그림은 화승총 꼴의 참고다.\n멈춰 서서 겨누는 순간이다. 짧은 개머리를 뺨에 대고 총을 수평으로 들어 오른쪽을 겨눈다. 보는 쪽 눈을 가늘게 떴다. 불꽃과 연기는 그리지 않는다. 멈춘 반동으로 띠와 자락이 앞쪽으로 휘감긴다.\n- 화승은 앞팔목에 두 바퀴 감고 불붙은 끝은 물림쇠가 물고 있다. 가슴에 붉은 빛을 번지게 하지 않는다.\n- 인물 전체가 잘리지 않는다.\n- 배경은 그림자도 무늬도 없는 순수한 초록 한 색(#00FF00)이다. 나중에 배경을 지우려는 것이니 인물에는 초록을 쓰지 않고, 바닥 그림자도 그리지 않는다.\n\n[하지 않는 것]\n사진풍, 3D 렌더, 매끈한 디지털 외곽선, 만화 채색, 큰 애니메이션 눈. 글자 · 한자 · 낙관 · 워터마크 · 서명. 서양식 긴 개머리판. 피 · 상처. 한 명만 그린다.",
+   "config": {
+    "responseModalities": [
+     "TEXT",
+     "IMAGE"
+    ],
+    "imageConfig": {
+     "aspectRatio": "16:9",
+     "imageSize": "2K"
+    }
+   },
+   "date": "2026-12-25T15:46:10+00:00",
+   "ok": true,
+   "rawSize": [
+    2720,
+    1530
+   ],
+   "savedSize": [
+    1920,
+    1124
+   ],
+   "usage": {
+    "promptTokenCount": 5152,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 7730,
+    "promptTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 4480
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 672
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 898,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "file": "posu-dash__v1.jpg",
+   "screen": "posu-dash",
+   "title": "포수 — 달려듦",
+   "variant": 1,
+   "model": "gemini-nano-banana-3",
+   "inputs": [
+    "docs/design/ai-lab/styles/posu-ink__v1.jpg",
+    "docs/design/ai-lab/ink/posu-stance__v1.jpg",
+    "docs/design/ai-lab/_input/pose-posu-dash.png",
+    "docs/design/ai-lab/_input/ref-matchlock-pd.jpg"
+   ],
+   "prompt": "너는 한국 무속의 저승 이야기를 다룬 파티 전투 게임의 수석 일러스트레이터다. 첫 번째 그림은 디자이너가 고른 시안이다.\n\n[먹선] 디자이너가 고른 방식이다. 이 그림의 핵심은 굵은 먹선이다.\n- 바깥 윤곽은 첫 번째 그림보다 두 배 이상 굵다. 큰 붓에 먹을 듬뿍 먹여 한 번에 그은 획이다. 인물 키가 900픽셀이면 가장 굵은 곳이 25픽셀쯤이다.\n- 한 획 안에서 굵기가 크게 변한다. 누른 곳은 뭉툭하고, 뗀 곳은 뾰족하게 빠지며, 빠른 곳은 붓이 갈라져 줄무늬 빈틈이 생긴다.\n- 획의 수는 줄인다. 안쪽 주름은 몇 획뿐이고, 그늘은 넓은 먹 덩어리로 채운다. 잔선 · 빗금 · 같은 굵기의 펜선이 없다.\n- 옷자락 · 띠 · 털의 끝은 획이 윤곽 밖으로 조금 튀어나가며 빠진다.\n- 색은 맑은 담채 한두 겹. 쪽빛 · 먹 · 미색, 강조는 화승 끝의 작은 붉은 주황 하나. 가슴과 옷에 붉은 빛을 번지게 하지 않는다.\n- 붓글씨를 쓰던 손으로 그린 한국 수묵 인물화의 맛이다.\n\n[그릴 것] 두 번째 그림의 포수와 똑같은 사람 · 똑같은 옷 · 똑같은 먹선 굵기와 색이다. 자세만 다르다. 자세 · 카메라 각도 · 팔다리의 위치는 세 번째 그림(회색 인형)을 그대로 따른다. 두 번째 그림의 자세는 따르지 않는다. 네 번째 그림은 화승총 꼴의 참고다.\n오른쪽으로 땅을 박차고 달려드는 순간이다. 두 발이 모두 땅에서 떴다. 몸을 낮게 앞으로 숙이고 총을 허리 아래에서 두 손으로 앞을 향해 쥐었다. 띠 · 고름 · 저고리 자락 · 귀덮개가 왼쪽으로 길게 수평으로 날리고, 그 끝은 붓이 갈라진 갈필로 흩어진다. 뒤쪽 윤곽선도 왼쪽으로 쓸려 나간다.\n- 화승은 앞팔목에 두 바퀴 감고 불붙은 끝은 물림쇠가 물고 있다. 가슴에 붉은 빛을 번지게 하지 않는다.\n- 인물 전체가 잘리지 않는다.\n- 배경은 그림자도 무늬도 없는 순수한 초록 한 색(#00FF00)이다. 나중에 배경을 지우려는 것이니 인물에는 초록을 쓰지 않고, 바닥 그림자도 그리지 않는다.\n\n[하지 않는 것]\n사진풍, 3D 렌더, 매끈한 디지털 외곽선, 만화 채색, 큰 애니메이션 눈. 글자 · 한자 · 낙관 · 워터마크 · 서명. 서양식 긴 개머리판. 피 · 상처. 한 명만 그린다.",
+   "config": {
+    "responseModalities": [
+     "TEXT",
+     "IMAGE"
+    ],
+    "imageConfig": {
+     "aspectRatio": "16:9",
+     "imageSize": "2K"
+    }
+   },
+   "date": "2026-12-25T15:46:10+00:00",
+   "ok": true,
+   "rawSize": [
+    2720,
+    1530
+   ],
+   "savedSize": [
+    1920,
+    1124
+   ],
+   "usage": {
+    "promptTokenCount": 5183,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 9406,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 703
+     },
+     {
+      "modality": "IMAGE",
+      "tokenCount": 4480
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 2543,
+    "serviceTier": "standard"
+   }
+  }
+ ]
+}
